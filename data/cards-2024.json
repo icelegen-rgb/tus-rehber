@@ -1,0 +1,1166 @@
+{
+  "cards": {
+    "card-2024-1-klinik-1": {
+      "title": "Streptokokal toksik şok",
+      "subject": "Dahiliye",
+      "sections": [
+        {
+          "heading": "Temel bilgiler",
+          "points": [
+            "Hipotansiyon ve organ disfonksiyonu invaziv grup A streptokok enfeksiyonuyla ilişkilidir."
+          ]
+        },
+        {
+          "heading": "Şık analizi ve ayırıcı bilgiler",
+          "points": [
+            "A. Doğru seçenek — Kardiyojenik hipoksemi kriter değildir",
+            "B. Çeldirici — Nekrotizan fasiit yumuşak doku nekrozudur",
+            "C. Çeldirici — Maküler eritematöz döküntü kriter olabilir",
+            "D. Çeldirici — Koagülopati organ tutulumudur",
+            "E. Çeldirici — ARDS nonkardiyojenik akciğer hasarıdır"
+          ]
+        },
+        {
+          "heading": "TUS'ta karıştırma",
+          "points": [
+            "ARDS tanımında kardiyak yetmezlik dışlanır."
+          ]
+        }
+      ]
+    },
+    "card-2024-1-klinik-9": {
+      "title": "İnce bağırsakta bakteriyel aşırı çoğalma",
+      "subject": "Dahiliye",
+      "sections": [
+        {
+          "heading": "Temel bilgiler",
+          "points": [
+            "Staz, motilite bozukluğu ve sindirim yetersizliği SIBO riskini artırır."
+          ]
+        },
+        {
+          "heading": "Şık analizi ve ayırıcı bilgiler",
+          "points": [
+            "A. Çeldirici — Akromegalide motilite değişebilir",
+            "B. Çeldirici — Pankreatitte ekzokrin yetersizlik",
+            "C. Çeldirici — Sklerodermada dismotilite",
+            "D. Çeldirici — Amiloidozda infiltratif dismotilite",
+            "E. Doğru seçenek — Hipertiroidide transit genellikle hızlanır"
+          ]
+        },
+        {
+          "heading": "TUS'ta karıştırma",
+          "points": [
+            "Hipotiroidi stazla daha çok ilişkilidir."
+          ]
+        }
+      ]
+    },
+    "card-2024-1-klinik-25": {
+      "title": "Skatrisyel alopesi",
+      "subject": "Dahiliye",
+      "sections": [
+        {
+          "heading": "Temel bilgiler",
+          "points": [
+            "Folikülün kalıcı yıkımı skarlı saç kaybına neden olur."
+          ]
+        },
+        {
+          "heading": "Şık analizi ve ayırıcı bilgiler",
+          "points": [
+            "A. Çeldirici — Androgenetik: minyatürizasyon",
+            "B. Çeldirici — Areata: otoimmün, skarsız",
+            "C. Çeldirici — Anagen effluvium: büyüme fazında kayıp",
+            "D. Doğru seçenek — Diskoid lupus: skarlı alopesi",
+            "E. Çeldirici — Telogen effluvium: dinlenme fazında dökülme"
+          ]
+        },
+        {
+          "heading": "TUS'ta karıştırma",
+          "points": [
+            "Diskoid lupus ve liken planopilaris skarlı alopesi nedenleridir."
+          ]
+        }
+      ]
+    },
+    "card-2024-1-klinik-35": {
+      "title": "Romatoid artrit görüntüleme",
+      "subject": "Dahiliye",
+      "sections": [
+        {
+          "heading": "Temel bilgiler",
+          "points": [
+            "Simetrik sinovit, marjinal erozyon ve uniform eklem aralığı daralması tipiktir."
+          ]
+        },
+        {
+          "heading": "Şık analizi ve ayırıcı bilgiler",
+          "points": [
+            "A. Çeldirici — Yumuşak doku şişliği tipik",
+            "B. Çeldirici — Eklem aralığı daralır",
+            "C. Çeldirici — Simetrik el tutulumu tipik",
+            "D. Çeldirici — Periartiküler osteopeni tipik",
+            "E. Doğru seçenek — Subkutan kalsifikasyon tipik değildir"
+          ]
+        },
+        {
+          "heading": "TUS'ta karıştırma",
+          "points": [
+            "Kalsinozis daha çok sistemik skleroz ve dermatomiyozitte görülür."
+          ]
+        }
+      ]
+    },
+    "card-2024-1-klinik-56": {
+      "title": "Kortikal gelişim anomalileri",
+      "subject": "Pediatri",
+      "sections": [
+        {
+          "heading": "Temel bilgiler",
+          "points": [
+            "Nöronal migrasyon ve kortikal organizasyon bozuklukları malformasyonlara yol açar."
+          ]
+        },
+        {
+          "heading": "Şık analizi ve ayırıcı bilgiler",
+          "points": [
+            "A. Çeldirici — Lizensefali: düz korteks",
+            "B. Doğru seçenek — Anensefali: nöral tüp kapanma kusuru",
+            "C. Çeldirici — Polimikrogri: anormal küçük giruslar",
+            "D. Çeldirici — Şizensefali: gri cevherle döşeli yarık",
+            "E. Çeldirici — Heterotopi: ektopik nöronlar"
+          ]
+        },
+        {
+          "heading": "TUS'ta karıştırma",
+          "points": [
+            "Anensefali migrasyon değil nörülasyon kusurudur; polimikrogri daha çok kortikal organizasyonla ilişkilidir."
+          ]
+        }
+      ]
+    },
+    "card-2024-1-klinik-59": {
+      "title": "Morquio sendromu",
+      "subject": "Pediatri",
+      "sections": [
+        {
+          "heading": "Temel bilgiler",
+          "points": [
+            "MPS IVA, GALNS eksikliği; keratan ve kondroitin-6-sülfat birikir."
+          ]
+        },
+        {
+          "heading": "Şık analizi ve ayırıcı bilgiler",
+          "points": [
+            "A. Çeldirici — Hurler: alfa-L-iduronidaz",
+            "B. Çeldirici — Scheie: alfa-L-iduronidaz",
+            "C. Doğru seçenek — Morquio A: GALNS",
+            "D. Çeldirici — Sanfilippo: heparan sülfat yıkımı",
+            "E. Çeldirici — Sly: beta-glukuronidaz"
+          ]
+        },
+        {
+          "heading": "TUS'ta karıştırma",
+          "points": [
+            "Morquio'da iskelet tutulumu belirgin, biliş genellikle korunur."
+          ]
+        }
+      ]
+    },
+    "card-2024-1-klinik-64": {
+      "title": "Akut faz proteinleri",
+      "subject": "Genel Cerrahi",
+      "sections": [
+        {
+          "heading": "Temel bilgiler",
+          "points": [
+            "IL-6 karaciğerde akut faz yanıtını uyarır."
+          ]
+        },
+        {
+          "heading": "Şık analizi ve ayırıcı bilgiler",
+          "points": [
+            "A. Çeldirici — Albümin azalır",
+            "B. Çeldirici — CRP artar",
+            "C. Çeldirici — Fibrinojen artar",
+            "D. Çeldirici — Prealbümin azalır",
+            "E. Doğru seçenek — Transferrin azalır"
+          ]
+        },
+        {
+          "heading": "TUS'ta karıştırma",
+          "points": [
+            "Albümin, transtiretin ve transferrin negatif akut faz proteinleridir."
+          ]
+        }
+      ]
+    },
+    "card-2024-1-klinik-70": {
+      "title": "Adrenal damar anatomisi",
+      "subject": "Genel Cerrahi",
+      "sections": [
+        {
+          "heading": "Temel bilgiler",
+          "points": [
+            "Sağ adrenal ven VCI'ya, sol adrenal ven sol renal vene dökülür."
+          ]
+        },
+        {
+          "heading": "Şık analizi ve ayırıcı bilgiler",
+          "points": [
+            "A. Doğru seçenek — Her iki ven VCI'ya doğrudan dökülmez",
+            "B. Çeldirici — Retroperitoneal yerleşim",
+            "C. Çeldirici — Superior arterler inferior frenikten",
+            "D. Çeldirici — Korteks lipid nedeniyle sarı",
+            "E. Çeldirici — Sol ven daha uzun"
+          ]
+        },
+        {
+          "heading": "TUS'ta karıştırma",
+          "points": [
+            "Sağ adrenal ven kısa olduğundan cerrahide önemlidir."
+          ]
+        }
+      ]
+    },
+    "card-2024-1-klinik-89": {
+      "title": "Viral krup",
+      "subject": "Genel Cerrahi",
+      "sections": [
+        {
+          "heading": "Temel bilgiler",
+          "points": [
+            "Havlar tarzda öksürük, ses kısıklığı ve inspiratuvar stridor tipiktir."
+          ]
+        },
+        {
+          "heading": "Şık analizi ve ayırıcı bilgiler",
+          "points": [
+            "A. Çeldirici — Adenovirüs olası",
+            "B. Doğru seçenek — Parainfluenza en sık",
+            "C. Çeldirici — İnfluenza A olası",
+            "D. Çeldirici — İnfluenza B olası",
+            "E. Çeldirici — RSV daha çok bronşiolit"
+          ]
+        },
+        {
+          "heading": "TUS'ta karıştırma",
+          "points": [
+            "Krup tedavisinde deksametazon; orta-ağır olguda nebülize epinefrin kullanılır."
+          ]
+        }
+      ]
+    },
+    "card-2024-1-klinik-100": {
+      "title": "Dokuz valanlı HPV aşısı",
+      "subject": "Kadın Hastalıkları ve Doğum",
+      "sections": [
+        {
+          "heading": "Temel bilgiler",
+          "points": [
+            "HPV 6, 11, 16, 18, 31, 33, 45, 52, 58 tiplerini kapsar."
+          ]
+        },
+        {
+          "heading": "Şık analizi ve ayırıcı bilgiler",
+          "points": [
+            "A. Doğru seçenek — Tip 6 kapsanır",
+            "B. Çeldirici — 25 kapsanmaz",
+            "C. Çeldirici — 35 kapsanmaz",
+            "D. Çeldirici — 48 kapsanmaz",
+            "E. Çeldirici — 55 kapsanmaz"
+          ]
+        },
+        {
+          "heading": "TUS'ta karıştırma",
+          "points": [
+            "6 ve 11 düşük riskli, genital siğille ilişkili tiplerdir."
+          ]
+        }
+      ]
+    },
+    "card-2024-1-temel-6": {
+      "title": "Colliculus facialis",
+      "subject": "Anatomi",
+      "sections": [
+        {
+          "heading": "Temel bilgiler",
+          "points": [
+            "Dördüncü ventrikül tabanında abducens çekirdeği ve fasiyal sinirin iç genu'su kabarıklık oluşturur."
+          ]
+        },
+        {
+          "heading": "Şık analizi ve ayırıcı bilgiler",
+          "points": [
+            "A. Çeldirici — Fasiyal çekirdek ventrolateraldedir",
+            "B. Çeldirici — Trigeminal motor çekirdek farklı yerleşimlidir",
+            "C. Çeldirici — Trochlear çekirdek mezensefalondadır",
+            "D. Çeldirici — Trigeminal principal çekirdek farklıdır",
+            "E. Doğru seçenek — Abducens çekirdeği kolikulus altındadır"
+          ]
+        },
+        {
+          "heading": "TUS'ta karıştırma",
+          "points": [
+            "Fasiyal lifler VI çekirdeğinin çevresinden dolaşır."
+          ]
+        }
+      ]
+    },
+    "card-2024-1-temel-15": {
+      "title": "Germ yaprakları ve epitel",
+      "subject": "Histoloji ve Embriyoloji",
+      "sections": [
+        {
+          "heading": "Temel bilgiler",
+          "points": [
+            "Epitel ektoderm, mezoderm ve endodermden gelişebilir."
+          ]
+        },
+        {
+          "heading": "Şık analizi ve ayırıcı bilgiler",
+          "points": [
+            "A. Doğru seçenek — Epitel: üç yaprak",
+            "B. Çeldirici — Bağ: çoğunlukla mezoderm, kraniyal nöral krest katkısı",
+            "C. Çeldirici — Kas: çoğunlukla mezoderm",
+            "D. Çeldirici — Kemik: mezoderm ve nöral krest",
+            "E. Çeldirici — Kan: mezoderm"
+          ]
+        },
+        {
+          "heading": "TUS'ta karıştırma",
+          "points": [
+            "Epidermis ektoderm, endotel mezoderm, bağırsak epiteli endoderm kökenlidir."
+          ]
+        }
+      ]
+    },
+    "card-2024-1-temel-24": {
+      "title": "Beta hücresi glukoz algılama",
+      "subject": "Fizyoloji",
+      "sections": [
+        {
+          "heading": "Temel bilgiler",
+          "points": [
+            "Klasik modelde GLUT2 ile glukoz girişi, ATP artışı, KATP kapanması ve Ca girişini izleyen insülin salınımı olur."
+          ]
+        },
+        {
+          "heading": "Şık analizi ve ayırıcı bilgiler",
+          "points": [
+            "A. Çeldirici — GLUT1: bazal taşıma",
+            "B. Doğru seçenek — GLUT2: klasik beta hücre modeli",
+            "C. Çeldirici — GLUT3: nöronlarda yüksek afinite",
+            "D. Çeldirici — GLUT4: insüline duyarlı kas ve yağ",
+            "E. Çeldirici — GLUT6: klasik yanıt değil"
+          ]
+        },
+        {
+          "heading": "TUS'ta karıştırma",
+          "points": [
+            "İnsan beta hücrelerinde GLUT1 ve GLUT3 önemli; sınav anahtarı klasik GLUT2 modelini kullanır."
+          ]
+        }
+      ]
+    },
+    "card-2024-1-temel-32": {
+      "title": "Sitrülinemi tip I",
+      "subject": "Biyokimya",
+      "sections": [
+        {
+          "heading": "Temel bilgiler",
+          "points": [
+            "Argininosüksinat sentetaz eksikliği hiperamonyemi ve yüksek sitrüline yol açar."
+          ]
+        },
+        {
+          "heading": "Şık analizi ve ayırıcı bilgiler",
+          "points": [
+            "A. Çeldirici — CPS1: düşük sitrülin",
+            "B. Çeldirici — Arginaz: yüksek arginin",
+            "C. Çeldirici — OTC: düşük sitrülin, yüksek orotik asit",
+            "D. Doğru seçenek — ASS1: yüksek sitrülin",
+            "E. Çeldirici — NAGS: düşük sitrülin"
+          ]
+        },
+        {
+          "heading": "TUS'ta karıştırma",
+          "points": [
+            "ASS1 sitrülin ile aspartatı birleştirir."
+          ]
+        }
+      ]
+    },
+    "card-2024-1-temel-40": {
+      "title": "BOS analizi",
+      "subject": "Biyokimya",
+      "sections": [
+        {
+          "heading": "Temel bilgiler",
+          "points": [
+            "Bakteriyel menenjitte protein artışı ve glukoz düşüşü görülebilir."
+          ]
+        },
+        {
+          "heading": "Şık analizi ve ayırıcı bilgiler",
+          "points": [
+            "A. Çeldirici — Normal BOS berraktır",
+            "B. Çeldirici — Ksantokromi hemoglobin yıkımıyla olabilir",
+            "C. Çeldirici — Bakteriyel menenjitte protein artabilir",
+            "D. Doğru seçenek — TB menenjitte ADA artabilir, azalması tipik değil",
+            "E. Çeldirici — Serum glukozu karşılaştırma için ölçülür"
+          ]
+        },
+        {
+          "heading": "TUS'ta karıştırma",
+          "points": [
+            "ADA tek başına TB menenjiti tanısı koydurmaz."
+          ]
+        }
+      ]
+    },
+    "card-2024-1-temel-54": {
+      "title": "Tetanoz toksini",
+      "subject": "Mikrobiyoloji",
+      "sections": [
+        {
+          "heading": "Temel bilgiler",
+          "points": [
+            "Tetanospazmin sinaptobrevini parçalayarak GABA ve glisin salınımını engeller."
+          ]
+        },
+        {
+          "heading": "Şık analizi ve ayırıcı bilgiler",
+          "points": [
+            "A. Doğru seçenek — İnhibitör salınımı engellenir",
+            "B. Çeldirici — GABA salınımı artmaz",
+            "C. Çeldirici — Asetilkolin blokajı botulinum toksinini düşündürür",
+            "D. Çeldirici — Tetanolizin majör nörotoksin değildir",
+            "E. Çeldirici — Hemoliz tetanolizinle ilişkilidir"
+          ]
+        },
+        {
+          "heading": "TUS'ta karıştırma",
+          "points": [
+            "Tetanoz spastik, botulizm flask paralizi yapar."
+          ]
+        }
+      ]
+    },
+    "card-2024-1-temel-60": {
+      "title": "Toxoplasma yaşam döngüsü",
+      "subject": "Mikrobiyoloji",
+      "sections": [
+        {
+          "heading": "Temel bilgiler",
+          "points": [
+            "Kedigiller kesin konak; insan ve diğer sıcakkanlılar ara konaktır."
+          ]
+        },
+        {
+          "heading": "Şık analizi ve ayırıcı bilgiler",
+          "points": [
+            "A. Doğru seçenek — Toxoplasma: insan ara konak",
+            "B. Çeldirici — T. saginata: insan kesin, sığır ara konak",
+            "C. Çeldirici — Giardia: ara konak gerekmez",
+            "D. Çeldirici — Fasciola: salyangoz ara konak",
+            "E. Çeldirici — Dracunculus: kopepod ara konak"
+          ]
+        },
+        {
+          "heading": "TUS'ta karıştırma",
+          "points": [
+            "T. solium yumurtası alındığında insan ara konak olabilir."
+          ]
+        }
+      ]
+    },
+    "card-2024-1-temel-69": {
+      "title": "Timik foliküler hiperplazi",
+      "subject": "Patoloji",
+      "sections": [
+        {
+          "heading": "Temel bilgiler",
+          "points": [
+            "Myastenia graviste timusta germinal merkezli lenfoid foliküller görülebilir."
+          ]
+        },
+        {
+          "heading": "Şık analizi ve ayırıcı bilgiler",
+          "points": [
+            "A. Çeldirici — Graves: eşlik edebilir",
+            "B. Çeldirici — RA: klasik eşleşme değil",
+            "C. Doğru seçenek — Myastenia: tipik",
+            "D. Çeldirici — MS: tipik değil",
+            "E. Çeldirici — SLE: eşlik edebilir"
+          ]
+        },
+        {
+          "heading": "TUS'ta karıştırma",
+          "points": [
+            "Timik hiperplazi timomadan farklıdır."
+          ]
+        }
+      ]
+    },
+    "card-2024-1-temel-79": {
+      "title": "Tümör immünohistokimyası",
+      "subject": "Patoloji",
+      "sections": [
+        {
+          "heading": "Temel bilgiler",
+          "points": [
+            "Belirteçler morfoloji ve panel halinde yorumlanır."
+          ]
+        },
+        {
+          "heading": "Şık analizi ve ayırıcı bilgiler",
+          "points": [
+            "A. Çeldirici — Akciğer adenokarsinomu: TTF1",
+            "B. Çeldirici — Seminom: OCT3/4",
+            "C. Çeldirici — Over şeffaf hücreli: Napsin A",
+            "D. Çeldirici — Koryokarsinom: hCG",
+            "E. Doğru seçenek — Prostat: PSA, PSAP, NKX3.1; CEA tipik değil"
+          ]
+        },
+        {
+          "heading": "TUS'ta karıştırma",
+          "points": [
+            "TTF1 tiroid tümörlerinde de pozitif olabilir."
+          ]
+        }
+      ]
+    },
+    "card-2024-1-temel-92": {
+      "title": "Amfoterisin B",
+      "subject": "Farmakoloji",
+      "sections": [
+        {
+          "heading": "Temel bilgiler",
+          "points": [
+            "Polien antifungal, ergosterole bağlanarak membran geçirgenliğini artırır."
+          ]
+        },
+        {
+          "heading": "Şık analizi ve ayırıcı bilgiler",
+          "points": [
+            "A. Çeldirici — Klofazimin: antimikobakteriyel",
+            "B. Doğru seçenek — Amfoterisin B: antifungal",
+            "C. Çeldirici — İvermektin: antiparaziter",
+            "D. Çeldirici — Pirazinamid: antitüberküloz",
+            "E. Çeldirici — Sulfadoksin: antifolat"
+          ]
+        },
+        {
+          "heading": "TUS'ta karıştırma",
+          "points": [
+            "Nefrotoksisite, hipokalemi ve infüzyon reaksiyonları önemlidir."
+          ]
+        }
+      ]
+    },
+    "card-2024-2-klinik-3": {
+      "title": "Meningokok temas profilaksisi",
+      "subject": "Dahiliye",
+      "sections": [
+        {
+          "heading": "Temel bilgiler",
+          "points": [
+            "Korunmasız solunum sekresyonu teması olan kişilere kemoprofilaksi gerekir."
+          ]
+        },
+        {
+          "heading": "Şık analizi ve ayırıcı bilgiler",
+          "points": [
+            "A. Doğru seçenek — Klindamisin önerilmez",
+            "B. Çeldirici — Seftriakson kullanılabilir",
+            "C. Çeldirici — Siprofloksasin duyarlılığa göre",
+            "D. Çeldirici — Rifampisin kullanılabilir",
+            "E. Çeldirici — Azitromisin belirli direnç koşullarında alternatif"
+          ]
+        },
+        {
+          "heading": "TUS'ta karıştırma",
+          "points": [
+            "Aşılı olmak gerekli temas profilaksisini ortadan kaldırmaz."
+          ]
+        }
+      ]
+    },
+    "card-2024-2-klinik-17": {
+      "title": "MMR proteinleri",
+      "subject": "Dahiliye",
+      "sections": [
+        {
+          "heading": "Temel bilgiler",
+          "points": [
+            "MMR immünohistokimya paneli MLH1, PMS2, MSH2, MSH6 içerir."
+          ]
+        },
+        {
+          "heading": "Şık analizi ve ayırıcı bilgiler",
+          "points": [
+            "A. Çeldirici — MLH1 panelde",
+            "B. Çeldirici — MSH6 panelde",
+            "C. Çeldirici — PMS2 panelde",
+            "D. Çeldirici — MSH2 panelde",
+            "E. Doğru seçenek — MYH/MUTYH baz eksizyon onarımındadır"
+          ]
+        },
+        {
+          "heading": "TUS'ta karıştırma",
+          "points": [
+            "MLH1-PMS2 ve MSH2-MSH6 eşleşir."
+          ]
+        }
+      ]
+    },
+    "card-2024-2-klinik-24": {
+      "title": "Pemfigus foliaseus",
+      "subject": "Dahiliye",
+      "sections": [
+        {
+          "heading": "Temel bilgiler",
+          "points": [
+            "Desmoglein 1 otoantikorları yüzeyel akantoliz ve kabuklu erozyonlara yol açar."
+          ]
+        },
+        {
+          "heading": "Şık analizi ve ayırıcı bilgiler",
+          "points": [
+            "A. Çeldirici — Vulgaris: derin akantoliz, mukoza",
+            "B. Çeldirici — Vejetans: vejetatif plaklar",
+            "C. Doğru seçenek — Foliaseus: yaygın eritrodermi olabilir",
+            "D. Çeldirici — Dermatitis herpetiformis: kaşıntılı veziküller",
+            "E. Çeldirici — Büllöz erizipel: enfeksiyon"
+          ]
+        },
+        {
+          "heading": "TUS'ta karıştırma",
+          "points": [
+            "Foliaseusta mukoza genellikle korunur."
+          ]
+        }
+      ]
+    },
+    "card-2024-2-klinik-35": {
+      "title": "Basit kemik kisti",
+      "subject": "Dahiliye",
+      "sections": [
+        {
+          "heading": "Temel bilgiler",
+          "points": [
+            "Çocuklarda proksimal humerus ve femurda santral litik lezyondur."
+          ]
+        },
+        {
+          "heading": "Şık analizi ve ayırıcı bilgiler",
+          "points": [
+            "A. Çeldirici — Proksimal metafiz tipik",
+            "B. Çeldirici — İnce sklerotik sınır olabilir",
+            "C. Çeldirici — Kortikal incelme olabilir",
+            "D. Çeldirici — Kırıkta fallen fragment bulgusu",
+            "E. Doğru seçenek — Yumuşak doku kitlesi tipik değildir"
+          ]
+        },
+        {
+          "heading": "TUS'ta karıştırma",
+          "points": [
+            "Anevrizmal kemik kisti daha ekspansil olabilir."
+          ]
+        }
+      ]
+    },
+    "card-2024-2-klinik-43": {
+      "title": "Konjenital CMV",
+      "subject": "Pediatri",
+      "sections": [
+        {
+          "heading": "Temel bilgiler",
+          "points": [
+            "Periventriküler kalsifikasyon, mikrosefali ve sensörinöral işitme kaybı tipiktir."
+          ]
+        },
+        {
+          "heading": "Şık analizi ve ayırıcı bilgiler",
+          "points": [
+            "A. Çeldirici — Lentikülostriat vaskülopati olabilir",
+            "B. Doğru seçenek — Meningiom tipik değil",
+            "C. Çeldirici — İntrakraniyal kalsifikasyon olabilir",
+            "D. Çeldirici — Mikrosefali olabilir",
+            "E. Çeldirici — Lizensefali erken enfeksiyonda olabilir"
+          ]
+        },
+        {
+          "heading": "TUS'ta karıştırma",
+          "points": [
+            "Toksoplazmozda kalsifikasyonlar daha yaygın dağılımlı olabilir."
+          ]
+        }
+      ]
+    },
+    "card-2024-2-klinik-56": {
+      "title": "Guillain-Barré sendromu",
+      "subject": "Pediatri",
+      "sections": [
+        {
+          "heading": "Temel bilgiler",
+          "points": [
+            "Akut immün aracılı poliradikülonöropati, simetrik güçsüzlük ve arefleksiyle seyreder."
+          ]
+        },
+        {
+          "heading": "Şık analizi ve ayırıcı bilgiler",
+          "points": [
+            "A. Çeldirici — Kraniyal tutulum olabilir",
+            "B. Çeldirici — Disotonomi olabilir",
+            "C. Çeldirici — Simetrik güçsüzlük tipik",
+            "D. Çeldirici — Arefleksi tipik",
+            "E. Doğru seçenek — Duyu seviyesi omurilik lezyonunu düşündürür"
+          ]
+        },
+        {
+          "heading": "TUS'ta karıştırma",
+          "points": [
+            "BOS'ta albüminositolojik dissosiyasyon; erken dönemde normal olabilir."
+          ]
+        }
+      ]
+    },
+    "card-2024-2-klinik-61": {
+      "title": "Travmaya metabolik yanıt",
+      "subject": "Genel Cerrahi",
+      "sections": [
+        {
+          "heading": "Temel bilgiler",
+          "points": [
+            "Akut stres yanıtı katekolamin, kortizol ve glukagon artışıyla katabolizmayı artırır."
+          ]
+        },
+        {
+          "heading": "Şık analizi ve ayırıcı bilgiler",
+          "points": [
+            "A. Doğru seçenek — Pozitif nitrojen dengesi beklenmez",
+            "B. Çeldirici — Proteoliz artar",
+            "C. Çeldirici — Glukoneogenez artar",
+            "D. Çeldirici — İnsülin direnci artar",
+            "E. Çeldirici — Lipoliz artar"
+          ]
+        },
+        {
+          "heading": "TUS'ta karıştırma",
+          "points": [
+            "Akut katabolik fazda negatif nitrojen dengesi görülür."
+          ]
+        }
+      ]
+    },
+    "card-2024-2-klinik-73": {
+      "title": "Mide kanseri risk faktörleri",
+      "subject": "Genel Cerrahi",
+      "sections": [
+        {
+          "heading": "Temel bilgiler",
+          "points": [
+            "H. pylori, kronik atrofik gastrit ve bazı kalıtsal sendromlar riski artırır."
+          ]
+        },
+        {
+          "heading": "Şık analizi ve ayırıcı bilgiler",
+          "points": [
+            "A. Çeldirici — Geçirilmiş mide cerrahisi uzun vadede risk",
+            "B. Çeldirici — H. pylori risk",
+            "C. Doğru seçenek — Aspirin risk artırıcı klasik faktör değil",
+            "D. Çeldirici — Familyal polipozis risk",
+            "E. Çeldirici — Atrofik gastrit risk"
+          ]
+        },
+        {
+          "heading": "TUS'ta karıştırma",
+          "points": [
+            "Aspirin kanama riski nedeniyle rutin kanser profilaksisi olarak başlanmaz."
+          ]
+        }
+      ]
+    },
+    "card-2024-2-klinik-82": {
+      "title": "İlaç antagonistleri",
+      "subject": "Genel Cerrahi",
+      "sections": [
+        {
+          "heading": "Temel bilgiler",
+          "points": [
+            "Antidot seçimi ilacın mekanizmasına göre yapılır."
+          ]
+        },
+        {
+          "heading": "Şık analizi ve ayırıcı bilgiler",
+          "points": [
+            "A. Çeldirici — Midazolam: flumazenil",
+            "B. Çeldirici — Heparin: protamin",
+            "C. Çeldirici — Morfin: nalokson",
+            "D. Çeldirici — Rokuronyum: sugammadeks",
+            "E. Doğru seçenek — Ketamin: NAC özgül antidot değildir"
+          ]
+        },
+        {
+          "heading": "TUS'ta karıştırma",
+          "points": [
+            "N-asetilsistein parasetamol toksisitesinde kullanılır."
+          ]
+        }
+      ]
+    },
+    "card-2024-2-klinik-92": {
+      "title": "Postpartum uterin atoni",
+      "subject": "Kadın Hastalıkları ve Doğum",
+      "sections": [
+        {
+          "heading": "Temel bilgiler",
+          "points": [
+            "Uterotonikler, uterin masaj, traneksamik asit ve gerektiğinde mekanik/cerrahi hemostaz kullanılır."
+          ]
+        },
+        {
+          "heading": "Şık analizi ve ayırıcı bilgiler",
+          "points": [
+            "A. Çeldirici — Aort kompresyonu geçici önlem",
+            "B. Çeldirici — İnternal iliak ligasyonu seçenek",
+            "C. Çeldirici — Uterin arter ligasyonu seçenek",
+            "D. Çeldirici — B-Lynch kompresyon sütürü",
+            "E. Doğru seçenek — Eksternal iliak ligasyonu standart seçenek değil"
+          ]
+        },
+        {
+          "heading": "TUS'ta karıştırma",
+          "points": [
+            "Eksternal iliak arter alt ekstremiteyi besler."
+          ]
+        }
+      ]
+    },
+    "card-2024-2-temel-2": {
+      "title": "İnguinal kanal duvarları",
+      "subject": "Anatomi",
+      "sections": [
+        {
+          "heading": "Temel bilgiler",
+          "points": [
+            "Ön duvar eksternal oblik aponevrozu, lateralde internal oblik lifleriyle güçlenir."
+          ]
+        },
+        {
+          "heading": "Şık analizi ve ayırıcı bilgiler",
+          "points": [
+            "A. Çeldirici — Transversus: tavan katkısı",
+            "B. Doğru seçenek — Internal oblik: ön duvar lateral katkısı",
+            "C. Çeldirici — Fascia transversalis: arka duvar",
+            "D. Çeldirici — İnguinal ligament: taban",
+            "E. Çeldirici — Lacunar ligament: medial taban"
+          ]
+        },
+        {
+          "heading": "TUS'ta karıştırma",
+          "points": [
+            "Arka duvar mediale doğru conjoint tendonla güçlenir."
+          ]
+        }
+      ]
+    },
+    "card-2024-2-temel-19": {
+      "title": "Adrenal medulla",
+      "subject": "Histoloji ve Embriyoloji",
+      "sections": [
+        {
+          "heading": "Temel bilgiler",
+          "points": [
+            "Nöral krest kökenli kromaffin hücreler katekolamin üretir."
+          ]
+        },
+        {
+          "heading": "Şık analizi ve ayırıcı bilgiler",
+          "points": [
+            "A. Çeldirici — Fasikülata: kortizol",
+            "B. Çeldirici — Retikülaris: androjen",
+            "C. Çeldirici — Glomerüloza: aldosteron",
+            "D. Doğru seçenek — Medulla: katekolamin",
+            "E. Çeldirici — Subkapsüler bölge: korteks"
+          ]
+        },
+        {
+          "heading": "TUS'ta karıştırma",
+          "points": [
+            "Kortizol PNMT aktivitesini artırarak epinefrin sentezini destekler."
+          ]
+        }
+      ]
+    },
+    "card-2024-2-temel-27": {
+      "title": "Periferik kemoreseptörler",
+      "subject": "Fizyoloji",
+      "sections": [
+        {
+          "heading": "Temel bilgiler",
+          "points": [
+            "Karotid cisim afferentleri IX, aortik cisim afferentleri X ile taşınır."
+          ]
+        },
+        {
+          "heading": "Şık analizi ve ayırıcı bilgiler",
+          "points": [
+            "A. Doğru seçenek — Karotid cisim: IX",
+            "B. Çeldirici — Aortik cisim: X",
+            "C. Çeldirici — İrritan: vagal",
+            "D. Çeldirici — J reseptörü: vagal",
+            "E. Çeldirici — Gerim: vagal"
+          ]
+        },
+        {
+          "heading": "TUS'ta karıştırma",
+          "points": [
+            "Karotid cisim düşük PaO2, yüksek CO2 ve düşük pH'ya yanıt verir."
+          ]
+        }
+      ]
+    },
+    "card-2024-2-temel-34": {
+      "title": "Solunumsal asit-baz bozuklukları",
+      "subject": "Biyokimya",
+      "sections": [
+        {
+          "heading": "Temel bilgiler",
+          "points": [
+            "Primer PaCO2 artışı solunumsal asidoz, azalması alkalozdur."
+          ]
+        },
+        {
+          "heading": "Şık analizi ve ayırıcı bilgiler",
+          "points": [
+            "A. Doğru seçenek — CO2 retansiyonu ve hiperventilasyon doğru",
+            "B. Çeldirici — H+ retansiyonu metabolik; hipoventilasyon asidoz",
+            "C. Çeldirici — Organik asit değişimi metabolik",
+            "D. Çeldirici — Organik asit üretimi metabolik asidoz",
+            "E. Çeldirici — H+ üretimi metabolik; hipoventilasyon asidoz"
+          ]
+        },
+        {
+          "heading": "TUS'ta karıştırma",
+          "points": [
+            "Kronik solunumsal bozukluklarda renal kompansasyon daha belirgindir."
+          ]
+        }
+      ]
+    },
+    "card-2024-2-temel-48": {
+      "title": "Endotoksin ve DİK",
+      "subject": "Mikrobiyoloji",
+      "sections": [
+        {
+          "heading": "Temel bilgiler",
+          "points": [
+            "Gram negatif LPS'nin lipid A kısmı TLR4 aracılı inflamasyon ve koagülasyon aktivasyonu yapar."
+          ]
+        },
+        {
+          "heading": "Şık analizi ve ayırıcı bilgiler",
+          "points": [
+            "A. Doğru seçenek — LPS: klasik endotoksin",
+            "B. Çeldirici — Teikoik asit: gram pozitif duvar",
+            "C. Çeldirici — Kapsül: antifagositik",
+            "D. Çeldirici — Flagellin: TLR5",
+            "E. Çeldirici — Dipikolinik asit: spor dayanıklılığı"
+          ]
+        },
+        {
+          "heading": "TUS'ta karıştırma",
+          "points": [
+            "DİK'te trombosit ve fibrinojen azalabilir, D-dimer artar."
+          ]
+        }
+      ]
+    },
+    "card-2024-2-temel-56": {
+      "title": "Aspergillus terreus",
+      "subject": "Mikrobiyoloji",
+      "sections": [
+        {
+          "heading": "Temel bilgiler",
+          "points": [
+            "A. terreus amfoterisin B'ye intrinsik azalmış duyarlılığıyla bilinir."
+          ]
+        },
+        {
+          "heading": "Şık analizi ve ayırıcı bilgiler",
+          "points": [
+            "A. Çeldirici — Fumigatus: genellikle daha duyarlı",
+            "B. Doğru seçenek — Terreus: tipik direnç",
+            "C. Çeldirici — Versicolor: değişken",
+            "D. Çeldirici — Niger: değişken",
+            "E. Çeldirici — Oryzae: klasik direnç eşleşmesi değil"
+          ]
+        },
+        {
+          "heading": "TUS'ta karıştırma",
+          "points": [
+            "İnvaziv aspergillozda vorikonazol veya uygun alternatifler değerlendirilir."
+          ]
+        }
+      ]
+    },
+    "card-2024-2-temel-67": {
+      "title": "Sistemik amiloidoz",
+      "subject": "Patoloji",
+      "sections": [
+        {
+          "heading": "Temel bilgiler",
+          "points": [
+            "AL immünoglobulin hafif zincir, AA serum amiloid A, diyaliz ilişkili tip beta2-mikroglobulindir."
+          ]
+        },
+        {
+          "heading": "Şık analizi ve ayırıcı bilgiler",
+          "points": [
+            "A. Çeldirici — RA: AA",
+            "B. Çeldirici — Miyelom: AL",
+            "C. Çeldirici — Uzun süreli diyaliz: beta2-mikroglobulin",
+            "D. Doğru seçenek — Alzheimer: lokal Aβ",
+            "E. Çeldirici — Crohn: AA"
+          ]
+        },
+        {
+          "heading": "TUS'ta karıştırma",
+          "points": [
+            "Kongo kırmızısı ve polarize ışıkta elma yeşili çift kırılma tipiktir."
+          ]
+        }
+      ]
+    },
+    "card-2024-2-temel-78": {
+      "title": "Tümör prognoz belirteçleri",
+      "subject": "Patoloji",
+      "sections": [
+        {
+          "heading": "Temel bilgiler",
+          "points": [
+            "Evre, derece, histolojik tip ve invazyon prognoz ve tedavide önemlidir."
+          ]
+        },
+        {
+          "heading": "Şık analizi ve ayırıcı bilgiler",
+          "points": [
+            "A. Çeldirici — Farklılaşma: derece",
+            "B. Çeldirici — Histolojik tip: biyolojik davranış",
+            "C. Çeldirici — Boyut: evreye katkı",
+            "D. Doğru seçenek — Polipoid görünüm: tek başına daha az belirleyici",
+            "E. Çeldirici — Lenfovasküler invazyon: yayılım riski"
+          ]
+        },
+        {
+          "heading": "TUS'ta karıştırma",
+          "points": [
+            "Makroskopik şekil tek başına malignite derecesini belirlemez."
+          ]
+        }
+      ]
+    },
+    "card-2024-2-temel-82": {
+      "title": "Gastrik mukoza savunması",
+      "subject": "Patoloji",
+      "sections": [
+        {
+          "heading": "Temel bilgiler",
+          "points": [
+            "Mukus-bikarbonat bariyeri, kan akımı ve epitel onarımı mukozayı korur."
+          ]
+        },
+        {
+          "heading": "Şık analizi ve ayırıcı bilgiler",
+          "points": [
+            "A. Çeldirici — Mukus koruyucu",
+            "B. Çeldirici — Bikarbonat koruyucu",
+            "C. Çeldirici — Kan akımı koruyucu",
+            "D. Doğru seçenek — Asit hasar etkeni",
+            "E. Çeldirici — Rejenerasyon koruyucu"
+          ]
+        },
+        {
+          "heading": "TUS'ta karıştırma",
+          "points": [
+            "Prostaglandinler mukus, bikarbonat ve kan akımını destekler."
+          ]
+        }
+      ]
+    },
+    "card-2024-2-temel-90": {
+      "title": "Psöriazis biyolojik tedavisi",
+      "subject": "Farmakoloji",
+      "sections": [
+        {
+          "heading": "Temel bilgiler",
+          "points": [
+            "Bimekizumab IL-17A ve IL-17F'yi inhibe eder."
+          ]
+        },
+        {
+          "heading": "Şık analizi ve ayırıcı bilgiler",
+          "points": [
+            "A. Çeldirici — Sertolizumab: TNF",
+            "B. Çeldirici — Ustekinumab: IL-12/23 p40",
+            "C. Çeldirici — Guselkumab: IL-23 p19",
+            "D. Çeldirici — Tildrakizumab: IL-23 p19",
+            "E. Doğru seçenek — Bimekizumab: IL-17A/F"
+          ]
+        },
+        {
+          "heading": "TUS'ta karıştırma",
+          "points": [
+            "IL-17 blokajında mukokutanöz kandidiyazis riski artabilir."
+          ]
+        }
+      ]
+    }
+  },
+  "links": {
+    "2024-1-klinik-1": "card-2024-1-klinik-1",
+    "2024-1-klinik-9": "card-2024-1-klinik-9",
+    "2024-1-klinik-25": "card-2024-1-klinik-25",
+    "2024-1-klinik-35": "card-2024-1-klinik-35",
+    "2024-1-klinik-56": "card-2024-1-klinik-56",
+    "2024-1-klinik-59": "card-2024-1-klinik-59",
+    "2024-1-klinik-64": "card-2024-1-klinik-64",
+    "2024-1-klinik-70": "card-2024-1-klinik-70",
+    "2024-1-klinik-89": "card-2024-1-klinik-89",
+    "2024-1-klinik-100": "card-2024-1-klinik-100",
+    "2024-1-temel-6": "card-2024-1-temel-6",
+    "2024-1-temel-15": "card-2024-1-temel-15",
+    "2024-1-temel-24": "card-2024-1-temel-24",
+    "2024-1-temel-32": "card-2024-1-temel-32",
+    "2024-1-temel-40": "card-2024-1-temel-40",
+    "2024-1-temel-54": "card-2024-1-temel-54",
+    "2024-1-temel-60": "card-2024-1-temel-60",
+    "2024-1-temel-69": "card-2024-1-temel-69",
+    "2024-1-temel-79": "card-2024-1-temel-79",
+    "2024-1-temel-92": "card-2024-1-temel-92",
+    "2024-2-klinik-3": "card-2024-2-klinik-3",
+    "2024-2-klinik-17": "card-2024-2-klinik-17",
+    "2024-2-klinik-24": "card-2024-2-klinik-24",
+    "2024-2-klinik-35": "card-2024-2-klinik-35",
+    "2024-2-klinik-43": "card-2024-2-klinik-43",
+    "2024-2-klinik-56": "card-2024-2-klinik-56",
+    "2024-2-klinik-61": "card-2024-2-klinik-61",
+    "2024-2-klinik-73": "card-2024-2-klinik-73",
+    "2024-2-klinik-82": "card-2024-2-klinik-82",
+    "2024-2-klinik-92": "card-2024-2-klinik-92",
+    "2024-2-temel-2": "card-2024-2-temel-2",
+    "2024-2-temel-19": "card-2024-2-temel-19",
+    "2024-2-temel-27": "card-2024-2-temel-27",
+    "2024-2-temel-34": "card-2024-2-temel-34",
+    "2024-2-temel-48": "card-2024-2-temel-48",
+    "2024-2-temel-56": "card-2024-2-temel-56",
+    "2024-2-temel-67": "card-2024-2-temel-67",
+    "2024-2-temel-78": "card-2024-2-temel-78",
+    "2024-2-temel-82": "card-2024-2-temel-82",
+    "2024-2-temel-90": "card-2024-2-temel-90"
+  }
+}
