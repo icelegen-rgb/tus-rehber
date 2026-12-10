@@ -1,0 +1,1398 @@
+{
+  "cards": {
+    "card-2022-1-klinik-3": {
+      "title": "Hiper-IgE sendromu",
+      "subject": "Dahiliye",
+      "sections": [
+        {
+          "heading": "Temel bilgiler",
+          "points": [
+            "STAT3 ilişkili hastalıkta stafilokok apseleri, pnömoni ve pnömatoseller görülür."
+          ]
+        },
+        {
+          "heading": "Şık analizi ve ayırıcı bilgiler",
+          "points": [
+            "A. Pseudomonas hasarlı akciğerde görülebilir",
+            "B. Serratia daha çok kronik granülomatöz hastalıkla ilişkilidir",
+            "C. S. aureus tipik",
+            "D. Pneumocystis bazı hiper-IgE fenotiplerinde görülebilir",
+            "E. H. influenzae solunum enfeksiyonu yapabilir"
+          ]
+        },
+        {
+          "heading": "TUS'ta karıştırma",
+          "points": [
+            "STAT3 ve DOCK8 fenotipleri farklıdır."
+          ]
+        }
+      ]
+    },
+    "card-2022-1-klinik-14": {
+      "title": "Kronik hepatit B",
+      "subject": "Dahiliye",
+      "sections": [
+        {
+          "heading": "Temel bilgiler",
+          "points": [
+            "Tedavi kararı fibrozis, HBV DNA, ALT ve klinik risklerle ilişkilidir."
+          ]
+        },
+        {
+          "heading": "Şık analizi ve ayırıcı bilgiler",
+          "points": [
+            "A. Siroz önemli",
+            "B. HBV DNA replikasyon göstergesi",
+            "C. ALT inflamasyon göstergesi",
+            "D. HBeAg hastalık fazı ve bazı tedavi kararlarında önemli",
+            "E. HBsAg titresi rutin başlangıç seçiminde temel ölçüt değil"
+          ]
+        },
+        {
+          "heading": "TUS'ta karıştırma",
+          "points": [
+            "Kantitatif HBsAg bazı özel izlem ve tedavi sonlandırma kararlarında yararlı olabilir."
+          ]
+        }
+      ]
+    },
+    "card-2022-1-klinik-37": {
+      "title": "Kriyoterapi",
+      "subject": "Küçük Stajlar",
+      "sections": [
+        {
+          "heading": "Temel bilgiler",
+          "points": [
+            "Soğuk uygulama ağrı ve lokal inflamasyonu azaltabilir."
+          ]
+        },
+        {
+          "heading": "Şık analizi ve ayırıcı bilgiler",
+          "points": [
+            "A. Bursitte kullanılabilir",
+            "B. Raynaud soğukla tetiklenir",
+            "C. Kas spazmında kullanılabilir",
+            "D. Tendinitte semptomatik kullanılabilir",
+            "E. Tetik noktada kullanılabilir"
+          ]
+        },
+        {
+          "heading": "TUS'ta karıştırma",
+          "points": [
+            "Soğuk aşırı duyarlılığı ve ciddi dolaşım bozukluğu da kontrendikasyon olabilir."
+          ]
+        }
+      ]
+    },
+    "card-2022-1-klinik-42": {
+      "title": "İntrakraniyal kanamalar",
+      "subject": "Küçük Stajlar",
+      "sections": [
+        {
+          "heading": "Temel bilgiler",
+          "points": [
+            "Subdural hematom hilal biçiminde, epidural hematom genellikle bikonvekstir."
+          ]
+        },
+        {
+          "heading": "Şık analizi ve ayırıcı bilgiler",
+          "points": [
+            "A. Subdural: parankime doğru konkav",
+            "B. Subaraknoid: sulkus ve sisternalar",
+            "C. Parankimal: beyin dokusu içinde",
+            "D. Epidural: lentiform",
+            "E. Parafalsin: falks komşuluğu"
+          ]
+        },
+        {
+          "heading": "TUS'ta karıştırma",
+          "points": [
+            "Subdural kanama sıklıkla köprü venlerinden kaynaklanır."
+          ]
+        }
+      ]
+    },
+    "card-2022-1-klinik-47": {
+      "title": "Serotonin sendromu",
+      "subject": "Pediatri",
+      "sections": [
+        {
+          "heading": "Temel bilgiler",
+          "points": [
+            "Serotonerjik aşırılık nöromüsküler hiperaktivite, otonomik değişiklik ve mental durum bozukluğu yapar."
+          ]
+        },
+        {
+          "heading": "Şık analizi ve ayırıcı bilgiler",
+          "points": [
+            "A. Diyare olabilir",
+            "B. Hipertermi olabilir",
+            "C. Miyoklonus olabilir",
+            "D. Otonomik düzensizlik tipik",
+            "E. Hipoaktif refleksler tipik değil"
+          ]
+        },
+        {
+          "heading": "TUS'ta karıştırma",
+          "points": [
+            "Klonus ve hiperrefleksi önemli ayırıcı bulgulardır."
+          ]
+        }
+      ]
+    },
+    "card-2022-1-klinik-58": {
+      "title": "Yenidoğanda solunum sıkıntısı",
+      "subject": "Pediatri",
+      "sections": [
+        {
+          "heading": "Temel bilgiler",
+          "points": [
+            "Term yenidoğanda erken solunum sıkıntısının enfeksiyöz, yapısal ve genetik nedenleri vardır."
+          ]
+        },
+        {
+          "heading": "Şık analizi ve ayırıcı bilgiler",
+          "points": [
+            "A. Siliyer diskinezi erken sıkıntı yapabilir",
+            "B. Kistik fibroziste ilk 24 saatte solunum sıkıntısı daha az tipik",
+            "C. Sürfaktan kusuru erken başlayabilir",
+            "D. Diyafragma hernisi pulmoner hipoplazi yapar",
+            "E. Konjenital pnömoni erken başlayabilir"
+          ]
+        },
+        {
+          "heading": "TUS'ta karıştırma",
+          "points": [
+            "Kistik fibrozis yenidoğanda mekonyum ileusuyla ortaya çıkabilir."
+          ]
+        }
+      ]
+    },
+    "card-2022-1-klinik-72": {
+      "title": "Nokta mutasyonları",
+      "subject": "Pediatri",
+      "sections": [
+        {
+          "heading": "Temel bilgiler",
+          "points": [
+            "Missense mutasyon kodlanan aminoasidi değiştirir."
+          ]
+        },
+        {
+          "heading": "Şık analizi ve ayırıcı bilgiler",
+          "points": [
+            "A. Missense aminoasit değişimi",
+            "B. Nonsense erken stop kodonu",
+            "C. Silent aminoasit değişmez",
+            "D. Synonymous aynı aminoasit",
+            "E. İnsersiyon baz eklenmesi"
+          ]
+        },
+        {
+          "heading": "TUS'ta karıştırma",
+          "points": [
+            "İnsersiyon üç bazın katı değilse okuma çerçevesi kayabilir."
+          ]
+        }
+      ]
+    },
+    "card-2022-1-klinik-75": {
+      "title": "Düzeltilmiş kalsiyum",
+      "subject": "Genel Cerrahi",
+      "sections": [
+        {
+          "heading": "Temel bilgiler",
+          "points": [
+            "Sınav formülü: ölçülen Ca + 0,8 × (normal albümin − ölçülen albümin)."
+          ]
+        },
+        {
+          "heading": "Şık analizi ve ayırıcı bilgiler",
+          "points": [
+            "A. 9,1: 7,5 + 0,8 × 2",
+            "B. 8,3: verilen farkla uyumsuz",
+            "C. 6,7: yanlış yönde düzeltme",
+            "D. 5,9: yanlış yönde düzeltme",
+            "E. 7,5: düzeltilmemiş değer"
+          ]
+        },
+        {
+          "heading": "TUS'ta karıştırma",
+          "points": [
+            "Kritik hastalarda iyonize kalsiyum ölçümü daha güvenilirdir."
+          ]
+        }
+      ]
+    },
+    "card-2022-1-klinik-79": {
+      "title": "Anestezi indüksiyonu",
+      "subject": "Genel Cerrahi",
+      "sections": [
+        {
+          "heading": "Temel bilgiler",
+          "points": [
+            "İntravenöz ve inhalasyon anestezikleri farklı uygulama yollarına sahiptir."
+          ]
+        },
+        {
+          "heading": "Şık analizi ve ayırıcı bilgiler",
+          "points": [
+            "A. Midazolam IV kullanılabilir",
+            "B. İzofluran volatil inhalasyon ajanı",
+            "C. Etomidat IV",
+            "D. Propofol IV",
+            "E. Ketamin IV kullanılabilir"
+          ]
+        },
+        {
+          "heading": "TUS'ta karıştırma",
+          "points": [
+            "İzofluran rutin IV indüksiyon ajanı değildir."
+          ]
+        }
+      ]
+    },
+    "card-2022-1-klinik-92": {
+      "title": "Couinaud karaciğer segmentleri",
+      "subject": "Genel Cerrahi",
+      "sections": [
+        {
+          "heading": "Temel bilgiler",
+          "points": [
+            "Cantlie çizgisi fonksiyonel sağ ve sol karaciğeri ayırır."
+          ]
+        },
+        {
+          "heading": "Şık analizi ve ayırıcı bilgiler",
+          "points": [
+            "A. VI sağ posterior inferior",
+            "B. II sol lateral superior",
+            "C. III sol lateral inferior",
+            "D. IV sol medial",
+            "E. V sağ anterior inferior"
+          ]
+        },
+        {
+          "heading": "TUS'ta karıştırma",
+          "points": [
+            "Segment IV falsiform ligaman ile Cantlie çizgisi arasındadır."
+          ]
+        }
+      ]
+    },
+    "card-2022-1-klinik-103": {
+      "title": "Optik kiazma basısı",
+      "subject": "Genel Cerrahi",
+      "sections": [
+        {
+          "heading": "Temel bilgiler",
+          "points": [
+            "Kiazmadaki çaprazlaşan nazal retinal lifler temporal görme alanını taşır."
+          ]
+        },
+        {
+          "heading": "Şık analizi ve ayırıcı bilgiler",
+          "points": [
+            "A. Bitemporal hemianopsi tipik",
+            "B. Sağ homonim retrokiazmal sol lezyon",
+            "C. Sol homonim retrokiazmal sağ lezyon",
+            "D. Bilateral alt nazal kayıp tipik değil",
+            "E. Tek üst nazal kadran kaybı tipik değil"
+          ]
+        },
+        {
+          "heading": "TUS'ta karıştırma",
+          "points": [
+            "Hipofiz makroadenomu kiazmaya aşağıdan basabilir."
+          ]
+        }
+      ]
+    },
+    "card-2022-1-klinik-110": {
+      "title": "Fetal dolaşım",
+      "subject": "Kadın Hastalıkları ve Doğum",
+      "sections": [
+        {
+          "heading": "Temel bilgiler",
+          "points": [
+            "Plasentadan gelen oksijenli kan umbilikal ven ve duktus venozus üzerinden taşınır."
+          ]
+        },
+        {
+          "heading": "Şık analizi ve ayırıcı bilgiler",
+          "points": [
+            "A. Umbilikal arterler plasentaya düşük oksijenli kan taşır",
+            "B. Asendan aorta karışmış kan taşır",
+            "C. Pulmoner arter daha düşük oksijenli",
+            "D. Duktus venozus yüksek oksijenli kan taşır",
+            "E. SVC düşük oksijenli dönüş"
+          ]
+        },
+        {
+          "heading": "TUS'ta karıştırma",
+          "points": [
+            "Foramen ovale oksijenli kanın sol kalbe yönlenmesini sağlar."
+          ]
+        }
+      ]
+    },
+    "card-2022-1-temel-4": {
+      "title": "Subakromiyal sıkışma",
+      "subject": "Anatomi",
+      "sections": [
+        {
+          "heading": "Temel bilgiler",
+          "points": [
+            "Korakoakromiyal ark altında supraspinatus tendonu ve subakromiyal bursa bulunur."
+          ]
+        },
+        {
+          "heading": "Şık analizi ve ayırıcı bilgiler",
+          "points": [
+            "A. Anulare radius başı çevresinde",
+            "B. Korakoakromiyal ligament arkı oluşturur",
+            "C. Akromiyoklaviküler ligament eklemi destekler",
+            "D. Trapezoid korakoklaviküler ligament parçası",
+            "E. Superior transvers skapular ligament sinir geçişiyle ilişkili"
+          ]
+        },
+        {
+          "heading": "TUS'ta karıştırma",
+          "points": [
+            "Tekrarlayan baş üstü hareketler sıkışma semptomlarını artırabilir."
+          ]
+        }
+      ]
+    },
+    "card-2022-1-temel-16": {
+      "title": "Osteoprogenitör hücreler",
+      "subject": "Histoloji ve Embriyoloji",
+      "sections": [
+        {
+          "heading": "Temel bilgiler",
+          "points": [
+            "Periostun iç tabakası ve endost osteojenik öncüller içerir."
+          ]
+        },
+        {
+          "heading": "Şık analizi ve ayırıcı bilgiler",
+          "points": [
+            "A. Lakuna osteosit içerir",
+            "B. Konsentrik lameller osteon yapısı",
+            "C. Sirkumferansiyel lameller çevresel kemik",
+            "D. İnterstisyel lameller eski osteon kalıntıları",
+            "E. Periost osteoprogenitör içerir"
+          ]
+        },
+        {
+          "heading": "TUS'ta karıştırma",
+          "points": [
+            "Osteoblast kemik matriksi sentezler."
+          ]
+        }
+      ]
+    },
+    "card-2022-1-temel-36": {
+      "title": "Mikofenolik asit",
+      "subject": "Biyokimya",
+      "sections": [
+        {
+          "heading": "Temel bilgiler",
+          "points": [
+            "İnozin monofosfat dehidrogenaz (IMPDH) inhibisyonu guanozin nükleotid sentezini azaltır."
+          ]
+        },
+        {
+          "heading": "Şık analizi ve ayırıcı bilgiler",
+          "points": [
+            "A. IMP dehidrogenaz hedef",
+            "B. Adenilosüksinat sentetaz AMP yolunda",
+            "C. Adenilosüksinat liyaz AMP ve pürin yolunda",
+            "D. PRPP amidotransferaz erken basamak",
+            "E. GAR sentetaz erken basamak"
+          ]
+        },
+        {
+          "heading": "TUS'ta karıştırma",
+          "points": [
+            "Sorudaki inozitol ifadesi yerine doğru biyokimyasal ad inozin monofosfattır."
+          ]
+        }
+      ]
+    },
+    "card-2022-1-temel-43": {
+      "title": "Asetoasetik asit",
+      "subject": "Biyokimya",
+      "sections": [
+        {
+          "heading": "Temel bilgiler",
+          "points": [
+            "Karaciğer mitokondrisinde ketogenezle oluşan asidik keton cismidir."
+          ]
+        },
+        {
+          "heading": "Şık analizi ve ayırıcı bilgiler",
+          "points": [
+            "A. Tüm mitokondrili hücrelerde sentezlenmez",
+            "B. Proton vererek pH düşürebilir",
+            "C. İnsülin ketogenezi baskılar",
+            "D. Net glukoz sentezine substrat değildir",
+            "E. Eritrosit mitokondrisizdir"
+          ]
+        },
+        {
+          "heading": "TUS'ta karıştırma",
+          "points": [
+            "Karaciğer SCOT eksikliği nedeniyle ketonları enerji için kullanamaz."
+          ]
+        }
+      ]
+    },
+    "card-2022-1-temel-56": {
+      "title": "Sterilizasyon güvence düzeyi",
+      "subject": "Mikrobiyoloji",
+      "sections": [
+        {
+          "heading": "Temel bilgiler",
+          "points": [
+            "SAL 10 üzeri eksi 6, sterilizasyon sonrası canlı mikroorganizma kalma olasılığının milyonda bir düzeyinde olmasıdır."
+          ]
+        },
+        {
+          "heading": "Şık analizi ve ayırıcı bilgiler",
+          "points": [
+            "A. 10⁻⁴ hedef değil",
+            "B. 10⁻⁵ hedef değil",
+            "C. 10⁻⁶ standart hedef",
+            "D. 10⁻⁷ daha düşük olasılık",
+            "E. 10⁻⁸ daha düşük olasılık"
+          ]
+        },
+        {
+          "heading": "TUS'ta karıştırma",
+          "points": [
+            "Sterilizasyon dezenfeksiyondan farklıdır."
+          ]
+        }
+      ]
+    },
+    "card-2022-1-temel-67": {
+      "title": "Koronavirüs sınıflaması",
+      "subject": "Mikrobiyoloji",
+      "sections": [
+        {
+          "heading": "Temel bilgiler",
+          "points": [
+            "İnsan alfa koronavirüsleri 229E ve NL63'tür."
+          ]
+        },
+        {
+          "heading": "Şık analizi ve ayırıcı bilgiler",
+          "points": [
+            "A. SARS-CoV beta",
+            "B. HKU1 beta",
+            "C. OC43 beta",
+            "D. 229E alfa",
+            "E. MERS-CoV beta"
+          ]
+        },
+        {
+          "heading": "TUS'ta karıştırma",
+          "points": [
+            "SARS-CoV-2 de beta koronavirüstür."
+          ]
+        }
+      ]
+    },
+    "card-2022-1-temel-82": {
+      "title": "Polisitemi ve EPO",
+      "subject": "Patoloji",
+      "sections": [
+        {
+          "heading": "Temel bilgiler",
+          "points": [
+            "Primer polisitemide EPO genellikle düşük, sekonder polisitemide yüksek olabilir."
+          ]
+        },
+        {
+          "heading": "Şık analizi ve ayırıcı bilgiler",
+          "points": [
+            "A. Polisitemia vera EPO düşük",
+            "B. Sağ kalp yetmezliğinde eşlik eden hipoksi etkili olabilir",
+            "C. KOAH hipoksiyle EPO artırabilir",
+            "D. Renal hücreli kanser EPO üretebilir",
+            "E. Yüksek rakım hipoksisi EPO artırır"
+          ]
+        },
+        {
+          "heading": "TUS'ta karıştırma",
+          "points": [
+            "Polisitemia vera sıklıkla JAK2 mutasyonuyla ilişkilidir."
+          ]
+        }
+      ]
+    },
+    "card-2022-1-temel-94": {
+      "title": "Obezite ve adipokinler",
+      "subject": "Patoloji",
+      "sections": [
+        {
+          "heading": "Temel bilgiler",
+          "points": [
+            "Adiponektin insülin duyarlılığını destekler ve obezitede genellikle azalır."
+          ]
+        },
+        {
+          "heading": "Şık analizi ve ayırıcı bilgiler",
+          "points": [
+            "A. Trigliserid sıklıkla artar",
+            "B. Adiponektin azalır",
+            "C. TNF-alfa inflamasyonla artabilir",
+            "D. Açlık ghrelin düzeyi de obezitede azalabilir",
+            "E. Serbest IGF-1 değişken"
+          ]
+        },
+        {
+          "heading": "TUS'ta karıştırma",
+          "points": [
+            "Ghrelin seçeneği de biyolojik olarak tartışmalıdır; arşiv anahtarı adiponektindir."
+          ]
+        }
+      ]
+    },
+    "card-2022-1-temel-97": {
+      "title": "Hepatik stellat hücre",
+      "subject": "Patoloji",
+      "sections": [
+        {
+          "heading": "Temel bilgiler",
+          "points": [
+            "Hasarla aktive olan stellat hücreler miyofibroblast benzeri fenotipe geçip kollajen üretir."
+          ]
+        },
+        {
+          "heading": "Şık analizi ve ayırıcı bilgiler",
+          "points": [
+            "A. Lenfosit inflamasyonu düzenler",
+            "B. Kupffer makrofajdır",
+            "C. Endotel sinüzoidal bariyer",
+            "D. Stellat temel fibrogenik hücre",
+            "E. Hepatosit parankim hücresi"
+          ]
+        },
+        {
+          "heading": "TUS'ta karıştırma",
+          "points": [
+            "İstirahatte stellat hücre A vitamini depolar."
+          ]
+        }
+      ]
+    },
+    "card-2022-1-temel-104": {
+      "title": "Donepezil",
+      "subject": "Farmakoloji",
+      "sections": [
+        {
+          "heading": "Temel bilgiler",
+          "points": [
+            "Asetilkolinesteraz inhibisyonuyla sinaptik asetilkolini artırır."
+          ]
+        },
+        {
+          "heading": "Şık analizi ve ayırıcı bilgiler",
+          "points": [
+            "A. Sentezi doğrudan artırmaz",
+            "B. Veziküler alım hedef değil",
+            "C. Salınım hedef değil",
+            "D. Reseptör agonisti değil",
+            "E. Yıkımı inhibe eder"
+          ]
+        },
+        {
+          "heading": "TUS'ta karıştırma",
+          "points": [
+            "Rivastigmin ve galantamin de kolinesteraz inhibitörleridir."
+          ]
+        }
+      ]
+    },
+    "card-2022-1-temel-115": {
+      "title": "Flutamid",
+      "subject": "Farmakoloji",
+      "sections": [
+        {
+          "heading": "Temel bilgiler",
+          "points": [
+            "Nonsteroidal androjen reseptör antagonistidir."
+          ]
+        },
+        {
+          "heading": "Şık analizi ve ayırıcı bilgiler",
+          "points": [
+            "A. Flutamid potent antagonist",
+            "B. Finasterid 5-alfa redüktaz inhibitörü",
+            "C. Siproteron steroidal antiandrojen",
+            "D. Ketokonazol steroid sentezini azaltır",
+            "E. Spironolakton mineralokortikoid ve androjen reseptör etkileri gösterir"
+          ]
+        },
+        {
+          "heading": "TUS'ta karıştırma",
+          "points": [
+            "Flutamid hepatotoksisite nedeniyle hirşutizmde rutin tercih edilmez."
+          ]
+        }
+      ]
+    },
+    "card-2022-1-temel-119": {
+      "title": "İnhale aztreonam",
+      "subject": "Farmakoloji",
+      "sections": [
+        {
+          "heading": "Temel bilgiler",
+          "points": [
+            "Monobaktam aztreonam gram negatif aerob bakterilere etkilidir."
+          ]
+        },
+        {
+          "heading": "Şık analizi ve ayırıcı bilgiler",
+          "points": [
+            "A. Tikarsilin antipseudomonal penisilin",
+            "B. Meropenem karbapenem",
+            "C. Seftolozan sefalosporin",
+            "D. Aztreonam lizin inhalasyon formu vardır",
+            "E. Sefazolin Pseudomonas'a etkili değil"
+          ]
+        },
+        {
+          "heading": "TUS'ta karıştırma",
+          "points": [
+            "Kistik fibroziste kronik Pseudomonas enfeksiyonunda inhale antibiyotikler kullanılabilir."
+          ]
+        }
+      ]
+    },
+    "card-2022-2-klinik-1": {
+      "title": "Sistemik hastalık ve menenjit",
+      "subject": "Dahiliye",
+      "sections": [
+        {
+          "heading": "Temel bilgiler",
+          "points": [
+            "Otoinflamatuvar ve otoimmün hastalıklarda aseptik menenjit görülebilir."
+          ]
+        },
+        {
+          "heading": "Şık analizi ve ayırıcı bilgiler",
+          "points": [
+            "A. Still hastalığında daha nadir",
+            "B. Behçet nörolojik tutulum yapabilir",
+            "C. VKH meningeal bulgu yapabilir",
+            "D. Nörosarkoidoz menenjit yapabilir",
+            "E. SLE aseptik menenjit yapabilir"
+          ]
+        },
+        {
+          "heading": "TUS'ta karıştırma",
+          "points": [
+            "Enfeksiyöz nedenler dışlanmadan aseptik menenjit kabul edilmez."
+          ]
+        }
+      ]
+    },
+    "card-2022-2-klinik-14": {
+      "title": "Kronik pankreatit",
+      "subject": "Dahiliye",
+      "sections": [
+        {
+          "heading": "Temel bilgiler",
+          "points": [
+            "Yapısal görüntüleme ve ekzokrin fonksiyon testleri tanıya katkı verir."
+          ]
+        },
+        {
+          "heading": "Şık analizi ve ayırıcı bilgiler",
+          "points": [
+            "A. Serum amilaz normal olabilir",
+            "B. Fekal elastaz ekzokrin yetersizlik",
+            "C. Dışkı yağı malabsorpsiyon",
+            "D. BT kalsifikasyon ve yapısal değişiklik",
+            "E. EUS erken yapısal değişiklik"
+          ]
+        },
+        {
+          "heading": "TUS'ta karıştırma",
+          "points": [
+            "Normal amilaz kronik pankreatiti dışlamaz."
+          ]
+        }
+      ]
+    },
+    "card-2022-2-klinik-26": {
+      "title": "Glomerüler filtrasyon",
+      "subject": "Dahiliye",
+      "sections": [
+        {
+          "heading": "Temel bilgiler",
+          "points": [
+            "GFR filtrasyon katsayısı ve net filtrasyon basıncıyla belirlenir."
+          ]
+        },
+        {
+          "heading": "Şık analizi ve ayırıcı bilgiler",
+          "points": [
+            "A. Plazma akımı azalması genellikle GFR'yi azaltır",
+            "B. Hidrostatik basınç azalması GFR'yi azaltır",
+            "C. Kapiller onkotik basınç azalması GFR'yi artırır",
+            "D. Permeabilite azalması Kf'yi azaltır",
+            "E. Yüzey alanı azalması Kf'yi azaltır"
+          ]
+        },
+        {
+          "heading": "TUS'ta karıştırma",
+          "points": [
+            "Bowman boşluğu hidrostatik basıncı filtrasyona karşı koyar."
+          ]
+        }
+      ]
+    },
+    "card-2022-2-klinik-37": {
+      "title": "Derin ısıtma modaliteleri",
+      "subject": "Küçük Stajlar",
+      "sections": [
+        {
+          "heading": "Temel bilgiler",
+          "points": [
+            "Terapötik ultrason uygun parametrelerle derin dokularda termal etki oluşturabilir."
+          ]
+        },
+        {
+          "heading": "Şık analizi ve ayırıcı bilgiler",
+          "points": [
+            "A. Parafin yüzeyel",
+            "B. Sıcak paket yüzeyel",
+            "C. Hidroterapi çoğunlukla yüzeyel",
+            "D. İnfrared yüzeyel",
+            "E. Ultrason derin ısıtma"
+          ]
+        },
+        {
+          "heading": "TUS'ta karıştırma",
+          "points": [
+            "Diyatermi de derin ısıtma yöntemidir."
+          ]
+        }
+      ]
+    },
+    "card-2022-2-klinik-49": {
+      "title": "Mekonyum ileusu",
+      "subject": "Pediatri",
+      "sections": [
+        {
+          "heading": "Temel bilgiler",
+          "points": [
+            "Yoğun mekonyum distal ileumda obstrüksiyon yapar ve kistik fibrozisle güçlü ilişkilidir."
+          ]
+        },
+        {
+          "heading": "Şık analizi ve ayırıcı bilgiler",
+          "points": [
+            "A. İleal atrezi yapısal tıkanıklık",
+            "B. Hirschsprung agangliyonoz",
+            "C. Malrotasyon volvulus riski",
+            "D. Pilor atrezisi proksimal obstrüksiyon",
+            "E. Mekonyum ileusu CF araştırmasını gerektirir"
+          ]
+        },
+        {
+          "heading": "TUS'ta karıştırma",
+          "points": [
+            "Safralı kusma yenidoğanda acil değerlendirme gerektirir."
+          ]
+        }
+      ]
+    },
+    "card-2022-2-klinik-60": {
+      "title": "Williams sendromu",
+      "subject": "Pediatri",
+      "sections": [
+        {
+          "heading": "Temel bilgiler",
+          "points": [
+            "7q11.23 mikrodelesyonu elastin genini içerir; supravalvüler aort stenozu tipiktir."
+          ]
+        },
+        {
+          "heading": "Şık analizi ve ayırıcı bilgiler",
+          "points": [
+            "A. Turner koarktasyonla ilişkili",
+            "B. Williams hiperkalsemi ve supravalvüler stenoz",
+            "C. Frajil X FMR1",
+            "D. DiGeorge hipokalsemi ve konotrunkal kusurlar",
+            "E. Alagille kolestaz ve pulmoner stenoz"
+          ]
+        },
+        {
+          "heading": "TUS'ta karıştırma",
+          "points": [
+            "Williams'ta gelişimsel ve karakteristik yüz bulguları görülebilir."
+          ]
+        }
+      ]
+    },
+    "card-2022-2-klinik-73": {
+      "title": "Kristalloid sodyum içeriği",
+      "subject": "Genel Cerrahi",
+      "sections": [
+        {
+          "heading": "Temel bilgiler",
+          "points": [
+            "Ringer laktat yaklaşık 130 mmol/L sodyum içerir."
+          ]
+        },
+        {
+          "heading": "Şık analizi ve ayırıcı bilgiler",
+          "points": [
+            "A. Serum fizyolojik 154",
+            "B. Ringer laktat 130",
+            "C. Plasma-Lyte A 140",
+            "D. Normosol-R 140",
+            "E. Ekstraselüler sıvı yaklaşık 135-145"
+          ]
+        },
+        {
+          "heading": "TUS'ta karıştırma",
+          "points": [
+            "Dengeli kristalloidlerin elektrolit içerikleri farklıdır."
+          ]
+        }
+      ]
+    },
+    "card-2022-2-klinik-84": {
+      "title": "Primer hiperaldosteronizm",
+      "subject": "Genel Cerrahi",
+      "sections": [
+        {
+          "heading": "Temel bilgiler",
+          "points": [
+            "Otonom aldosteron üretimi hipertansiyon, potasyum kaybı ve renin baskılanmasına yol açar."
+          ]
+        },
+        {
+          "heading": "Şık analizi ve ayırıcı bilgiler",
+          "points": [
+            "A. Ateroskleroz özgül hipokalemi nedeni değil",
+            "B. Cushing hipokalemi yapabilir",
+            "C. Renal arter stenozu sekonder aldosteronizm",
+            "D. Conn primer hiperaldosteronizm",
+            "E. Adrenal yetmezlik sıklıkla hiperkalemi"
+          ]
+        },
+        {
+          "heading": "TUS'ta karıştırma",
+          "points": [
+            "Aldosteron-renin oranı taramada kullanılır."
+          ]
+        }
+      ]
+    },
+    "card-2022-2-klinik-102": {
+      "title": "Wilms tümörü",
+      "subject": "Genel Cerrahi",
+      "sections": [
+        {
+          "heading": "Temel bilgiler",
+          "points": [
+            "Nefroblastom çocuklukta abdominal kitleyle ortaya çıkabilir."
+          ]
+        },
+        {
+          "heading": "Şık analizi ve ayırıcı bilgiler",
+          "points": [
+            "A. Hematüri olabilir",
+            "B. Hipertansiyon olabilir",
+            "C. Varikosel venöz basıyla olabilir",
+            "D. İleus daha az tipik",
+            "E. Karında kitle tipik"
+          ]
+        },
+        {
+          "heading": "TUS'ta karıştırma",
+          "points": [
+            "Aniridi ve hemihiperplazi bazı predispozisyon sendromlarında görülür."
+          ]
+        }
+      ]
+    },
+    "card-2022-2-klinik-106": {
+      "title": "Bosniak sınıflaması",
+      "subject": "Küçük Stajlar",
+      "sections": [
+        {
+          "heading": "Temel bilgiler",
+          "points": [
+            "Kontrastlanan kalın veya düzensiz duvar ve septalar Bosniak III ile uyumludur."
+          ]
+        },
+        {
+          "heading": "Şık analizi ve ayırıcı bilgiler",
+          "points": [
+            "A. I basit kist",
+            "B. II minimal kompleks",
+            "C. IIF görüntüleme takibi",
+            "D. III belirsiz malignite riski",
+            "E. IV kontrastlanan nodül içerir"
+          ]
+        },
+        {
+          "heading": "TUS'ta karıştırma",
+          "points": [
+            "Malignite oranı sınıflama sürümü ve hasta seçimine göre değişir."
+          ]
+        }
+      ]
+    },
+    "card-2022-2-klinik-118": {
+      "title": "İnfertilite değerlendirmesi",
+      "subject": "Kadın Hastalıkları ve Doğum",
+      "sections": [
+        {
+          "heading": "Temel bilgiler",
+          "points": [
+            "Çift birlikte değerlendirilir; ovulasyon, tüpler ve semen analizi temel bileşenlerdir."
+          ]
+        },
+        {
+          "heading": "Şık analizi ve ayırıcı bilgiler",
+          "points": [
+            "A. HSG tüp açıklığı",
+            "B. Spermiogram erkek faktörü",
+            "C. Erken foliküler rezerv testleri kullanılabilir",
+            "D. Luteal faz için endometrial biyopsi rutin önerilmez",
+            "E. Antral folikül sayımı rezerv değerlendirmesi"
+          ]
+        },
+        {
+          "heading": "TUS'ta karıştırma",
+          "points": [
+            "Önceki gebelik sekonder infertiliteyi düşündürür."
+          ]
+        }
+      ]
+    },
+    "card-2022-2-klinik-119": {
+      "title": "Kolposkopi",
+      "subject": "Kadın Hastalıkları ve Doğum",
+      "sections": [
+        {
+          "heading": "Temel bilgiler",
+          "points": [
+            "Alt genital sistem epitelinin büyütülerek incelenmesini sağlar."
+          ]
+        },
+        {
+          "heading": "Şık analizi ve ayırıcı bilgiler",
+          "points": [
+            "A. Vulva değerlendirilebilir",
+            "B. Vajen değerlendirilebilir",
+            "C. Serviks temel kullanım",
+            "D. Perianal alan büyütmeli incelemeyle değerlendirilebilir",
+            "E. Endometrium kolposkopiyle değerlendirilmez"
+          ]
+        },
+        {
+          "heading": "TUS'ta karıştırma",
+          "points": [
+            "Endometrium için örnekleme veya histeroskopi kullanılabilir."
+          ]
+        }
+      ]
+    },
+    "card-2022-2-temel-3": {
+      "title": "Vena cava inferior ve adrenal venler",
+      "subject": "Anatomi",
+      "sections": [
+        {
+          "heading": "Temel bilgiler",
+          "points": [
+            "Sol adrenal ven sol renal vene, sağ adrenal ven doğrudan VCI'ya dökülür."
+          ]
+        },
+        {
+          "heading": "Şık analizi ve ayırıcı bilgiler",
+          "points": [
+            "A. Gastrik ven portal sisteme",
+            "B. Sol suprarenal ven renal ven üzerinden tıkanıklığın altında",
+            "C. Sağ hepatik ven daha üstte",
+            "D. Portal ven ayrı sistem",
+            "E. Sağ inferior frenik ven drenajı değişken"
+          ]
+        },
+        {
+          "heading": "TUS'ta karıştırma",
+          "points": [
+            "Sol renal ven basıncı artınca sol adrenal ve gonadal venler etkilenebilir."
+          ]
+        }
+      ]
+    },
+    "card-2022-2-temel-20": {
+      "title": "Endolenf",
+      "subject": "Histoloji ve Embriyoloji",
+      "sections": [
+        {
+          "heading": "Temel bilgiler",
+          "points": [
+            "Koklear stria vascularis potasyumdan zengin endolenfi üretir."
+          ]
+        },
+        {
+          "heading": "Şık analizi ve ayırıcı bilgiler",
+          "points": [
+            "A. Lamina spiralis destek yapısı",
+            "B. Modiolus kemik eksen",
+            "C. Stria vascularis endolenf üretir",
+            "D. Spiral limbus destek yapısı",
+            "E. Baziler membran Corti organını taşır"
+          ]
+        },
+        {
+          "heading": "TUS'ta karıştırma",
+          "points": [
+            "Perilenf sodyumdan, endolenf potasyumdan zengindir."
+          ]
+        }
+      ]
+    },
+    "card-2022-2-temel-30": {
+      "title": "Büyüme hormonu sekresyonu",
+      "subject": "Fizyoloji",
+      "sections": [
+        {
+          "heading": "Temel bilgiler",
+          "points": [
+            "GH pulsatil salınır; hiperglisemi sekresyonu baskılar."
+          ]
+        },
+        {
+          "heading": "Şık analizi ve ayırıcı bilgiler",
+          "points": [
+            "A. Ghrelin uyarır",
+            "B. Hiperglisemi baskılar",
+            "C. Egzersiz uyarır",
+            "D. Arjinin uyarabilir",
+            "E. REM uykusu GH pikinin tipik evresi değildir"
+          ]
+        },
+        {
+          "heading": "TUS'ta karıştırma",
+          "points": [
+            "En belirgin uyku ilişkili GH salınımı derin NREM uykusundadır."
+          ]
+        }
+      ]
+    },
+    "card-2022-2-temel-36": {
+      "title": "İnozin monofosfat",
+      "subject": "Biyokimya",
+      "sections": [
+        {
+          "heading": "Temel bilgiler",
+          "points": [
+            "IMP de novo pürin sentezinin AMP ve GMP için ortak öncülüdür."
+          ]
+        },
+        {
+          "heading": "Şık analizi ve ayırıcı bilgiler",
+          "points": [
+            "A. Adenin AMP bazı",
+            "B. Guanin GMP bazı",
+            "C. Hipoksantin IMP bazı",
+            "D. Adenilsüksinat ara metabolit",
+            "E. 7-metilguanin mRNA kap yapısıyla ilişkili"
+          ]
+        },
+        {
+          "heading": "TUS'ta karıştırma",
+          "points": [
+            "IMP'den AMP ve GMP ayrı dallarla oluşur."
+          ]
+        }
+      ]
+    },
+    "card-2022-2-temel-47": {
+      "title": "Adrenal medulla uyarısı",
+      "subject": "Biyokimya",
+      "sections": [
+        {
+          "heading": "Temel bilgiler",
+          "points": [
+            "Pregangliyonik sempatik lifler asetilkolin salgılayıp kromaffin hücre nikotinik reseptörlerini uyarır."
+          ]
+        },
+        {
+          "heading": "Şık analizi ve ayırıcı bilgiler",
+          "points": [
+            "A. Dopamin katekolamin öncülü",
+            "B. Serotonin temel sinaptik aracı değil",
+            "C. Asetilkolin temel aracı",
+            "D. GABA temel aracı değil",
+            "E. Glutamin temel aracı değil"
+          ]
+        },
+        {
+          "heading": "TUS'ta karıştırma",
+          "points": [
+            "Kromaffin hücreler modifiye postgangliyonik sempatik hücrelerdir."
+          ]
+        }
+      ]
+    },
+    "card-2022-2-temel-56": {
+      "title": "Akridin oranj",
+      "subject": "Mikrobiyoloji",
+      "sections": [
+        {
+          "heading": "Temel bilgiler",
+          "points": [
+            "Nükleik asitlere bağlanan floresan boya mikroorganizmaları hücre duvarından bağımsız gösterebilir."
+          ]
+        },
+        {
+          "heading": "Şık analizi ve ayırıcı bilgiler",
+          "points": [
+            "A. Akridin oranj DNA/RNA boyar",
+            "B. Kalkoflor beyazı mantar duvarı",
+            "C. Auramin O aside dirençli bakteriler",
+            "D. Rodamin B klasik nükleik asit boyası değil",
+            "E. FITC antikor işaretlemede kullanılabilir"
+          ]
+        },
+        {
+          "heading": "TUS'ta karıştırma",
+          "points": [
+            "Mycoplasma hücre duvarı içermez."
+          ]
+        }
+      ]
+    },
+    "card-2022-2-temel-61": {
+      "title": "Stafilokok eksfoliatif toksini",
+      "subject": "Mikrobiyoloji",
+      "sections": [
+        {
+          "heading": "Temel bilgiler",
+          "points": [
+            "Eksfoliatif toksin desmoglein 1'i parçalayarak yüzeyel epidermal ayrışma yapar."
+          ]
+        },
+        {
+          "heading": "Şık analizi ve ayırıcı bilgiler",
+          "points": [
+            "A. Sellülit doku enfeksiyonu",
+            "B. Toksik şok süperantijen",
+            "C. Büllöz impetigo eksfoliatif toksin",
+            "D. Osteomiyelit kemik enfeksiyonu",
+            "E. Nekrotizan pnömonide lökosidinler rol oynayabilir"
+          ]
+        },
+        {
+          "heading": "TUS'ta karıştırma",
+          "points": [
+            "Yaygın toksin etkisi haşlanmış deri sendromuna neden olur."
+          ]
+        }
+      ]
+    },
+    "card-2022-2-temel-74": {
+      "title": "Toll-like reseptörler",
+      "subject": "Mikrobiyoloji",
+      "sections": [
+        {
+          "heading": "Temel bilgiler",
+          "points": [
+            "Endozomal TLR3 çift sarmallı RNA'yı tanır."
+          ]
+        },
+        {
+          "heading": "Şık analizi ve ayırıcı bilgiler",
+          "points": [
+            "A. TLR3 dsRNA",
+            "B. TLR4 LPS",
+            "C. TLR5 flagellin",
+            "D. TLR6 TLR2 ile diasil lipopeptidler",
+            "E. TLR10 immün düzenleme ile ilişkili"
+          ]
+        },
+        {
+          "heading": "TUS'ta karıştırma",
+          "points": [
+            "TLR7/8 tek sarmallı RNA, TLR9 CpG DNA tanır."
+          ]
+        }
+      ]
+    },
+    "card-2022-2-temel-90": {
+      "title": "Diyabetik nefropati",
+      "subject": "Patoloji",
+      "sections": [
+        {
+          "heading": "Temel bilgiler",
+          "points": [
+            "Mezangial genişleme, bazal membran kalınlaşması ve nodüler skleroz tipiktir."
+          ]
+        },
+        {
+          "heading": "Şık analizi ve ayırıcı bilgiler",
+          "points": [
+            "A. Diffüz mezangial artış tipik",
+            "B. Nodüler skleroz tipik",
+            "C. GBM kalınlaşması tipik",
+            "D. Afferent ve efferent hiyalinoz tipik vasküler bulgu",
+            "E. Subepitelyal granüler immün kompleks tipik değil"
+          ]
+        },
+        {
+          "heading": "TUS'ta karıştırma",
+          "points": [
+            "Kimmelstiel-Wilson nodülleri diyabetik glomerülosklerozla ilişkilidir."
+          ]
+        }
+      ]
+    },
+    "card-2022-2-temel-107": {
+      "title": "Valproat ve ilaç etkileşimi",
+      "subject": "Farmakoloji",
+      "sections": [
+        {
+          "heading": "Temel bilgiler",
+          "points": [
+            "Valproat CYP2C9 ve bazı glukuronidasyon yollarını inhibe edebilir."
+          ]
+        },
+        {
+          "heading": "Şık analizi ve ayırıcı bilgiler",
+          "points": [
+            "A. Fenobarbital enzim indükleyici",
+            "B. Lamotrijin glukuronidasyonla metabolize olur",
+            "C. Karbamazepin indükleyici",
+            "D. Valproat inhibitör",
+            "E. Klonazepam klasik CYP2C9 inhibitörü değil"
+          ]
+        },
+        {
+          "heading": "TUS'ta karıştırma",
+          "points": [
+            "Valproat lamotrijin düzeyini de artırabilir."
+          ]
+        }
+      ]
+    },
+    "card-2022-2-temel-108": {
+      "title": "Antifolat ilaçlar",
+      "subject": "Farmakoloji",
+      "sections": [
+        {
+          "heading": "Temel bilgiler",
+          "points": [
+            "Antifolatlar folat bağımlı nükleotid sentez basamaklarını hedefler."
+          ]
+        },
+        {
+          "heading": "Şık analizi ve ayırıcı bilgiler",
+          "points": [
+            "A. Pemetrekset antifolat",
+            "B. Lometreksol antifolat",
+            "C. Metotreksat antifolat",
+            "D. Sitarabin sitidin analoğu",
+            "E. Raltitrekset antifolat"
+          ]
+        },
+        {
+          "heading": "TUS'ta karıştırma",
+          "points": [
+            "Sitarabin DNA polimerazı inhibe eder."
+          ]
+        }
+      ]
+    },
+    "card-2022-2-temel-119": {
+      "title": "Pleriksafor",
+      "subject": "Farmakoloji",
+      "sections": [
+        {
+          "heading": "Temel bilgiler",
+          "points": [
+            "CXCR4 antagonizması CXCL12 aracılı kemik iliği retansiyonunu azaltır."
+          ]
+        },
+        {
+          "heading": "Şık analizi ve ayırıcı bilgiler",
+          "points": [
+            "A. Sargramostim GM-CSF",
+            "B. Oprelvekin IL-11",
+            "C. Pleriksafor CXCR4 antagonisti",
+            "D. Eltrombopag TPO reseptör agonisti",
+            "E. Romiplostim TPO reseptör agonisti"
+          ]
+        },
+        {
+          "heading": "TUS'ta karıştırma",
+          "points": [
+            "G-CSF ile kök hücre mobilizasyonunda kullanılabilir."
+          ]
+        }
+      ]
+    }
+  },
+  "links": {
+    "2022-1-klinik-3": "card-2022-1-klinik-3",
+    "2022-1-klinik-14": "card-2022-1-klinik-14",
+    "2022-1-klinik-37": "card-2022-1-klinik-37",
+    "2022-1-klinik-42": "card-2022-1-klinik-42",
+    "2022-1-klinik-47": "card-2022-1-klinik-47",
+    "2022-1-klinik-58": "card-2022-1-klinik-58",
+    "2022-1-klinik-72": "card-2022-1-klinik-72",
+    "2022-1-klinik-75": "card-2022-1-klinik-75",
+    "2022-1-klinik-79": "card-2022-1-klinik-79",
+    "2022-1-klinik-92": "card-2022-1-klinik-92",
+    "2022-1-klinik-103": "card-2022-1-klinik-103",
+    "2022-1-klinik-110": "card-2022-1-klinik-110",
+    "2022-1-temel-4": "card-2022-1-temel-4",
+    "2022-1-temel-16": "card-2022-1-temel-16",
+    "2022-1-temel-36": "card-2022-1-temel-36",
+    "2022-1-temel-43": "card-2022-1-temel-43",
+    "2022-1-temel-56": "card-2022-1-temel-56",
+    "2022-1-temel-67": "card-2022-1-temel-67",
+    "2022-1-temel-82": "card-2022-1-temel-82",
+    "2022-1-temel-94": "card-2022-1-temel-94",
+    "2022-1-temel-97": "card-2022-1-temel-97",
+    "2022-1-temel-104": "card-2022-1-temel-104",
+    "2022-1-temel-115": "card-2022-1-temel-115",
+    "2022-1-temel-119": "card-2022-1-temel-119",
+    "2022-2-klinik-1": "card-2022-2-klinik-1",
+    "2022-2-klinik-14": "card-2022-2-klinik-14",
+    "2022-2-klinik-26": "card-2022-2-klinik-26",
+    "2022-2-klinik-37": "card-2022-2-klinik-37",
+    "2022-2-klinik-49": "card-2022-2-klinik-49",
+    "2022-2-klinik-60": "card-2022-2-klinik-60",
+    "2022-2-klinik-73": "card-2022-2-klinik-73",
+    "2022-2-klinik-84": "card-2022-2-klinik-84",
+    "2022-2-klinik-102": "card-2022-2-klinik-102",
+    "2022-2-klinik-106": "card-2022-2-klinik-106",
+    "2022-2-klinik-118": "card-2022-2-klinik-118",
+    "2022-2-klinik-119": "card-2022-2-klinik-119",
+    "2022-2-temel-3": "card-2022-2-temel-3",
+    "2022-2-temel-20": "card-2022-2-temel-20",
+    "2022-2-temel-30": "card-2022-2-temel-30",
+    "2022-2-temel-36": "card-2022-2-temel-36",
+    "2022-2-temel-47": "card-2022-2-temel-47",
+    "2022-2-temel-56": "card-2022-2-temel-56",
+    "2022-2-temel-61": "card-2022-2-temel-61",
+    "2022-2-temel-74": "card-2022-2-temel-74",
+    "2022-2-temel-90": "card-2022-2-temel-90",
+    "2022-2-temel-107": "card-2022-2-temel-107",
+    "2022-2-temel-108": "card-2022-2-temel-108",
+    "2022-2-temel-119": "card-2022-2-temel-119"
+  }
+}
