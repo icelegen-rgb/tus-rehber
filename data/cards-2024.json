@@ -5,6 +5,12 @@
       "subject": "Dahiliye",
       "sections": [
         {
+          "heading": "Doğru cevabın gerekçesi",
+          "points": [
+            "A. Kardiyojenik hipoksemi kriter değildir"
+          ]
+        },
+        {
           "heading": "Temel bilgiler",
           "points": [
             "Hipotansiyon ve organ disfonksiyonu invaziv grup A streptokok enfeksiyonuyla ilişkilidir."
@@ -26,12 +32,23 @@
             "ARDS tanımında kardiyak yetmezlik dışlanır."
           ]
         }
-      ]
+      ],
+      "practice": {
+        "question": "İnvaziv S. pyogenes enfeksiyonunda aşırı sitokin salınımını tetikleyen toksinler hangi mekanizmayla etki eder?",
+        "answer": "Süperantijen etkisi; MHC II ile TCR arasında özgül olmayan köprü kurarak T hücrelerini aktive eder."
+      },
+      "format_version": 2
     },
     "card-2024-1-klinik-9": {
       "title": "İnce bağırsakta bakteriyel aşırı çoğalma",
       "subject": "Dahiliye",
       "sections": [
+        {
+          "heading": "Doğru cevabın gerekçesi",
+          "points": [
+            "E. Hipertiroidide transit genellikle hızlanır"
+          ]
+        },
         {
           "heading": "Temel bilgiler",
           "points": [
@@ -54,12 +71,23 @@
             "Hipotiroidi stazla daha çok ilişkilidir."
           ]
         }
-      ]
+      ],
+      "practice": {
+        "question": "Sklerodermada bağırsak motilitesinin azalması hangi malabsorpsiyon nedenine yol açabilir?",
+        "answer": "İnce bağırsakta bakteriyel aşırı çoğalma (SIBO)."
+      },
+      "format_version": 2
     },
     "card-2024-1-klinik-25": {
       "title": "Skatrisyel alopesi",
       "subject": "Dahiliye",
       "sections": [
+        {
+          "heading": "Doğru cevabın gerekçesi",
+          "points": [
+            "D. Diskoid lupus: skarlı alopesi"
+          ]
+        },
         {
           "heading": "Temel bilgiler",
           "points": [
@@ -82,12 +110,23 @@
             "Diskoid lupus ve liken planopilaris skarlı alopesi nedenleridir."
           ]
         }
-      ]
+      ],
+      "practice": {
+        "question": "Skarlı alopesi yapan lupus formunda folikül yıkımı neden kalıcı saç kaybına yol açar?",
+        "answer": "Folikül kök hücre yapıları hasar görür ve yerini fibrozis alır."
+      },
+      "format_version": 2
     },
     "card-2024-1-klinik-35": {
       "title": "Romatoid artrit görüntüleme",
       "subject": "Dahiliye",
       "sections": [
+        {
+          "heading": "Doğru cevabın gerekçesi",
+          "points": [
+            "E. Subkutan kalsifikasyon tipik değildir"
+          ]
+        },
         {
           "heading": "Temel bilgiler",
           "points": [
@@ -110,12 +149,23 @@
             "Kalsinozis daha çok sistemik skleroz ve dermatomiyozitte görülür."
           ]
         }
-      ]
+      ],
+      "practice": {
+        "question": "Romatoid artritte erken el grafisi bulgularından biri nedir?",
+        "answer": "Juxtaartiküler osteopeni; marjinal erozyonlar da karakteristiktir."
+      },
+      "format_version": 2
     },
     "card-2024-1-klinik-56": {
       "title": "Kortikal gelişim anomalileri",
       "subject": "Pediatri",
       "sections": [
+        {
+          "heading": "Doğru cevabın gerekçesi",
+          "points": [
+            "B. Anensefali: nöral tüp kapanma kusuru"
+          ]
+        },
         {
           "heading": "Temel bilgiler",
           "points": [
@@ -138,12 +188,23 @@
             "Anensefali migrasyon değil nörülasyon kusurudur; polimikrogri daha çok kortikal organizasyonla ilişkilidir."
           ]
         }
-      ]
+      ],
+      "practice": {
+        "question": "Rostral nöroporun kapanmaması hangi ağır nöral tüp defektine neden olur?",
+        "answer": "Anensefali."
+      },
+      "format_version": 2
     },
     "card-2024-1-klinik-59": {
       "title": "Morquio sendromu",
       "subject": "Pediatri",
       "sections": [
+        {
+          "heading": "Doğru cevabın gerekçesi",
+          "points": [
+            "C. Morquio A: GALNS"
+          ]
+        },
         {
           "heading": "Temel bilgiler",
           "points": [
@@ -166,12 +227,23 @@
             "Morquio'da iskelet tutulumu belirgin, biliş genellikle korunur."
           ]
         }
-      ]
+      ],
+      "practice": {
+        "question": "Keratan sülfat birikimi ve belirgin iskelet displazisiyle seyreden mukopolisakkaridoz hangisidir?",
+        "answer": "Morquio sendromu (MPS IV)."
+      },
+      "format_version": 2
     },
     "card-2024-1-klinik-64": {
       "title": "Akut faz proteinleri",
       "subject": "Genel Cerrahi",
       "sections": [
+        {
+          "heading": "Doğru cevabın gerekçesi",
+          "points": [
+            "E. Transferrin azalır"
+          ]
+        },
         {
           "heading": "Temel bilgiler",
           "points": [
@@ -194,12 +266,23 @@
             "Albümin, transtiretin ve transferrin negatif akut faz proteinleridir."
           ]
         }
-      ]
+      ],
+      "practice": {
+        "question": "İnflamasyonda artan demir bağlayıcı/depolayan akut faz belirteci ve azalan taşıyıcı protein hangileridir?",
+        "answer": "Ferritin artar, transferrin azalır."
+      },
+      "format_version": 2
     },
     "card-2024-1-klinik-70": {
       "title": "Adrenal damar anatomisi",
       "subject": "Genel Cerrahi",
       "sections": [
+        {
+          "heading": "Doğru cevabın gerekçesi",
+          "points": [
+            "A. Her iki ven VCI'ya doğrudan dökülmez"
+          ]
+        },
         {
           "heading": "Temel bilgiler",
           "points": [
@@ -222,12 +305,23 @@
             "Sağ adrenal ven kısa olduğundan cerrahide önemlidir."
           ]
         }
-      ]
+      ],
+      "practice": {
+        "question": "Sol adrenal ven çoğunlukla hangi vene drene olur?",
+        "answer": "Sol renal ven."
+      },
+      "format_version": 2
     },
     "card-2024-1-klinik-89": {
       "title": "Viral krup",
       "subject": "Genel Cerrahi",
       "sections": [
+        {
+          "heading": "Doğru cevabın gerekçesi",
+          "points": [
+            "B. Parainfluenza en sık"
+          ]
+        },
         {
           "heading": "Temel bilgiler",
           "points": [
@@ -250,12 +344,23 @@
             "Krup tedavisinde deksametazon; orta-ağır olguda nebülize epinefrin kullanılır."
           ]
         }
-      ]
+      ],
+      "practice": {
+        "question": "Havlar tarzda öksürük, ses kısıklığı ve inspiratuvar stridorun tipik radyografik bulgusu nedir?",
+        "answer": "Subglottik daralma (steeple sign)."
+      },
+      "format_version": 2
     },
     "card-2024-1-klinik-100": {
       "title": "Dokuz valanlı HPV aşısı",
       "subject": "Kadın Hastalıkları ve Doğum",
       "sections": [
+        {
+          "heading": "Doğru cevabın gerekçesi",
+          "points": [
+            "A. Tip 6 kapsanır"
+          ]
+        },
         {
           "heading": "Temel bilgiler",
           "points": [
@@ -278,12 +383,23 @@
             "6 ve 11 düşük riskli, genital siğille ilişkili tiplerdir."
           ]
         }
-      ]
+      ],
+      "practice": {
+        "question": "Dokuz valanlı HPV aşısında bulunan başlıca genital siğil etkenleri hangileridir?",
+        "answer": "HPV 6 ve 11."
+      },
+      "format_version": 2
     },
     "card-2024-1-temel-6": {
       "title": "Colliculus facialis",
       "subject": "Anatomi",
       "sections": [
+        {
+          "heading": "Doğru cevabın gerekçesi",
+          "points": [
+            "E. Abducens çekirdeği kolikulus altındadır"
+          ]
+        },
         {
           "heading": "Temel bilgiler",
           "points": [
@@ -306,12 +422,23 @@
             "Fasiyal lifler VI çekirdeğinin çevresinden dolaşır."
           ]
         }
-      ]
+      ],
+      "practice": {
+        "question": "Fasiyal sinirin internal genusu hangi kraniyal sinir çekirdeğinin çevresinden döner?",
+        "answer": "N. abducens (VI)."
+      },
+      "format_version": 2
     },
     "card-2024-1-temel-15": {
       "title": "Germ yaprakları ve epitel",
       "subject": "Histoloji ve Embriyoloji",
       "sections": [
+        {
+          "heading": "Doğru cevabın gerekçesi",
+          "points": [
+            "A. Epitel: üç yaprak"
+          ]
+        },
         {
           "heading": "Temel bilgiler",
           "points": [
@@ -334,12 +461,23 @@
             "Epidermis ektoderm, endotel mezoderm, bağırsak epiteli endoderm kökenlidir."
           ]
         }
-      ]
+      ],
+      "practice": {
+        "question": "Epidermisin embriyonik kökeni nedir?",
+        "answer": "Yüzey ektodermi."
+      },
+      "format_version": 2
     },
     "card-2024-1-temel-24": {
       "title": "Beta hücresi glukoz algılama",
       "subject": "Fizyoloji",
       "sections": [
+        {
+          "heading": "Doğru cevabın gerekçesi",
+          "points": [
+            "B. GLUT2: klasik beta hücre modeli"
+          ]
+        },
         {
           "heading": "Temel bilgiler",
           "points": [
@@ -362,12 +500,23 @@
             "İnsan beta hücrelerinde GLUT1 ve GLUT3 önemli; sınav anahtarı klasik GLUT2 modelini kullanır."
           ]
         }
-      ]
+      ],
+      "practice": {
+        "question": "Pankreas beta hücresinde glukoz metabolizmasına bağlı ATP artışı hangi membran kanalını kapatır?",
+        "answer": "ATP duyarlı K⁺ kanalı; depolarizasyon ve Ca²⁺ ile insülin salımı olur."
+      },
+      "format_version": 2
     },
     "card-2024-1-temel-32": {
       "title": "Sitrülinemi tip I",
       "subject": "Biyokimya",
       "sections": [
+        {
+          "heading": "Doğru cevabın gerekçesi",
+          "points": [
+            "D. ASS1: yüksek sitrülin"
+          ]
+        },
         {
           "heading": "Temel bilgiler",
           "points": [
@@ -390,12 +539,23 @@
             "ASS1 sitrülin ile aspartatı birleştirir."
           ]
         }
-      ]
+      ],
+      "practice": {
+        "question": "Ornitin transkarbamilaz eksikliğinde idrarda hangi pirimidin sentez ara ürünü artar?",
+        "answer": "Orotik asit."
+      },
+      "format_version": 2
     },
     "card-2024-1-temel-40": {
       "title": "BOS analizi",
       "subject": "Biyokimya",
       "sections": [
+        {
+          "heading": "Doğru cevabın gerekçesi",
+          "points": [
+            "D. TB menenjitte ADA artabilir, azalması tipik değil"
+          ]
+        },
         {
           "heading": "Temel bilgiler",
           "points": [
@@ -418,12 +578,23 @@
             "ADA tek başına TB menenjiti tanısı koydurmaz."
           ]
         }
-      ]
+      ],
+      "practice": {
+        "question": "Tüberküloz menenjitinde BOS'ta hücre tipi ve glukoz sıklıkla nasıldır?",
+        "answer": "Lenfosit ağırlıklı pleositoz ve düşük glukoz."
+      },
+      "format_version": 2
     },
     "card-2024-1-temel-54": {
       "title": "Tetanoz toksini",
       "subject": "Mikrobiyoloji",
       "sections": [
+        {
+          "heading": "Doğru cevabın gerekçesi",
+          "points": [
+            "A. İnhibitör salınımı engellenir"
+          ]
+        },
         {
           "heading": "Temel bilgiler",
           "points": [
@@ -446,12 +617,23 @@
             "Tetanoz spastik, botulizm flask paralizi yapar."
           ]
         }
-      ]
+      ],
+      "practice": {
+        "question": "Botulinum toksini nöromüsküler kavşakta hangi nörotransmitterin salınmasını engeller?",
+        "answer": "Asetilkolin; gevşek paralizi yapar, tetanoz spastik paralizi yapar."
+      },
+      "format_version": 2
     },
     "card-2024-1-temel-60": {
       "title": "Toxoplasma yaşam döngüsü",
       "subject": "Mikrobiyoloji",
       "sections": [
+        {
+          "heading": "Doğru cevabın gerekçesi",
+          "points": [
+            "A. Toxoplasma: insan ara konak"
+          ]
+        },
         {
           "heading": "Temel bilgiler",
           "points": [
@@ -474,12 +656,23 @@
             "T. solium yumurtası alındığında insan ara konak olabilir."
           ]
         }
-      ]
+      ],
+      "practice": {
+        "question": "Toxoplasma gondii'nin seksüel çoğalması hangi konakta gerçekleşir?",
+        "answer": "Kedigillerde; insan ara konaktır."
+      },
+      "format_version": 2
     },
     "card-2024-1-temel-69": {
       "title": "Timik foliküler hiperplazi",
       "subject": "Patoloji",
       "sections": [
+        {
+          "heading": "Doğru cevabın gerekçesi",
+          "points": [
+            "C. Myastenia: tipik"
+          ]
+        },
         {
           "heading": "Temel bilgiler",
           "points": [
@@ -502,12 +695,23 @@
             "Timik hiperplazi timomadan farklıdır."
           ]
         }
-      ]
+      ],
+      "practice": {
+        "question": "Myastenia graviste en sık otoantikor hedefi hangi postsinaptik reseptördür?",
+        "answer": "Nikotinik asetilkolin reseptörü."
+      },
+      "format_version": 2
     },
     "card-2024-1-temel-79": {
       "title": "Tümör immünohistokimyası",
       "subject": "Patoloji",
       "sections": [
+        {
+          "heading": "Doğru cevabın gerekçesi",
+          "points": [
+            "E. Prostat: PSA, PSAP, NKX3.1; CEA tipik değil"
+          ]
+        },
         {
           "heading": "Temel bilgiler",
           "points": [
@@ -530,12 +734,23 @@
             "TTF1 tiroid tümörlerinde de pozitif olabilir."
           ]
         }
-      ]
+      ],
+      "practice": {
+        "question": "Primer prostat adenokarsinomunun saptanmasında kullanılan nükleer immünohistokimyasal belirteç nedir?",
+        "answer": "NKX3.1; PSA ve PSAP da yardımcıdır."
+      },
+      "format_version": 2
     },
     "card-2024-1-temel-92": {
       "title": "Amfoterisin B",
       "subject": "Farmakoloji",
       "sections": [
+        {
+          "heading": "Doğru cevabın gerekçesi",
+          "points": [
+            "B. Amfoterisin B: antifungal"
+          ]
+        },
         {
           "heading": "Temel bilgiler",
           "points": [
@@ -558,12 +773,23 @@
             "Nefrotoksisite, hipokalemi ve infüzyon reaksiyonları önemlidir."
           ]
         }
-      ]
+      ],
+      "practice": {
+        "question": "Amfoterisin B mantar zarında hangi sterole bağlanır?",
+        "answer": "Ergosterol; membranda por oluşturur."
+      },
+      "format_version": 2
     },
     "card-2024-2-klinik-3": {
       "title": "Meningokok temas profilaksisi",
       "subject": "Dahiliye",
       "sections": [
+        {
+          "heading": "Doğru cevabın gerekçesi",
+          "points": [
+            "A. Klindamisin önerilmez"
+          ]
+        },
         {
           "heading": "Temel bilgiler",
           "points": [
@@ -586,12 +812,23 @@
             "Aşılı olmak gerekli temas profilaksisini ortadan kaldırmaz."
           ]
         }
-      ]
+      ],
+      "practice": {
+        "question": "Meningokok hastalığının yakın temaslılarında profilaksinin temel amacı nedir?",
+        "answer": "Nazofarengeal taşıyıcılığı ortadan kaldırarak sekonder invaziv hastalık riskini azaltmak."
+      },
+      "format_version": 2
     },
     "card-2024-2-klinik-17": {
       "title": "MMR proteinleri",
       "subject": "Dahiliye",
       "sections": [
+        {
+          "heading": "Doğru cevabın gerekçesi",
+          "points": [
+            "E. MYH/MUTYH baz eksizyon onarımındadır"
+          ]
+        },
         {
           "heading": "Temel bilgiler",
           "points": [
@@ -614,12 +851,23 @@
             "MLH1-PMS2 ve MSH2-MSH6 eşleşir."
           ]
         }
-      ]
+      ],
+      "practice": {
+        "question": "Lynch sendromuyla ilişkili klasik DNA onarım mekanizması hangisidir?",
+        "answer": "DNA yanlış eşleşme onarımı (MMR); MLH1, MSH2, MSH6, PMS2."
+      },
+      "format_version": 2
     },
     "card-2024-2-klinik-24": {
       "title": "Pemfigus foliaseus",
       "subject": "Dahiliye",
       "sections": [
+        {
+          "heading": "Doğru cevabın gerekçesi",
+          "points": [
+            "C. Foliaseus: yaygın eritrodermi olabilir"
+          ]
+        },
         {
           "heading": "Temel bilgiler",
           "points": [
@@ -642,12 +890,23 @@
             "Foliaseusta mukoza genellikle korunur."
           ]
         }
-      ]
+      ],
+      "practice": {
+        "question": "Pemfigus foliaseusta otoantikorlar hangi desmozomal proteini hedefler?",
+        "answer": "Desmoglein 1."
+      },
+      "format_version": 2
     },
     "card-2024-2-klinik-35": {
       "title": "Basit kemik kisti",
       "subject": "Dahiliye",
       "sections": [
+        {
+          "heading": "Doğru cevabın gerekçesi",
+          "points": [
+            "E. Yumuşak doku kitlesi tipik değildir"
+          ]
+        },
         {
           "heading": "Temel bilgiler",
           "points": [
@@ -670,12 +929,23 @@
             "Anevrizmal kemik kisti daha ekspansil olabilir."
           ]
         }
-      ]
+      ],
+      "practice": {
+        "question": "Basit kemik kisti içinde patolojik kırık sonrası aşağı düşen kemik fragmanı bulgusunun adı nedir?",
+        "answer": "Fallen fragment sign."
+      },
+      "format_version": 2
     },
     "card-2024-2-klinik-43": {
       "title": "Konjenital CMV",
       "subject": "Pediatri",
       "sections": [
+        {
+          "heading": "Doğru cevabın gerekçesi",
+          "points": [
+            "B. Meningiom tipik değil"
+          ]
+        },
         {
           "heading": "Temel bilgiler",
           "points": [
@@ -698,12 +968,23 @@
             "Toksoplazmozda kalsifikasyonlar daha yaygın dağılımlı olabilir."
           ]
         }
-      ]
+      ],
+      "practice": {
+        "question": "Konjenital CMV enfeksiyonunun tipik kraniyal kalsifikasyon paterni nasıldır?",
+        "answer": "Periventriküler kalsifikasyonlar."
+      },
+      "format_version": 2
     },
     "card-2024-2-klinik-56": {
       "title": "Guillain-Barré sendromu",
       "subject": "Pediatri",
       "sections": [
+        {
+          "heading": "Doğru cevabın gerekçesi",
+          "points": [
+            "E. Duyu seviyesi omurilik lezyonunu düşündürür"
+          ]
+        },
         {
           "heading": "Temel bilgiler",
           "points": [
@@ -726,12 +1007,23 @@
             "BOS'ta albüminositolojik dissosiyasyon; erken dönemde normal olabilir."
           ]
         }
-      ]
+      ],
+      "practice": {
+        "question": "Guillain-Barré sendromunda BOS'ta beklenen klasik bulgu nedir?",
+        "answer": "Albüminositolojik dissosiyasyon: protein artışı, belirgin hücre artışı olmaması."
+      },
+      "format_version": 2
     },
     "card-2024-2-klinik-61": {
       "title": "Travmaya metabolik yanıt",
       "subject": "Genel Cerrahi",
       "sections": [
+        {
+          "heading": "Doğru cevabın gerekçesi",
+          "points": [
+            "A. Pozitif nitrojen dengesi beklenmez"
+          ]
+        },
         {
           "heading": "Temel bilgiler",
           "points": [
@@ -754,12 +1046,23 @@
             "Akut katabolik fazda negatif nitrojen dengesi görülür."
           ]
         }
-      ]
+      ],
+      "practice": {
+        "question": "Ağır travmanın katabolik fazında nitrojen dengesi hangi yönde değişir?",
+        "answer": "Negatifleşir; protein katabolizması artar."
+      },
+      "format_version": 2
     },
     "card-2024-2-klinik-73": {
       "title": "Mide kanseri risk faktörleri",
       "subject": "Genel Cerrahi",
       "sections": [
+        {
+          "heading": "Doğru cevabın gerekçesi",
+          "points": [
+            "C. Aspirin risk artırıcı klasik faktör değil"
+          ]
+        },
         {
           "heading": "Temel bilgiler",
           "points": [
@@ -782,12 +1085,23 @@
             "Aspirin kanama riski nedeniyle rutin kanser profilaksisi olarak başlanmaz."
           ]
         }
-      ]
+      ],
+      "practice": {
+        "question": "İntestinal tip mide adenokarsinomuyla ilişkili klasik enfeksiyon etkeni nedir?",
+        "answer": "Helicobacter pylori."
+      },
+      "format_version": 2
     },
     "card-2024-2-klinik-82": {
       "title": "İlaç antagonistleri",
       "subject": "Genel Cerrahi",
       "sections": [
+        {
+          "heading": "Doğru cevabın gerekçesi",
+          "points": [
+            "E. Ketamin: NAC özgül antidot değildir"
+          ]
+        },
         {
           "heading": "Temel bilgiler",
           "points": [
@@ -810,12 +1124,23 @@
             "N-asetilsistein parasetamol toksisitesinde kullanılır."
           ]
         }
-      ]
+      ],
+      "practice": {
+        "question": "Parasetamol toksisitesinde glutatyon depolarının yenilenmesine yardımcı antidot nedir?",
+        "answer": "N-asetilsistein."
+      },
+      "format_version": 2
     },
     "card-2024-2-klinik-92": {
       "title": "Postpartum uterin atoni",
       "subject": "Kadın Hastalıkları ve Doğum",
       "sections": [
+        {
+          "heading": "Doğru cevabın gerekçesi",
+          "points": [
+            "E. Eksternal iliak ligasyonu standart seçenek değil"
+          ]
+        },
         {
           "heading": "Temel bilgiler",
           "points": [
@@ -838,12 +1163,23 @@
             "Eksternal iliak arter alt ekstremiteyi besler."
           ]
         }
-      ]
+      ],
+      "practice": {
+        "question": "Doğum sonrası uterin atonide kanamanın temel mekanizması nedir?",
+        "answer": "Miyometriyum yeterli kontraksiyon yapamadığından plasental yatak damarları sıkıştırılamaz."
+      },
+      "format_version": 2
     },
     "card-2024-2-temel-2": {
       "title": "İnguinal kanal duvarları",
       "subject": "Anatomi",
       "sections": [
+        {
+          "heading": "Doğru cevabın gerekçesi",
+          "points": [
+            "B. Internal oblik: ön duvar lateral katkısı"
+          ]
+        },
         {
           "heading": "Temel bilgiler",
           "points": [
@@ -866,12 +1202,23 @@
             "Arka duvar mediale doğru conjoint tendonla güçlenir."
           ]
         }
-      ]
+      ],
+      "practice": {
+        "question": "İnguinal kanal arka duvarının temel yapısı hangisidir?",
+        "answer": "Fascia transversalis; medialde conjoint tendon desteği olabilir."
+      },
+      "format_version": 2
     },
     "card-2024-2-temel-19": {
       "title": "Adrenal medulla",
       "subject": "Histoloji ve Embriyoloji",
       "sections": [
+        {
+          "heading": "Doğru cevabın gerekçesi",
+          "points": [
+            "D. Medulla: katekolamin"
+          ]
+        },
         {
           "heading": "Temel bilgiler",
           "points": [
@@ -894,12 +1241,23 @@
             "Kortizol PNMT aktivitesini artırarak epinefrin sentezini destekler."
           ]
         }
-      ]
+      ],
+      "practice": {
+        "question": "Adrenal medullada norepinefrini epinefrine dönüştüren enzim hangisidir?",
+        "answer": "Feniletanolamin N-metiltransferaz (PNMT)."
+      },
+      "format_version": 2
     },
     "card-2024-2-temel-27": {
       "title": "Periferik kemoreseptörler",
       "subject": "Fizyoloji",
       "sections": [
+        {
+          "heading": "Doğru cevabın gerekçesi",
+          "points": [
+            "A. Karotid cisim: IX"
+          ]
+        },
         {
           "heading": "Temel bilgiler",
           "points": [
@@ -922,12 +1280,23 @@
             "Karotid cisim düşük PaO2, yüksek CO2 ve düşük pH'ya yanıt verir."
           ]
         }
-      ]
+      ],
+      "practice": {
+        "question": "Aort cisminden gelen kemoreseptör afferentleri hangi sinirle taşınır?",
+        "answer": "N. vagus (X)."
+      },
+      "format_version": 2
     },
     "card-2024-2-temel-34": {
       "title": "Solunumsal asit-baz bozuklukları",
       "subject": "Biyokimya",
       "sections": [
+        {
+          "heading": "Doğru cevabın gerekçesi",
+          "points": [
+            "A. CO2 retansiyonu ve hiperventilasyon doğru"
+          ]
+        },
         {
           "heading": "Temel bilgiler",
           "points": [
@@ -950,12 +1319,23 @@
             "Kronik solunumsal bozukluklarda renal kompansasyon daha belirgindir."
           ]
         }
-      ]
+      ],
+      "practice": {
+        "question": "Akut hipoventilasyonda PaCO₂ ve pH hangi yönde değişir?",
+        "answer": "PaCO₂ artar, pH düşer; respiratuvar asidoz."
+      },
+      "format_version": 2
     },
     "card-2024-2-temel-48": {
       "title": "Endotoksin ve DİK",
       "subject": "Mikrobiyoloji",
       "sections": [
+        {
+          "heading": "Doğru cevabın gerekçesi",
+          "points": [
+            "A. LPS: klasik endotoksin"
+          ]
+        },
         {
           "heading": "Temel bilgiler",
           "points": [
@@ -978,12 +1358,23 @@
             "DİK'te trombosit ve fibrinojen azalabilir, D-dimer artar."
           ]
         }
-      ]
+      ],
+      "practice": {
+        "question": "Gram negatif endotoksinin toksik etkiden sorumlu bölgesi hangisidir?",
+        "answer": "Lipid A."
+      },
+      "format_version": 2
     },
     "card-2024-2-temel-56": {
       "title": "Aspergillus terreus",
       "subject": "Mikrobiyoloji",
       "sections": [
+        {
+          "heading": "Doğru cevabın gerekçesi",
+          "points": [
+            "B. Terreus: tipik direnç"
+          ]
+        },
         {
           "heading": "Temel bilgiler",
           "points": [
@@ -1006,12 +1397,23 @@
             "İnvaziv aspergillozda vorikonazol veya uygun alternatifler değerlendirilir."
           ]
         }
-      ]
+      ],
+      "practice": {
+        "question": "Aspergillus terreus enfeksiyonunda hangi klasik antifungale doğal direnç sık görülür?",
+        "answer": "Amfoterisin B."
+      },
+      "format_version": 2
     },
     "card-2024-2-temel-67": {
       "title": "Sistemik amiloidoz",
       "subject": "Patoloji",
       "sections": [
+        {
+          "heading": "Doğru cevabın gerekçesi",
+          "points": [
+            "D. Alzheimer: lokal Aβ"
+          ]
+        },
         {
           "heading": "Temel bilgiler",
           "points": [
@@ -1034,12 +1436,23 @@
             "Kongo kırmızısı ve polarize ışıkta elma yeşili çift kırılma tipiktir."
           ]
         }
-      ]
+      ],
+      "practice": {
+        "question": "Multipl miyelomla ilişkili sistemik amiloid fibrilinin öncülü nedir?",
+        "answer": "İmmünoglobulin hafif zincirleri (AL)."
+      },
+      "format_version": 2
     },
     "card-2024-2-temel-78": {
       "title": "Tümör prognoz belirteçleri",
       "subject": "Patoloji",
       "sections": [
+        {
+          "heading": "Doğru cevabın gerekçesi",
+          "points": [
+            "D. Polipoid görünüm: tek başına daha az belirleyici"
+          ]
+        },
         {
           "heading": "Temel bilgiler",
           "points": [
@@ -1062,12 +1475,23 @@
             "Makroskopik şekil tek başına malignite derecesini belirlemez."
           ]
         }
-      ]
+      ],
+      "practice": {
+        "question": "Tümörün anatomik yayılımını ve histolojik farklılaşmasını tanımlayan kavramlar nelerdir?",
+        "answer": "Evre (stage) ve derece (grade)."
+      },
+      "format_version": 2
     },
     "card-2024-2-temel-82": {
       "title": "Gastrik mukoza savunması",
       "subject": "Patoloji",
       "sections": [
+        {
+          "heading": "Doğru cevabın gerekçesi",
+          "points": [
+            "D. Asit hasar etkeni"
+          ]
+        },
         {
           "heading": "Temel bilgiler",
           "points": [
@@ -1090,12 +1514,23 @@
             "Prostaglandinler mukus, bikarbonat ve kan akımını destekler."
           ]
         }
-      ]
+      ],
+      "practice": {
+        "question": "Gastrik mukozada prostaglandinlerin koruyucu etkisi hangi süreçleri artırır?",
+        "answer": "Mukus, bikarbonat sekresyonu ve mukozal kan akımını destekler."
+      },
+      "format_version": 2
     },
     "card-2024-2-temel-90": {
       "title": "Psöriazis biyolojik tedavisi",
       "subject": "Farmakoloji",
       "sections": [
+        {
+          "heading": "Doğru cevabın gerekçesi",
+          "points": [
+            "E. Bimekizumab: IL-17A/F"
+          ]
+        },
         {
           "heading": "Temel bilgiler",
           "points": [
@@ -1118,7 +1553,12 @@
             "IL-17 blokajında mukokutanöz kandidiyazis riski artabilir."
           ]
         }
-      ]
+      ],
+      "practice": {
+        "question": "Bimekizumab hangi iki IL-17 ailesi sitokinini nötralize eder?",
+        "answer": "IL-17A ve IL-17F."
+      },
+      "format_version": 2
     }
   },
   "links": {
