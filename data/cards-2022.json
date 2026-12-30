@@ -5,6 +5,12 @@
       "subject": "Dahiliye",
       "sections": [
         {
+          "heading": "Doğru cevabın gerekçesi",
+          "points": [
+            "B. Serratia daha çok kronik granülomatöz hastalıkla ilişkilidir"
+          ]
+        },
+        {
           "heading": "Temel bilgiler",
           "points": [
             "STAT3 ilişkili hastalıkta stafilokok apseleri, pnömoni ve pnömatoseller görülür."
@@ -26,12 +32,23 @@
             "STAT3 ve DOCK8 fenotipleri farklıdır."
           ]
         }
-      ]
+      ],
+      "practice": {
+        "question": "STAT3 ilişkili hiper-IgE sendromunda akciğer enfeksiyonlarından sonra gelişebilen tipik kistik lezyon nedir?",
+        "answer": "Pnömatosel."
+      },
+      "format_version": 2
     },
     "card-2022-1-klinik-14": {
       "title": "Kronik hepatit B",
       "subject": "Dahiliye",
       "sections": [
+        {
+          "heading": "Doğru cevabın gerekçesi",
+          "points": [
+            "E. HBsAg titresi rutin başlangıç seçiminde temel ölçüt değil"
+          ]
+        },
         {
           "heading": "Temel bilgiler",
           "points": [
@@ -54,12 +71,23 @@
             "Kantitatif HBsAg bazı özel izlem ve tedavi sonlandırma kararlarında yararlı olabilir."
           ]
         }
-      ]
+      ],
+      "practice": {
+        "question": "HBV'de serum HBV DNA hangi süreci gösterir?",
+        "answer": "Viral replikasyon düzeyini."
+      },
+      "format_version": 2
     },
     "card-2022-1-klinik-37": {
       "title": "Kriyoterapi",
       "subject": "Küçük Stajlar",
       "sections": [
+        {
+          "heading": "Doğru cevabın gerekçesi",
+          "points": [
+            "B. Raynaud soğukla tetiklenir"
+          ]
+        },
         {
           "heading": "Temel bilgiler",
           "points": [
@@ -82,12 +110,23 @@
             "Soğuk aşırı duyarlılığı ve ciddi dolaşım bozukluğu da kontrendikasyon olabilir."
           ]
         }
-      ]
+      ],
+      "practice": {
+        "question": "Raynaud fenomeninde soğuk teması hangi vasküler mekanizmayı uyarır?",
+        "answer": "Dijital arteriyol vazospazmını."
+      },
+      "format_version": 2
     },
     "card-2022-1-klinik-42": {
       "title": "İntrakraniyal kanamalar",
       "subject": "Küçük Stajlar",
       "sections": [
+        {
+          "heading": "Doğru cevabın gerekçesi",
+          "points": [
+            "A. Subdural: parankime doğru konkav"
+          ]
+        },
         {
           "heading": "Temel bilgiler",
           "points": [
@@ -110,12 +149,23 @@
             "Subdural kanama sıklıkla köprü venlerinden kaynaklanır."
           ]
         }
-      ]
+      ],
+      "practice": {
+        "question": "Epidural hematomun aksiyel BT'deki tipik şekli nasıldır?",
+        "answer": "Bikonveks (lentiform)."
+      },
+      "format_version": 2
     },
     "card-2022-1-klinik-47": {
       "title": "Serotonin sendromu",
       "subject": "Pediatri",
       "sections": [
+        {
+          "heading": "Doğru cevabın gerekçesi",
+          "points": [
+            "E. Hipoaktif refleksler tipik değil"
+          ]
+        },
         {
           "heading": "Temel bilgiler",
           "points": [
@@ -138,12 +188,23 @@
             "Klonus ve hiperrefleksi önemli ayırıcı bulgulardır."
           ]
         }
-      ]
+      ],
+      "practice": {
+        "question": "Serotonin sendromunda nöroleptik malign sendromdan ayrımda yararlı nöromüsküler bulgular nelerdir?",
+        "answer": "Klonus ve hiperrefleksi serotonin sendromunu destekler; NMS'de kurşun boru rijiditesi tipiktir."
+      },
+      "format_version": 2
     },
     "card-2022-1-klinik-58": {
       "title": "Yenidoğanda solunum sıkıntısı",
       "subject": "Pediatri",
       "sections": [
+        {
+          "heading": "Doğru cevabın gerekçesi",
+          "points": [
+            "B. Kistik fibroziste ilk 24 saatte solunum sıkıntısı daha az tipik"
+          ]
+        },
         {
           "heading": "Temel bilgiler",
           "points": [
@@ -166,12 +227,23 @@
             "Kistik fibrozis yenidoğanda mekonyum ileusuyla ortaya çıkabilir."
           ]
         }
-      ]
+      ],
+      "practice": {
+        "question": "Primer siliyer diskinezide tekrarlayan enfeksiyonlara ek olarak görülebilen organ yerleşim anomalisi nedir?",
+        "answer": "Situs inversus."
+      },
+      "format_version": 2
     },
     "card-2022-1-klinik-72": {
       "title": "Nokta mutasyonları",
       "subject": "Pediatri",
       "sections": [
+        {
+          "heading": "Doğru cevabın gerekçesi",
+          "points": [
+            "A. Missense aminoasit değişimi"
+          ]
+        },
         {
           "heading": "Temel bilgiler",
           "points": [
@@ -194,12 +266,23 @@
             "İnsersiyon üç bazın katı değilse okuma çerçevesi kayabilir."
           ]
         }
-      ]
+      ],
+      "practice": {
+        "question": "Bir baz değişikliğinin erken dur kodonu meydana getirmesi hangi mutasyon türüdür?",
+        "answer": "Nonsense (anlamsız) mutasyon."
+      },
+      "format_version": 2
     },
     "card-2022-1-klinik-75": {
       "title": "Düzeltilmiş kalsiyum",
       "subject": "Genel Cerrahi",
       "sections": [
+        {
+          "heading": "Doğru cevabın gerekçesi",
+          "points": [
+            "A. 9,1: 7,5 + 0,8 × 2"
+          ]
+        },
         {
           "heading": "Temel bilgiler",
           "points": [
@@ -222,12 +305,23 @@
             "Kritik hastalarda iyonize kalsiyum ölçümü daha güvenilirdir."
           ]
         }
-      ]
+      ],
+      "practice": {
+        "question": "Toplam kalsiyumun albüminden bağımsız biyolojik olarak aktif fraksiyonu hangisidir?",
+        "answer": "İyonize kalsiyum."
+      },
+      "format_version": 2
     },
     "card-2022-1-klinik-79": {
       "title": "Anestezi indüksiyonu",
       "subject": "Genel Cerrahi",
       "sections": [
+        {
+          "heading": "Doğru cevabın gerekçesi",
+          "points": [
+            "B. İzofluran volatil inhalasyon ajanı"
+          ]
+        },
         {
           "heading": "Temel bilgiler",
           "points": [
@@ -250,12 +344,23 @@
             "İzofluran rutin IV indüksiyon ajanı değildir."
           ]
         }
-      ]
+      ],
+      "practice": {
+        "question": "Ketaminin temel anestezik etkisinin reseptör düzeyindeki mekanizması nedir?",
+        "answer": "NMDA reseptör antagonizması."
+      },
+      "format_version": 2
     },
     "card-2022-1-klinik-92": {
       "title": "Couinaud karaciğer segmentleri",
       "subject": "Genel Cerrahi",
       "sections": [
+        {
+          "heading": "Doğru cevabın gerekçesi",
+          "points": [
+            "D. IV sol medial"
+          ]
+        },
         {
           "heading": "Temel bilgiler",
           "points": [
@@ -278,12 +383,23 @@
             "Segment IV falsiform ligaman ile Cantlie çizgisi arasındadır."
           ]
         }
-      ]
+      ],
+      "practice": {
+        "question": "Couinaud sınıflamasında kaudat lob hangi segmenttir?",
+        "answer": "Segment I."
+      },
+      "format_version": 2
     },
     "card-2022-1-klinik-103": {
       "title": "Optik kiazma basısı",
       "subject": "Genel Cerrahi",
       "sections": [
+        {
+          "heading": "Doğru cevabın gerekçesi",
+          "points": [
+            "A. Bitemporal hemianopsi tipik"
+          ]
+        },
         {
           "heading": "Temel bilgiler",
           "points": [
@@ -306,12 +422,23 @@
             "Hipofiz makroadenomu kiazmaya aşağıdan basabilir."
           ]
         }
-      ]
+      ],
+      "practice": {
+        "question": "Sağ optik traktus lezyonu hangi görme alanı kusuruna yol açar?",
+        "answer": "Sol homonim hemianopsi."
+      },
+      "format_version": 2
     },
     "card-2022-1-klinik-110": {
       "title": "Fetal dolaşım",
       "subject": "Kadın Hastalıkları ve Doğum",
       "sections": [
+        {
+          "heading": "Doğru cevabın gerekçesi",
+          "points": [
+            "D. Duktus venozus yüksek oksijenli kan taşır"
+          ]
+        },
         {
           "heading": "Temel bilgiler",
           "points": [
@@ -334,12 +461,23 @@
             "Foramen ovale oksijenli kanın sol kalbe yönlenmesini sağlar."
           ]
         }
-      ]
+      ],
+      "practice": {
+        "question": "Fetal dolaşımda sağ atriyumdan sol atriyuma kan geçişini sağlayan açıklık hangisidir?",
+        "answer": "Foramen ovale."
+      },
+      "format_version": 2
     },
     "card-2022-1-temel-4": {
       "title": "Subakromiyal sıkışma",
       "subject": "Anatomi",
       "sections": [
+        {
+          "heading": "Doğru cevabın gerekçesi",
+          "points": [
+            "B. Korakoakromiyal ligament arkı oluşturur"
+          ]
+        },
         {
           "heading": "Temel bilgiler",
           "points": [
@@ -362,12 +500,23 @@
             "Tekrarlayan baş üstü hareketler sıkışma semptomlarını artırabilir."
           ]
         }
-      ]
+      ],
+      "practice": {
+        "question": "Rotator manşetin en sık sıkışma ve yırtıkla ilişkili tendonu hangisidir?",
+        "answer": "Supraspinatus."
+      },
+      "format_version": 2
     },
     "card-2022-1-temel-16": {
       "title": "Osteoprogenitör hücreler",
       "subject": "Histoloji ve Embriyoloji",
       "sections": [
+        {
+          "heading": "Doğru cevabın gerekçesi",
+          "points": [
+            "E. Periost osteoprogenitör içerir"
+          ]
+        },
         {
           "heading": "Temel bilgiler",
           "points": [
@@ -390,12 +539,23 @@
             "Osteoblast kemik matriksi sentezler."
           ]
         }
-      ]
+      ],
+      "practice": {
+        "question": "Kemik rezorpsiyonunu yapan çok çekirdekli hücrelerin kökeni nedir?",
+        "answer": "Monosit-makrofaj serisi; osteoklastlar."
+      },
+      "format_version": 2
     },
     "card-2022-1-temel-36": {
       "title": "Mikofenolik asit",
       "subject": "Biyokimya",
       "sections": [
+        {
+          "heading": "Doğru cevabın gerekçesi",
+          "points": [
+            "A. IMP dehidrogenaz hedef"
+          ]
+        },
         {
           "heading": "Temel bilgiler",
           "points": [
@@ -418,12 +578,23 @@
             "Sorudaki inozitol ifadesi yerine doğru biyokimyasal ad inozin monofosfattır."
           ]
         }
-      ]
+      ],
+      "practice": {
+        "question": "Mikofenolik asit hangi pürin nükleotidinin de novo sentezini azaltır?",
+        "answer": "Guanozin nükleotidleri (GMP, GDP, GTP)."
+      },
+      "format_version": 2
     },
     "card-2022-1-temel-43": {
       "title": "Asetoasetik asit",
       "subject": "Biyokimya",
       "sections": [
+        {
+          "heading": "Doğru cevabın gerekçesi",
+          "points": [
+            "B. Proton vererek pH düşürebilir"
+          ]
+        },
         {
           "heading": "Temel bilgiler",
           "points": [
@@ -446,12 +617,23 @@
             "Karaciğer SCOT eksikliği nedeniyle ketonları enerji için kullanamaz."
           ]
         }
-      ]
+      ],
+      "practice": {
+        "question": "Karaciğer hangi enzimi taşımadığı için keton cisimlerini okside edemez?",
+        "answer": "Süksinil-CoA:asetoasetat CoA transferaz (SCOT)."
+      },
+      "format_version": 2
     },
     "card-2022-1-temel-56": {
       "title": "Sterilizasyon güvence düzeyi",
       "subject": "Mikrobiyoloji",
       "sections": [
+        {
+          "heading": "Doğru cevabın gerekçesi",
+          "points": [
+            "C. 10⁻⁶ standart hedef"
+          ]
+        },
         {
           "heading": "Temel bilgiler",
           "points": [
@@ -474,12 +656,23 @@
             "Sterilizasyon dezenfeksiyondan farklıdır."
           ]
         }
-      ]
+      ],
+      "practice": {
+        "question": "Buhar sterilizasyonunun biyolojik indikatörü olarak hangi spor kullanılır?",
+        "answer": "Geobacillus stearothermophilus sporları."
+      },
+      "format_version": 2
     },
     "card-2022-1-temel-67": {
       "title": "Koronavirüs sınıflaması",
       "subject": "Mikrobiyoloji",
       "sections": [
+        {
+          "heading": "Doğru cevabın gerekçesi",
+          "points": [
+            "D. 229E alfa"
+          ]
+        },
         {
           "heading": "Temel bilgiler",
           "points": [
@@ -502,12 +695,23 @@
             "SARS-CoV-2 de beta koronavirüstür."
           ]
         }
-      ]
+      ],
+      "practice": {
+        "question": "229E dışında diğer yaygın insan alfa koronavirüsü hangisidir?",
+        "answer": "NL63."
+      },
+      "format_version": 2
     },
     "card-2022-1-temel-82": {
       "title": "Polisitemi ve EPO",
       "subject": "Patoloji",
       "sections": [
+        {
+          "heading": "Doğru cevabın gerekçesi",
+          "points": [
+            "A. Polisitemia vera EPO düşük"
+          ]
+        },
         {
           "heading": "Temel bilgiler",
           "points": [
@@ -530,12 +734,23 @@
             "Polisitemia vera sıklıkla JAK2 mutasyonuyla ilişkilidir."
           ]
         }
-      ]
+      ],
+      "practice": {
+        "question": "Polisitemia verada en sık görülen sürücü mutasyon nedir?",
+        "answer": "JAK2 V617F; bazı olgularda JAK2 ekzon 12 mutasyonları."
+      },
+      "format_version": 2
     },
     "card-2022-1-temel-94": {
       "title": "Obezite ve adipokinler",
       "subject": "Patoloji",
       "sections": [
+        {
+          "heading": "Doğru cevabın gerekçesi",
+          "points": [
+            "B. Adiponektin azalır"
+          ]
+        },
         {
           "heading": "Temel bilgiler",
           "points": [
@@ -558,12 +773,23 @@
             "Ghrelin seçeneği de biyolojik olarak tartışmalıdır; arşiv anahtarı adiponektindir."
           ]
         }
-      ]
+      ],
+      "practice": {
+        "question": "Adiponektin periferik dokularda insülin duyarlılığını hangi yönde etkiler?",
+        "answer": "Artırır; düşük düzeyi insülin direnciyle ilişkilidir."
+      },
+      "format_version": 2
     },
     "card-2022-1-temel-97": {
       "title": "Hepatik stellat hücre",
       "subject": "Patoloji",
       "sections": [
+        {
+          "heading": "Doğru cevabın gerekçesi",
+          "points": [
+            "D. Stellat temel fibrogenik hücre"
+          ]
+        },
         {
           "heading": "Temel bilgiler",
           "points": [
@@ -586,12 +812,23 @@
             "İstirahatte stellat hücre A vitamini depolar."
           ]
         }
-      ]
+      ],
+      "practice": {
+        "question": "Kupffer hücreleri hangi bağışıklık hücre grubundandır?",
+        "answer": "Karaciğerin rezidan makrofajları."
+      },
+      "format_version": 2
     },
     "card-2022-1-temel-104": {
       "title": "Donepezil",
       "subject": "Farmakoloji",
       "sections": [
+        {
+          "heading": "Doğru cevabın gerekçesi",
+          "points": [
+            "E. Yıkımı inhibe eder"
+          ]
+        },
         {
           "heading": "Temel bilgiler",
           "points": [
@@ -614,12 +851,23 @@
             "Rivastigmin ve galantamin de kolinesteraz inhibitörleridir."
           ]
         }
-      ]
+      ],
+      "practice": {
+        "question": "NMDA reseptör antagonisti olan Alzheimer tedavi ajanı hangisidir?",
+        "answer": "Memantin."
+      },
+      "format_version": 2
     },
     "card-2022-1-temel-115": {
       "title": "Flutamid",
       "subject": "Farmakoloji",
       "sections": [
+        {
+          "heading": "Doğru cevabın gerekçesi",
+          "points": [
+            "A. Flutamid potent antagonist"
+          ]
+        },
         {
           "heading": "Temel bilgiler",
           "points": [
@@ -642,12 +890,23 @@
             "Flutamid hepatotoksisite nedeniyle hirşutizmde rutin tercih edilmez."
           ]
         }
-      ]
+      ],
+      "practice": {
+        "question": "Finasterid testosteronun hangi daha potent androjene dönüşümünü azaltır?",
+        "answer": "Dihidrotestosteron (DHT)."
+      },
+      "format_version": 2
     },
     "card-2022-1-temel-119": {
       "title": "İnhale aztreonam",
       "subject": "Farmakoloji",
       "sections": [
+        {
+          "heading": "Doğru cevabın gerekçesi",
+          "points": [
+            "D. Aztreonam lizin inhalasyon formu vardır"
+          ]
+        },
         {
           "heading": "Temel bilgiler",
           "points": [
@@ -670,12 +929,23 @@
             "Kistik fibroziste kronik Pseudomonas enfeksiyonunda inhale antibiyotikler kullanılabilir."
           ]
         }
-      ]
+      ],
+      "practice": {
+        "question": "Aztreonam beta laktam antibiyotiklerin hangi alt grubudur?",
+        "answer": "Monobaktam."
+      },
+      "format_version": 2
     },
     "card-2022-2-klinik-1": {
       "title": "Sistemik hastalık ve menenjit",
       "subject": "Dahiliye",
       "sections": [
+        {
+          "heading": "Doğru cevabın gerekçesi",
+          "points": [
+            "A. Still hastalığında daha nadir"
+          ]
+        },
         {
           "heading": "Temel bilgiler",
           "points": [
@@ -698,12 +968,23 @@
             "Enfeksiyöz nedenler dışlanmadan aseptik menenjit kabul edilmez."
           ]
         }
-      ]
+      ],
+      "practice": {
+        "question": "Üveit, işitsel bulgular ve aseptik menenjit birlikteliği hangi otoimmün hastalıkta görülebilir?",
+        "answer": "Vogt-Koyanagi-Harada sendromu."
+      },
+      "format_version": 2
     },
     "card-2022-2-klinik-14": {
       "title": "Kronik pankreatit",
       "subject": "Dahiliye",
       "sections": [
+        {
+          "heading": "Doğru cevabın gerekçesi",
+          "points": [
+            "A. Serum amilaz normal olabilir"
+          ]
+        },
         {
           "heading": "Temel bilgiler",
           "points": [
@@ -726,12 +1007,23 @@
             "Normal amilaz kronik pankreatiti dışlamaz."
           ]
         }
-      ]
+      ],
+      "practice": {
+        "question": "Kronik pankreatitte ekzokrin pankreas yetmezliğinin dışkıdaki göstergesi hangisidir?",
+        "answer": "Düşük fekal elastaz-1."
+      },
+      "format_version": 2
     },
     "card-2022-2-klinik-26": {
       "title": "Glomerüler filtrasyon",
       "subject": "Dahiliye",
       "sections": [
+        {
+          "heading": "Doğru cevabın gerekçesi",
+          "points": [
+            "C. Kapiller onkotik basınç azalması GFR'yi artırır"
+          ]
+        },
         {
           "heading": "Temel bilgiler",
           "points": [
@@ -754,12 +1046,23 @@
             "Bowman boşluğu hidrostatik basıncı filtrasyona karşı koyar."
           ]
         }
-      ]
+      ],
+      "practice": {
+        "question": "Afferent arteriyol konstriksiyonu glomerüler hidrostatik basıncı genellikle nasıl etkiler?",
+        "answer": "Azaltır; GFR düşme eğilimindedir."
+      },
+      "format_version": 2
     },
     "card-2022-2-klinik-37": {
       "title": "Derin ısıtma modaliteleri",
       "subject": "Küçük Stajlar",
       "sections": [
+        {
+          "heading": "Doğru cevabın gerekçesi",
+          "points": [
+            "E. Ultrason derin ısıtma"
+          ]
+        },
         {
           "heading": "Temel bilgiler",
           "points": [
@@ -782,12 +1085,23 @@
             "Diyatermi de derin ısıtma yöntemidir."
           ]
         }
-      ]
+      ],
+      "practice": {
+        "question": "Yüzeyel ısıtma için kullanılan katı-mum bazlı yöntem nedir?",
+        "answer": "Parafin banyosu."
+      },
+      "format_version": 2
     },
     "card-2022-2-klinik-49": {
       "title": "Mekonyum ileusu",
       "subject": "Pediatri",
       "sections": [
+        {
+          "heading": "Doğru cevabın gerekçesi",
+          "points": [
+            "E. Mekonyum ileusu CF araştırmasını gerektirir"
+          ]
+        },
         {
           "heading": "Temel bilgiler",
           "points": [
@@ -810,12 +1124,23 @@
             "Safralı kusma yenidoğanda acil değerlendirme gerektirir."
           ]
         }
-      ]
+      ],
+      "practice": {
+        "question": "Kistik fibrozis taramasından sonra tanıyı desteklemek için hangi ter elektroliti ölçülür?",
+        "answer": "Klorür."
+      },
+      "format_version": 2
     },
     "card-2022-2-klinik-60": {
       "title": "Williams sendromu",
       "subject": "Pediatri",
       "sections": [
+        {
+          "heading": "Doğru cevabın gerekçesi",
+          "points": [
+            "B. Williams hiperkalsemi ve supravalvüler stenoz"
+          ]
+        },
         {
           "heading": "Temel bilgiler",
           "points": [
@@ -838,12 +1163,23 @@
             "Williams'ta gelişimsel ve karakteristik yüz bulguları görülebilir."
           ]
         }
-      ]
+      ],
+      "practice": {
+        "question": "Williams sendromunda vasküler darlıklarla ilişkili gen hangisidir?",
+        "answer": "ELN (elastin)."
+      },
+      "format_version": 2
     },
     "card-2022-2-klinik-73": {
       "title": "Kristalloid sodyum içeriği",
       "subject": "Genel Cerrahi",
       "sections": [
+        {
+          "heading": "Doğru cevabın gerekçesi",
+          "points": [
+            "B. Ringer laktat 130"
+          ]
+        },
         {
           "heading": "Temel bilgiler",
           "points": [
@@ -866,12 +1202,23 @@
             "Dengeli kristalloidlerin elektrolit içerikleri farklıdır."
           ]
         }
-      ]
+      ],
+      "practice": {
+        "question": "%0,9 NaCl çözeltisinin sodyum ve klorür konsantrasyonu yaklaşık kaç mmol/L'dir?",
+        "answer": "Her ikisi de 154 mmol/L."
+      },
+      "format_version": 2
     },
     "card-2022-2-klinik-84": {
       "title": "Primer hiperaldosteronizm",
       "subject": "Genel Cerrahi",
       "sections": [
+        {
+          "heading": "Doğru cevabın gerekçesi",
+          "points": [
+            "D. Conn primer hiperaldosteronizm"
+          ]
+        },
         {
           "heading": "Temel bilgiler",
           "points": [
@@ -894,12 +1241,23 @@
             "Aldosteron-renin oranı taramada kullanılır."
           ]
         }
-      ]
+      ],
+      "practice": {
+        "question": "Primer aldosteronizmde plazma renin aktivitesinde beklenen değişim nedir?",
+        "answer": "Baskılanması."
+      },
+      "format_version": 2
     },
     "card-2022-2-klinik-102": {
       "title": "Wilms tümörü",
       "subject": "Genel Cerrahi",
       "sections": [
+        {
+          "heading": "Doğru cevabın gerekçesi",
+          "points": [
+            "D. İleus daha az tipik"
+          ]
+        },
         {
           "heading": "Temel bilgiler",
           "points": [
@@ -922,12 +1280,23 @@
             "Aniridi ve hemihiperplazi bazı predispozisyon sendromlarında görülür."
           ]
         }
-      ]
+      ],
+      "practice": {
+        "question": "Aniridi ve genitoüriner anomalilerle beraber Wilms tümörü hangi sendromu düşündürür?",
+        "answer": "WAGR sendromu."
+      },
+      "format_version": 2
     },
     "card-2022-2-klinik-106": {
       "title": "Bosniak sınıflaması",
       "subject": "Küçük Stajlar",
       "sections": [
+        {
+          "heading": "Doğru cevabın gerekçesi",
+          "points": [
+            "D. III belirsiz malignite riski"
+          ]
+        },
         {
           "heading": "Temel bilgiler",
           "points": [
@@ -950,12 +1319,23 @@
             "Malignite oranı sınıflama sürümü ve hasta seçimine göre değişir."
           ]
         }
-      ]
+      ],
+      "practice": {
+        "question": "Bosniak IV renal kistik kitlenin ayırt edici görüntüleme özelliği nedir?",
+        "answer": "Kontrastlanan mural nodül varlığı."
+      },
+      "format_version": 2
     },
     "card-2022-2-klinik-118": {
       "title": "İnfertilite değerlendirmesi",
       "subject": "Kadın Hastalıkları ve Doğum",
       "sections": [
+        {
+          "heading": "Doğru cevabın gerekçesi",
+          "points": [
+            "D. Luteal faz için endometrial biyopsi rutin önerilmez"
+          ]
+        },
         {
           "heading": "Temel bilgiler",
           "points": [
@@ -978,12 +1358,23 @@
             "Önceki gebelik sekonder infertiliteyi düşündürür."
           ]
         }
-      ]
+      ],
+      "practice": {
+        "question": "Erkek infertilitesi incelemesinde temel başlangıç testi hangisidir?",
+        "answer": "Semen analizi (spermiogram)."
+      },
+      "format_version": 2
     },
     "card-2022-2-klinik-119": {
       "title": "Kolposkopi",
       "subject": "Kadın Hastalıkları ve Doğum",
       "sections": [
+        {
+          "heading": "Doğru cevabın gerekçesi",
+          "points": [
+            "E. Endometrium kolposkopiyle değerlendirilmez"
+          ]
+        },
         {
           "heading": "Temel bilgiler",
           "points": [
@@ -1006,12 +1397,23 @@
             "Endometrium için örnekleme veya histeroskopi kullanılabilir."
           ]
         }
-      ]
+      ],
+      "practice": {
+        "question": "Servikal transformasyon zonunda kolposkopide asetik asit uygulaması sonrası beyazlaşmaya ne ad verilir?",
+        "answer": "Asetobeyaz (acetowhite) epitel."
+      },
+      "format_version": 2
     },
     "card-2022-2-temel-3": {
       "title": "Vena cava inferior ve adrenal venler",
       "subject": "Anatomi",
       "sections": [
+        {
+          "heading": "Doğru cevabın gerekçesi",
+          "points": [
+            "B. Sol suprarenal ven renal ven üzerinden tıkanıklığın altında"
+          ]
+        },
         {
           "heading": "Temel bilgiler",
           "points": [
@@ -1034,12 +1436,23 @@
             "Sol renal ven basıncı artınca sol adrenal ve gonadal venler etkilenebilir."
           ]
         }
-      ]
+      ],
+      "practice": {
+        "question": "Sol testiküler venin drene olduğu temel ven hangisidir?",
+        "answer": "Sol renal ven."
+      },
+      "format_version": 2
     },
     "card-2022-2-temel-20": {
       "title": "Endolenf",
       "subject": "Histoloji ve Embriyoloji",
       "sections": [
+        {
+          "heading": "Doğru cevabın gerekçesi",
+          "points": [
+            "C. Stria vascularis endolenf üretir"
+          ]
+        },
         {
           "heading": "Temel bilgiler",
           "points": [
@@ -1062,12 +1475,23 @@
             "Perilenf sodyumdan, endolenf potasyumdan zengindir."
           ]
         }
-      ]
+      ],
+      "practice": {
+        "question": "Endolenf ve perilenfte baskın katyonlar hangileridir?",
+        "answer": "Endolenfte K⁺, perilenfte Na⁺."
+      },
+      "format_version": 2
     },
     "card-2022-2-temel-30": {
       "title": "Büyüme hormonu sekresyonu",
       "subject": "Fizyoloji",
       "sections": [
+        {
+          "heading": "Doğru cevabın gerekçesi",
+          "points": [
+            "B. Hiperglisemi baskılar"
+          ]
+        },
         {
           "heading": "Temel bilgiler",
           "points": [
@@ -1090,12 +1514,23 @@
             "En belirgin uyku ilişkili GH salınımı derin NREM uykusundadır."
           ]
         }
-      ]
+      ],
+      "practice": {
+        "question": "Akromegali taramasında GH'nin pulsatil salınımı nedeniyle tercih edilen daha stabil belirteç hangisidir?",
+        "answer": "IGF-1."
+      },
+      "format_version": 2
     },
     "card-2022-2-temel-36": {
       "title": "İnozin monofosfat",
       "subject": "Biyokimya",
       "sections": [
+        {
+          "heading": "Doğru cevabın gerekçesi",
+          "points": [
+            "C. Hipoksantin IMP bazı"
+          ]
+        },
         {
           "heading": "Temel bilgiler",
           "points": [
@@ -1118,12 +1553,23 @@
             "IMP'den AMP ve GMP ayrı dallarla oluşur."
           ]
         }
-      ]
+      ],
+      "practice": {
+        "question": "IMP'den AMP sentezi sırasında hangi nükleotid enerji kaynağı olarak kullanılır?",
+        "answer": "GTP; GMP sentezinde ATP kullanılır."
+      },
+      "format_version": 2
     },
     "card-2022-2-temel-47": {
       "title": "Adrenal medulla uyarısı",
       "subject": "Biyokimya",
       "sections": [
+        {
+          "heading": "Doğru cevabın gerekçesi",
+          "points": [
+            "C. Asetilkolin temel aracı"
+          ]
+        },
         {
           "heading": "Temel bilgiler",
           "points": [
@@ -1146,12 +1592,23 @@
             "Kromaffin hücreler modifiye postgangliyonik sempatik hücrelerdir."
           ]
         }
-      ]
+      ],
+      "practice": {
+        "question": "Adrenal medullada sempatik pregangliyonik sinir uçlarının uyardığı reseptör tipi hangisidir?",
+        "answer": "Nikotinik nöronal asetilkolin reseptörü."
+      },
+      "format_version": 2
     },
     "card-2022-2-temel-56": {
       "title": "Akridin oranj",
       "subject": "Mikrobiyoloji",
       "sections": [
+        {
+          "heading": "Doğru cevabın gerekçesi",
+          "points": [
+            "A. Akridin oranj DNA/RNA boyar"
+          ]
+        },
         {
           "heading": "Temel bilgiler",
           "points": [
@@ -1174,12 +1631,23 @@
             "Mycoplasma hücre duvarı içermez."
           ]
         }
-      ]
+      ],
+      "practice": {
+        "question": "Mantar hücre duvarı polisakkaritlerini floresan olarak göstermede kullanılan boya hangisidir?",
+        "answer": "Kalkoflor beyazı."
+      },
+      "format_version": 2
     },
     "card-2022-2-temel-61": {
       "title": "Stafilokok eksfoliatif toksini",
       "subject": "Mikrobiyoloji",
       "sections": [
+        {
+          "heading": "Doğru cevabın gerekçesi",
+          "points": [
+            "C. Büllöz impetigo eksfoliatif toksin"
+          ]
+        },
         {
           "heading": "Temel bilgiler",
           "points": [
@@ -1202,12 +1670,23 @@
             "Yaygın toksin etkisi haşlanmış deri sendromuna neden olur."
           ]
         }
-      ]
+      ],
+      "practice": {
+        "question": "Stafilokokal haşlanmış deri sendromunda ayrışan desmozomal protein hangisidir?",
+        "answer": "Desmoglein 1."
+      },
+      "format_version": 2
     },
     "card-2022-2-temel-74": {
       "title": "Toll-like reseptörler",
       "subject": "Mikrobiyoloji",
       "sections": [
+        {
+          "heading": "Doğru cevabın gerekçesi",
+          "points": [
+            "A. TLR3 dsRNA"
+          ]
+        },
         {
           "heading": "Temel bilgiler",
           "points": [
@@ -1230,12 +1709,23 @@
             "TLR7/8 tek sarmallı RNA, TLR9 CpG DNA tanır."
           ]
         }
-      ]
+      ],
+      "practice": {
+        "question": "Bakteriyel lipopolisakkaridi tanıyan klasik Toll-like reseptör hangisidir?",
+        "answer": "TLR4."
+      },
+      "format_version": 2
     },
     "card-2022-2-temel-90": {
       "title": "Diyabetik nefropati",
       "subject": "Patoloji",
       "sections": [
+        {
+          "heading": "Doğru cevabın gerekçesi",
+          "points": [
+            "E. Subepitelyal granüler immün kompleks tipik değil"
+          ]
+        },
         {
           "heading": "Temel bilgiler",
           "points": [
@@ -1258,12 +1748,23 @@
             "Kimmelstiel-Wilson nodülleri diyabetik glomerülosklerozla ilişkilidir."
           ]
         }
-      ]
+      ],
+      "practice": {
+        "question": "Diyabetik nefropatide nodüler glomeruloskleroz lezyonları hangi adla bilinir?",
+        "answer": "Kimmelstiel-Wilson nodülleri."
+      },
+      "format_version": 2
     },
     "card-2022-2-temel-107": {
       "title": "Valproat ve ilaç etkileşimi",
       "subject": "Farmakoloji",
       "sections": [
+        {
+          "heading": "Doğru cevabın gerekçesi",
+          "points": [
+            "D. Valproat inhibitör"
+          ]
+        },
         {
           "heading": "Temel bilgiler",
           "points": [
@@ -1286,12 +1787,23 @@
             "Valproat lamotrijin düzeyini de artırabilir."
           ]
         }
-      ]
+      ],
+      "practice": {
+        "question": "Valproat ile birlikte kullanıldığında glukuronidasyon inhibisyonu nedeniyle düzeyi artabilen antiepileptik hangisidir?",
+        "answer": "Lamotrijin."
+      },
+      "format_version": 2
     },
     "card-2022-2-temel-108": {
       "title": "Antifolat ilaçlar",
       "subject": "Farmakoloji",
       "sections": [
+        {
+          "heading": "Doğru cevabın gerekçesi",
+          "points": [
+            "D. Sitarabin sitidin analoğu"
+          ]
+        },
         {
           "heading": "Temel bilgiler",
           "points": [
@@ -1314,12 +1826,23 @@
             "Sitarabin DNA polimerazı inhibe eder."
           ]
         }
-      ]
+      ],
+      "practice": {
+        "question": "Metotreksatın başlıca klasik antifolat hedefi hangisidir?",
+        "answer": "Dihidrofolat redüktaz."
+      },
+      "format_version": 2
     },
     "card-2022-2-temel-119": {
       "title": "Pleriksafor",
       "subject": "Farmakoloji",
       "sections": [
+        {
+          "heading": "Doğru cevabın gerekçesi",
+          "points": [
+            "C. Pleriksafor CXCR4 antagonisti"
+          ]
+        },
         {
           "heading": "Temel bilgiler",
           "points": [
@@ -1342,7 +1865,12 @@
             "G-CSF ile kök hücre mobilizasyonunda kullanılabilir."
           ]
         }
-      ]
+      ],
+      "practice": {
+        "question": "Pleriksafor kemik iliğinde kök hücre retansiyonuna aracılık eden hangi kemokin eksenini bozar?",
+        "answer": "CXCL12–CXCR4 ekseni."
+      },
+      "format_version": 2
     }
   },
   "links": {
