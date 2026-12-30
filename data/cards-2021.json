@@ -1,0 +1,833 @@
+{
+  "cards": {
+    "card-2021-2-temel-1": {
+      "title": "Ayak medial longitudinal arkı",
+      "subject": "Anatomi",
+      "format_version": 2,
+      "sections": [
+        {
+          "heading": "Doğru cevabın gerekçesi",
+          "points": [
+            "B. Ligamentum calcaneonaviculare plantare — Plantar kalkaneonaviküler bağ (spring ligament), talus başını alttan destekler. Hasarında talus başı inferiora yer değiştirerek medial ark çöker."
+          ]
+        },
+        {
+          "heading": "Şık analizi ve ayırıcı bilgiler",
+          "points": [
+            "A. Çeldirici — Plantar aponevroz arkın pasif ve dinamik desteğine katkı sağlar ancak talus başının doğrudan yatağı değildir.",
+            "B. Doğru seçenek — Spring ligament talus başını sustentaculum tali ile naviküler kemik arasında destekler; bulgularla uyumludur.",
+            "C. Çeldirici — Medial talokalkaneal bağ subtalar eklemi stabilize eder; talus başının esas plantar desteği değildir.",
+            "D. Çeldirici — Kalkaneokuboid bağ lateral kolonla ilişkilidir.",
+            "E. Çeldirici — Uzun plantar bağ özellikle lateral arkı destekler."
+          ]
+        },
+        {
+          "heading": "TUS için kritik noktalar",
+          "points": [
+            "Tibialis posterior tendonu ve spring ligament medial ark yetmezliğinde birlikte önemlidir."
+          ]
+        }
+      ],
+      "practice": {
+        "question": "Ayak lateral longitudinal arkını destekleyen uzun bağ hangisidir?",
+        "answer": "Ligamentum plantare longum."
+      }
+    },
+    "card-2021-2-temel-2": {
+      "title": "Sinovyal eklem tipleri",
+      "subject": "Anatomi",
+      "format_version": 2,
+      "sections": [
+        {
+          "heading": "Doğru cevabın gerekçesi",
+          "points": [
+            "A. Articulatio acromioclavicularis — Plana eklemlerde karşılıklı yaklaşık düz eklem yüzleri arasında kayma hareketi oluşur. Akromiyoklaviküler eklem bu gruptadır."
+          ]
+        },
+        {
+          "heading": "Şık analizi ve ayırıcı bilgiler",
+          "points": [
+            "A. Doğru seçenek — Akromiyoklaviküler eklem plana tipi sinovyal eklemdir.",
+            "B. Çeldirici — Proksimal radioulnar eklem trokoid (pivot) tipidir.",
+            "C. Çeldirici — Median atlantoaksiyal eklem trokoid tipidir; dens çevresinde rotasyon yapar.",
+            "D. Çeldirici — Başparmak karpometakarpal eklemi sellar (eyer) tipidir.",
+            "E. Çeldirici — Metakarpofalangeal eklemler kondiloid tiptir."
+          ]
+        },
+        {
+          "heading": "TUS için kritik noktalar",
+          "points": [
+            "Ginglymus menteşe, trokoid pivot, sellar eyer, plana kayma eklemidir."
+          ]
+        }
+      ],
+      "practice": {
+        "question": "Humeroulnar eklem hangi sinovyal eklem tipine örnektir?",
+        "answer": "Ginglymus (menteşe)."
+      }
+    },
+    "card-2021-2-temel-3": {
+      "title": "Scapula alata",
+      "subject": "Anatomi",
+      "format_version": 2,
+      "sections": [
+        {
+          "heading": "Doğru cevabın gerekçesi",
+          "points": [
+            "D. Nervus thoracicus longus — Serratus anterior C5–C7 kökenli n. thoracicus longus ile innerve edilir. Felcinde skapulanın medial kenarı toraks duvarından ayrılır."
+          ]
+        },
+        {
+          "heading": "Şık analizi ve ayırıcı bilgiler",
+          "points": [
+            "A. Çeldirici — N. accessorius trapeziusu innerve eder; hasarında omuz düşüklüğü ve farklı lateral kanatlanma görülebilir.",
+            "B. Çeldirici — N. dorsalis scapulae rhomboidleri ve levator scapulae'yi innerve eder; retraksiyon etkilenir.",
+            "C. Çeldirici — N. suprascapularis supra- ve infraspinatusu innerve eder; abduksiyon başlangıcı/dış rotasyon etkilenir.",
+            "D. Doğru seçenek — N. thoracicus longus serratus anterior felci ve medial kanatlanma yapar.",
+            "E. Çeldirici — N. axillaris deltoid ve teres minoru innerve eder; abduksiyon ve dış rotasyon etkilenir."
+          ]
+        },
+        {
+          "heading": "TUS için kritik noktalar",
+          "points": [
+            "Serratus anterior skapulayı öne çeker ve yukarı rotasyona yardım eder."
+          ]
+        }
+      ],
+      "practice": {
+        "question": "Duvar itme testinde medial skapular kanatlanma varsa hangi kas fonksiyonu kaybolmuştur?",
+        "answer": "M. serratus anterior."
+      },
+      "sources": [
+        "StatPearls, Anatomy, Thorax, Long Thoracic Nerve: https://www.ncbi.nlm.nih.gov/books/NBK535396/"
+      ]
+    },
+    "card-2021-2-temel-4": {
+      "title": "Skapula yüzey işaretleri",
+      "subject": "Anatomi",
+      "format_version": 2,
+      "sections": [
+        {
+          "heading": "Doğru cevabın gerekçesi",
+          "points": [
+            "C. T7 — Anatomik duruşta skapulanın alt açısı yaklaşık T7 vertebra düzeyindedir. Kol hareketleriyle konum değişebilir."
+          ]
+        },
+        {
+          "heading": "Şık analizi ve ayırıcı bilgiler",
+          "points": [
+            "A. Çeldirici — T3 yaklaşık spina scapulae düzeyindedir.",
+            "B. Çeldirici — T5 alt açı için tipik referans değildir.",
+            "C. Doğru seçenek — T7 alt açının klasik yüzey anatomisi referansıdır.",
+            "D. Çeldirici — T9 anatomik duruşta skapula alt açısından daha aşağıdadır.",
+            "E. Çeldirici — T11 belirgin daha kaudaldedir."
+          ]
+        },
+        {
+          "heading": "TUS için kritik noktalar",
+          "points": [
+            "Omuz ve kol pozisyonu skapular yüzey işaretlerini değiştirir."
+          ]
+        }
+      ],
+      "practice": {
+        "question": "Spina scapulae kökü yaklaşık hangi torakal vertebra seviyesindedir?",
+        "answer": "T3."
+      }
+    },
+    "card-2021-2-temel-5": {
+      "title": "Ayak arter nabızları",
+      "subject": "Anatomi",
+      "format_version": 2,
+      "sections": [
+        {
+          "heading": "Doğru cevabın gerekçesi",
+          "points": [
+            "E. Malleolus medialis’in arkası — A. tibialis posterior fleksör retinakulum altında medial malleolün posteriorundan geçer; nabız bu bölgede alınır."
+          ]
+        },
+        {
+          "heading": "Şık analizi ve ayırıcı bilgiler",
+          "points": [
+            "A. Çeldirici — Ayak bileği önü a. tibialis anterior/dorsalis pedis ile ilişkilidir.",
+            "B. Çeldirici — Lateral malleol önünde tibialis posterior seyretmez.",
+            "C. Çeldirici — Lateral malleol arkası sural sinir ve küçük safen venle ilişkilidir.",
+            "D. Çeldirici — Medial malleolün önünde safen ven ve sinir bulunabilir.",
+            "E. Doğru seçenek — Medial malleol arkası posterior tibial nabzın klasik noktasıdır."
+          ]
+        },
+        {
+          "heading": "TUS için kritik noktalar",
+          "points": [
+            "Tarsal tünelde tibialis posterior tendonu, FDL, damarlar, tibial sinir ve FHL yer alır."
+          ]
+        }
+      ],
+      "practice": {
+        "question": "A. dorsalis pedis nabzı tipik olarak hangi tendonun lateralinde palpe edilir?",
+        "answer": "M. extensor hallucis longus tendonu."
+      }
+    },
+    "card-2021-2-temel-6": {
+      "title": "Kraniyal sinir III felci",
+      "subject": "Anatomi",
+      "format_version": 2,
+      "sections": [
+        {
+          "heading": "Doğru cevabın gerekçesi",
+          "points": [
+            "B. Nervus oculomotorius — N. oculomotorius medial, superior ve inferior rektus ile inferior oblik kaslarını innerve eder. Tentorial herniasyonda sıkışabilir."
+          ]
+        },
+        {
+          "heading": "Şık analizi ve ayırıcı bilgiler",
+          "points": [
+            "A. Çeldirici — Optik sinir görme afferentidir, göz hareketini sağlamaz.",
+            "B. Doğru seçenek — III. sinir yukarı/aşağı/mediale bakışta görevli birçok kası innerve eder.",
+            "C. Çeldirici — IV. sinir superior obliği innerve eder; özellikle adduksiyonda depresyon etkilenir.",
+            "D. Çeldirici — V. sinir yüz duyusu ve çiğneme kaslarını taşır.",
+            "E. Çeldirici — VI. sinir lateral rektusu innerve eder; abdüksiyon kaybolur."
+          ]
+        },
+        {
+          "heading": "TUS için kritik noktalar",
+          "points": [
+            "Tam III felcinde pitoz, dışa-aşağı deviasyon ve kompresif olgularda midriyazis olabilir."
+          ]
+        }
+      ],
+      "practice": {
+        "question": "Tek gözün abdüksiyonu kaybolduğunda hangi kraniyal sinir düşünülür?",
+        "answer": "N. abducens (VI)."
+      }
+    },
+    "card-2021-2-temel-7": {
+      "title": "Ayağın kutanöz innervasyonu",
+      "subject": "Anatomi",
+      "format_version": 2,
+      "sections": [
+        {
+          "heading": "Doğru cevabın gerekçesi",
+          "points": [
+            "E. Nervus suralis — Sural sinir lateral malleol arkasından geçer ve ayağın lateral kenarının duyusunu sağlar."
+          ]
+        },
+        {
+          "heading": "Şık analizi ve ayırıcı bilgiler",
+          "points": [
+            "A. Çeldirici — Tibial sinir medial malleol arkasından ayak tabanına gider.",
+            "B. Çeldirici — Derin fibular sinir birinci dorsal interdigital aralığın duyusunu taşır.",
+            "C. Çeldirici — Safen sinir medial bacak ve ayak kenarına duyu verir.",
+            "D. Çeldirici — Yüzeyel fibular sinir ayak dorsumunun büyük kısmını innerve eder.",
+            "E. Doğru seçenek — Sural sinir lateral malleol arkasında ve lateral ayak kenarında bulunur."
+          ]
+        },
+        {
+          "heading": "TUS için kritik noktalar",
+          "points": [
+            "Ayak tabanı tibial sinirin medial ve lateral plantar dallarıyla innerve edilir."
+          ]
+        }
+      ],
+      "practice": {
+        "question": "Ayak başparmağı ve ikinci parmak arasındaki dorsal deri hangi sinirden duyu alır?",
+        "answer": "N. fibularis profundus."
+      }
+    },
+    "card-2021-2-temel-8": {
+      "title": "Dorsal kolon-medial lemniskus",
+      "subject": "Anatomi",
+      "format_version": 2,
+      "sections": [
+        {
+          "heading": "Doğru cevabın gerekçesi",
+          "points": [
+            "B. Fasciculus gracilis ve cuneatus — Bilinçli propriosepsiyon, ince dokunma, iki nokta ayrımı ve vibrasyon dorsal kolonlarla ipsilateral olarak medullaya taşınır."
+          ]
+        },
+        {
+          "heading": "Şık analizi ve ayırıcı bilgiler",
+          "points": [
+            "A. Çeldirici — Anterior spinotalamik yol kaba dokunma ve basınçla ilişkilidir.",
+            "B. Doğru seçenek — Fasciculus gracilis alt gövdeyi, cuneatus üst gövdeyi taşır.",
+            "C. Çeldirici — Spinotektal yol uyaranlara yönelme refleksleriyle ilişkilidir.",
+            "D. Çeldirici — Posterior spinosebellar yol bilinçsiz propriosepsiyonu serebelluma götürür.",
+            "E. Çeldirici — Lateral spinotalamik yol ağrı ve sıcaklıkla ilişkilidir; sorulan duyuları taşımaz."
+          ]
+        },
+        {
+          "heading": "TUS için kritik noktalar",
+          "points": [
+            "Dorsal kolon lifleri medullada internal arkuat lifler olarak çaprazlaşır."
+          ]
+        }
+      ],
+      "practice": {
+        "question": "Sağ dorsal kolonun torakal düzeyde lezyonunda vibrasyon kaybı hangi tarafta beklenir?",
+        "answer": "Lezyonun altında ipsilateral (sağ)."
+      }
+    },
+    "card-2021-2-temel-9": {
+      "title": "BOS dolaşımı ve emilimi",
+      "subject": "Anatomi",
+      "format_version": 2,
+      "sections": [
+        {
+          "heading": "Doğru cevabın gerekçesi",
+          "points": [
+            "A. Sinus sagittalis superior — Araknoid granülasyonlar BOS'un venöz sinüslere aktarımında görev alır; özellikle superior sagittal sinüs ve lateral lakünlerde yoğundur."
+          ]
+        },
+        {
+          "heading": "Şık analizi ve ayırıcı bilgiler",
+          "points": [
+            "A. Doğru seçenek — Superior sagittal sinüs klasik granülasyon bölgesidir.",
+            "B. Çeldirici — İnferior sagittal sinüs falksın serbest alt kenarında bulunur; esas granülasyon alanı değildir.",
+            "C. Çeldirici — Sigmoid sinüs juguler vene devam eder; tipik ana emilim yeri değildir.",
+            "D. Çeldirici — İnferior petrozal sinüs kavernöz sinüsü juguler bölgeye drene eder.",
+            "E. Çeldirici — Kavernöz sinüs orbital ve yüz venöz bağlantılarıyla bilinir."
+          ]
+        },
+        {
+          "heading": "TUS için kritik noktalar",
+          "points": [
+            "BOS lateral ventrikül–Monro–III–Sylvius–IV–subaraknoid boşluk yolunu izler."
+          ]
+        }
+      ],
+      "practice": {
+        "question": "Üçüncü ve dördüncü ventrikül arasındaki bağlantı hangisidir?",
+        "answer": "Aqueductus mesencephali (Sylvius)."
+      }
+    },
+    "card-2021-2-temel-10": {
+      "title": "Larenks fibroelastik membranları",
+      "subject": "Anatomi",
+      "format_version": 2,
+      "sections": [
+        {
+          "heading": "Doğru cevabın gerekçesi",
+          "points": [
+            "B. Ligamentum vestibulare — Membrana quadrangularis'in serbest alt kenarı vestibüler ligamenttir. Bu ligament yalancı ses kıvrımında bulunur."
+          ]
+        },
+        {
+          "heading": "Şık analizi ve ayırıcı bilgiler",
+          "points": [
+            "A. Çeldirici — Ligamentum vocale conus elasticus'un serbest üst kenarıdır.",
+            "B. Doğru seçenek — Ligamentum vestibulare quadrangular membranın alt serbest kenarıdır.",
+            "C. Çeldirici — Aryepiglottik kıvrım üst serbest kenarla ilişkilidir.",
+            "D. Çeldirici — Thyroepiglottic ligament epiglot ile tiroid kıkırdağı bağlar.",
+            "E. Çeldirici — Conus elasticus ayrı alt fibroelastik yapıdır."
+          ]
+        },
+        {
+          "heading": "TUS için kritik noktalar",
+          "points": [
+            "Gerçek ses kıvrımında vokal ligament; yalancı ses kıvrımında vestibüler ligament bulunur."
+          ]
+        }
+      ],
+      "practice": {
+        "question": "Conus elasticus'un serbest üst kenarına ne ad verilir?",
+        "answer": "Ligamentum vocale."
+      },
+      "sources": [
+        "StatPearls, Anatomy, Head and Neck, Larynx Vocal Cords: https://www.ncbi.nlm.nih.gov/books/NBK535342/"
+      ]
+    },
+    "card-2021-2-temel-11": {
+      "title": "Tuba uterina ve fertilizasyon",
+      "subject": "Anatomi",
+      "format_version": 2,
+      "sections": [
+        {
+          "heading": "Doğru cevabın gerekçesi",
+          "points": [
+            "C. Ampulla tubae uterinae — Fertilizasyon en sık tuba uterinanın geniş ampulla bölümünde gerçekleşir."
+          ]
+        },
+        {
+          "heading": "Şık analizi ve ayırıcı bilgiler",
+          "points": [
+            "A. Çeldirici — İnfundibulum over tarafındaki huni biçimli bölgedir.",
+            "B. Çeldirici — Fimbrialar oositi tüpe yönlendirir.",
+            "C. Doğru seçenek — Ampulla en geniş bölüm ve en sık fertilizasyon yeridir.",
+            "D. Çeldirici — İsthmus uterusa yakın dar segmenttir.",
+            "E. Çeldirici — Ostium abdominale tuba-periton boşluğu açıklığıdır."
+          ]
+        },
+        {
+          "heading": "TUS için kritik noktalar",
+          "points": [
+            "Ektopik gebeliğin en sık yerleşimi tubal ampulladır."
+          ]
+        }
+      ],
+      "practice": {
+        "question": "Uterusa yakın en dar intramural olmayan tubal bölüm hangisidir?",
+        "answer": "İsthmus tubae uterinae."
+      }
+    },
+    "card-2021-2-temel-12": {
+      "title": "Uterus bağları",
+      "subject": "Anatomi",
+      "format_version": 2,
+      "sections": [
+        {
+          "heading": "Doğru cevabın gerekçesi",
+          "points": [
+            "E. Ligamentum teres uteri — Ligamentum teres uteri uterin boynuzdan derin inguinal halka yoluyla inguinal kanala girip labium majusa uzanır."
+          ]
+        },
+        {
+          "heading": "Şık analizi ve ayırıcı bilgiler",
+          "points": [
+            "A. Çeldirici — Sakrotüberöz ligament sakrumu tuber ischiadicuma bağlar.",
+            "B. Çeldirici — Kardinal ligament serviksin lateral desteğidir.",
+            "C. Çeldirici — Uterosakral ligament serviks ve sakrum arasında uzanır.",
+            "D. Çeldirici — Puboservikal bağ anterior pelvik destek sağlar.",
+            "E. Doğru seçenek — Ligamentum teres inguinal kanaldan labium majusa ulaşır."
+          ]
+        },
+        {
+          "heading": "TUS için kritik noktalar",
+          "points": [
+            "Round ligament uterusta anteversiyonun korunmasına katkı sağlar."
+          ]
+        }
+      ],
+      "practice": {
+        "question": "Ovaryan damarları pelvik duvara taşıyan bağ hangisidir?",
+        "answer": "Ligamentum suspensorium ovarii (infundibulopelvik ligament)."
+      }
+    },
+    "card-2021-2-temel-13": {
+      "title": "Calot üçgeni",
+      "subject": "Anatomi",
+      "format_version": 2,
+      "sections": [
+        {
+          "heading": "Doğru cevabın gerekçesi",
+          "points": [
+            "C. Ductus hepaticus communis — Klasik Calot üçgeninde medial sınır ductus hepaticus communistir; hepatosistik üçgende üst sınır karaciğer alt yüzüdür."
+          ]
+        },
+        {
+          "heading": "Şık analizi ve ayırıcı bilgiler",
+          "points": [
+            "A. Çeldirici — Koledok sistik ve ortak hepatik kanal birleşimi sonrasında oluşur.",
+            "B. Çeldirici — Ductus cysticus lateral/inferior sınırdır.",
+            "C. Doğru seçenek — Ductus hepaticus communis medial sınırı oluşturur.",
+            "D. Çeldirici — Sol hepatik kanal medial sınır değildir.",
+            "E. Çeldirici — Pankreatik kanal bu üçgende yer almaz."
+          ]
+        },
+        {
+          "heading": "TUS için kritik noktalar",
+          "points": [
+            "Orijinal Calot üçgeni üstte sistik arterle, güncel hepatosistik üçgen karaciğer yüzüyle sınırlıdır."
+          ]
+        }
+      ],
+      "practice": {
+        "question": "Hepatosistik üçgende en sık görülen arter hangisidir?",
+        "answer": "A. cystica; genellikle sağ hepatik arter dalıdır."
+      }
+    },
+    "card-2021-2-temel-14": {
+      "title": "Omentum majus ve minus",
+      "subject": "Anatomi",
+      "format_version": 2,
+      "sections": [
+        {
+          "heading": "Doğru cevabın gerekçesi",
+          "points": [
+            "D. Duodenum — Pars superior — Her iki omentum proksimal duodenumun pars superior kısmına bağlanır. Minus küçük kurvaturdan karaciğere, majus büyük kurvaturdan aşağı uzanır."
+          ]
+        },
+        {
+          "heading": "Şık analizi ve ayırıcı bilgiler",
+          "points": [
+            "A. Çeldirici — Karaciğer omentum minusun tutunma yeridir; majus tutunmaz.",
+            "B. Çeldirici — Büyük kurvatur majusun tutunma yeridir, minus küçük kurvaturdadır.",
+            "C. Çeldirici — İncisura angularis küçük kurvatur üzerindedir; majus tutunması değildir.",
+            "D. Doğru seçenek — Pars superior duodeni her iki omentumun ilişkili olduğu bölümdür.",
+            "E. Çeldirici — Pars inferior duodeni tipik ortak tutunma yeri değildir."
+          ]
+        },
+        {
+          "heading": "TUS için kritik noktalar",
+          "points": [
+            "Omentum minus hepatogastrik ve hepatoduodenal ligamentlerden oluşur."
+          ]
+        }
+      ],
+      "practice": {
+        "question": "Hepatoduodenal ligament hangi üç temel yapıyı içerir?",
+        "answer": "Portal ven, proper hepatik arter ve koledok."
+      }
+    },
+    "card-2021-2-temel-15": {
+      "title": "Hücre bağlantıları",
+      "subject": "Histoloji ve Embriyoloji",
+      "format_version": 2,
+      "sections": [
+        {
+          "heading": "Doğru cevabın gerekçesi",
+          "points": [
+            "B. Zonula adherens — Zonula adherens E-kaderin ve kateninler ile aktin filamentlerini komşu hücrelere bağlayan çevresel adezyon kuşağıdır."
+          ]
+        },
+        {
+          "heading": "Şık analizi ve ayırıcı bilgiler",
+          "points": [
+            "A. Çeldirici — Zonula okludens klaudin, okludin ve ZO proteinlerine dayanır.",
+            "B. Doğru seçenek — Zonula adherens E-kaderin–katenin–aktin bağlantısını içerir.",
+            "C. Çeldirici — Hemidesmozom integrinler üzerinden ara filamentleri bazal laminaya bağlar.",
+            "D. Çeldirici — Fokal adezyon integrinler aracılığıyla aktini matrikse bağlar.",
+            "E. Çeldirici — Gap junction konneksin kanallarından oluşur."
+          ]
+        },
+        {
+          "heading": "TUS için kritik noktalar",
+          "points": [
+            "Desmozom desmoglein/desmokollin ve ara filamentler; adherens E-kaderin ve aktindir."
+          ]
+        }
+      ],
+      "practice": {
+        "question": "E-kaderin kaybıyla tek sıra infiltrasyon gösteren meme kanseri tipi hangisidir?",
+        "answer": "İnvaziv lobüler karsinom."
+      }
+    },
+    "card-2021-2-temel-16": {
+      "title": "Bazal prekürsör hücreler",
+      "subject": "Histoloji ve Embriyoloji",
+      "format_version": 2,
+      "sections": [
+        {
+          "heading": "Doğru cevabın gerekçesi",
+          "points": [
+            "E. Böbrek toplayıcı tübül epiteli — Bazal hücreler birçok çok katlı veya yalancı çok katlı epitelin yenilenmesini sağlar. Toplayıcı tübülde tipik principal ve interkale hücreler bulunur."
+          ]
+        },
+        {
+          "heading": "Şık analizi ve ayırıcı bilgiler",
+          "points": [
+            "A. Çeldirici — Olfaktor epitel bazal progenitör hücrelerden yenilenebilir.",
+            "B. Çeldirici — Kornea epiteli bazal tabakaya ve limbal kök hücre kaynağına sahiptir.",
+            "C. Çeldirici — Ürotelyumda bazal, ara ve yüzeyel umbrella hücreler vardır.",
+            "D. Çeldirici — Trakeada bazal hücreler epiteli yeniler.",
+            "E. Doğru seçenek — Toplayıcı tübül epiteli klasik ayrı bazal prekürsör hücre tabakası içermez."
+          ]
+        },
+        {
+          "heading": "TUS için kritik noktalar",
+          "points": [
+            "Toplayıcı kanal principal hücreleri Na⁺ ve su, interkale hücreler asit-baz dengesinde rol alır."
+          ]
+        }
+      ],
+      "practice": {
+        "question": "Toplayıcı kanalın α-interkale hücreleri hangi iyonun lümene salgısında rol alır?",
+        "answer": "H⁺."
+      }
+    },
+    "card-2021-2-temel-17": {
+      "title": "Düz kas histolojisi",
+      "subject": "Histoloji ve Embriyoloji",
+      "format_version": 2,
+      "sections": [
+        {
+          "heading": "Doğru cevabın gerekçesi",
+          "points": [
+            "D. Troponin — Düz kaslarda aktin-miyozin kontraksiyonu Ca²⁺-kalmodulin ve miyozin hafif zincir kinazı ile düzenlenir; troponin bulunmaz."
+          ]
+        },
+        {
+          "heading": "Şık analizi ve ayırıcı bilgiler",
+          "points": [
+            "A. Çeldirici — Kaveoller membran invajinasyonlarıdır ve sinyal/kalsiyum düzenlenmesinde rol oynar.",
+            "B. Çeldirici — Yoğun cisimcikler aktin filamentlerinin tutunma noktalarıdır.",
+            "C. Çeldirici — Aktin kontraktil düzenin temel parçasıdır.",
+            "D. Doğru seçenek — Troponin çizgili kasın ince filament regülatörüdür; düz kasta yoktur.",
+            "E. Çeldirici — Eksternal lamina düz kas hücrelerini çevreleyebilir."
+          ]
+        },
+        {
+          "heading": "TUS için kritik noktalar",
+          "points": [
+            "Düz kaslarda troponin yerine kalmodulin–MLCK sistemi görev yapar."
+          ]
+        }
+      ],
+      "practice": {
+        "question": "Düz kas gevşemesinde miyozin hafif zincirini defosforile eden enzim hangisidir?",
+        "answer": "Miyozin hafif zincir fosfatazı (MLCP)."
+      }
+    },
+    "card-2021-2-temel-18": {
+      "title": "Gonadların cinsiyet yönünde farklılaşması",
+      "subject": "Histoloji ve Embriyoloji",
+      "format_version": 2,
+      "sections": [
+        {
+          "heading": "Doğru cevabın gerekçesi",
+          "points": [
+            "D. I ve III — SRY, SOX9 ekspresyonunun artmasını ve Sertoli hücre farklılaşmasını destekler; SF1 testiküler gelişim/steroidogenez ağında rol alır. WNT4 ise over yönündeki yolun parçasıdır."
+          ]
+        },
+        {
+          "heading": "Şık analizi ve ayırıcı bilgiler",
+          "points": [
+            "A. Çeldirici — I doğrudur fakat III de testis gelişiminde rol alır.",
+            "B. Çeldirici — II yanlıştır; WNT4 over yönlü gelişimle ilişkilidir.",
+            "C. Çeldirici — II yanlış olduğundan bu kombinasyon elenir.",
+            "D. Doğru seçenek — I ve III sınavın beklediği kombinasyondur; SOX9 ve SF1 testis gelişim ağında yer alır.",
+            "E. Çeldirici — II yanlış olduğundan bu kombinasyon elenir."
+          ]
+        },
+        {
+          "heading": "TUS için kritik noktalar",
+          "points": [
+            "SF1, NR5A1 gen ürünü olup adrenal ve gonadal gelişimde görev yapar; SRY–SF1 ilişkisi tek yönlü basit bir zincirden daha karmaşıktır.",
+            "Bilimsel nüans: NR5A1/SF1'in SRY ekspresyonunun başlatılmasına katkısı da gösterilmiştir. Bu nedenle III ifadesindeki SRY → SF1 yönü fazla basitleştirilmiştir; arşivdeki ÖSYM anahtarı D korunmuştur."
+          ]
+        }
+      ],
+      "practice": {
+        "question": "Fetal Sertoli hücrelerinden salgılanıp Müller kanallarının gerilemesini sağlayan hormon hangisidir?",
+        "answer": "Anti-Müllerian hormon (AMH)."
+      },
+      "sources": [
+        "Male sex determination: insights into molecular mechanisms (PMC3735148)",
+        "A conserved NR5A1-responsive enhancer regulates SRY in testis-determination (PMC10981742)"
+      ]
+    },
+    "card-2021-2-temel-19": {
+      "title": "Metanefrik böbrek gelişimi",
+      "subject": "Histoloji ve Embriyoloji",
+      "format_version": 2,
+      "sections": [
+        {
+          "heading": "Doğru cevabın gerekçesi",
+          "points": [
+            "D. Böbrek agenezisi — Üreterik tomurcuk ve metanefrik mezenşim karşılıklı indüksiyonla kalıcı böbreği oluşturur. Temasın gerçekleşmemesi renal ageneziye yol açabilir."
+          ]
+        },
+        {
+          "heading": "Şık analizi ve ayırıcı bilgiler",
+          "points": [
+            "A. Çeldirici — Duplikasyon tomurcuğun erken ayrılması veya çift tomurcukla ilişkilidir.",
+            "B. Çeldirici — Ektopik üreter anormal tomurcuk gelişimi/sonlanmasından kaynaklanabilir.",
+            "C. Çeldirici — Pelvik böbrek yükselme kusurudur.",
+            "D. Doğru seçenek — Tomurcuk metanefrik dokuyu indükleyemezse böbrek gelişmeyebilir.",
+            "E. Çeldirici — At nalı böbrek alt kutupların füzyonu ve yükselme kusuruyla ilişkilidir."
+          ]
+        },
+        {
+          "heading": "TUS için kritik noktalar",
+          "points": [
+            "Üreterik tomurcuk toplayıcı sistem; metanefrik blastem nefronları oluşturur."
+          ]
+        }
+      ],
+      "practice": {
+        "question": "Bowman kapsülü ve proksimal tübül hangi embriyonik dokudan gelişir?",
+        "answer": "Metanefrik mezenşim (blastem)."
+      }
+    },
+    "card-2021-2-temel-20": {
+      "title": "Hipofizin embriyonik kökeni",
+      "subject": "Histoloji ve Embriyoloji",
+      "format_version": 2,
+      "sections": [
+        {
+          "heading": "Doğru cevabın gerekçesi",
+          "points": [
+            "D. Oksitosin — Adenohipofiz Rathke kesesinden (oral ektoderm), nörohipofiz diensefalonun nöral ektoderminden gelişir. Oksitosin nörohipofizden kana salınır."
+          ]
+        },
+        {
+          "heading": "Şık analizi ve ayırıcı bilgiler",
+          "points": [
+            "A. Çeldirici — GH ön hipofiz somatotrof hücrelerinden salgılanır.",
+            "B. Çeldirici — Prolaktin ön hipofiz laktotroflarından salgılanır.",
+            "C. Çeldirici — TSH adenohipofiz tirotroflarından salgılanır.",
+            "D. Doğru seçenek — Oksitosin hipotalamusta sentezlenir ve nöral kökenli arka hipofizden salınır.",
+            "E. Çeldirici — FSH adenohipofiz gonadotroflarından salgılanır."
+          ]
+        },
+        {
+          "heading": "TUS için kritik noktalar",
+          "points": [
+            "ADH ve oksitosin hipotalamusta yapılır; arka hipofizde depolanıp salınır."
+          ]
+        }
+      ],
+      "practice": {
+        "question": "Rathke kesesinin embriyonik kökeni nedir?",
+        "answer": "Oral yüzey ektodermi."
+      }
+    },
+    "card-2021-2-temel-21": {
+      "title": "Eozinofil granül proteinleri",
+      "subject": "Histoloji ve Embriyoloji",
+      "format_version": 2,
+      "sections": [
+        {
+          "heading": "Doğru cevabın gerekçesi",
+          "points": [
+            "C. Eozinofil katyonik protein – Eozinofil — Eozinofiller MBP, eozinofil katyonik protein (ECP), peroksidaz ve nörotoksin içeren granüllerle helmint savunmasına katılır."
+          ]
+        },
+        {
+          "heading": "Şık analizi ve ayırıcı bilgiler",
+          "points": [
+            "A. Çeldirici — Katepsinler çeşitli lizozomal proteazlardır; MBP ile klasik eşleşme ECP'dir.",
+            "B. Çeldirici — Bazofiller mediyatör salgılar ancak MBP/ECP çifti eozinofile aittir.",
+            "C. Doğru seçenek — ECP ve MBP eozinofil granüllerindeki antiparazitik toksik proteinlerdir.",
+            "D. Çeldirici — Nötrofil metalloproteinazları doku ve matriks yıkımında rol alır.",
+            "E. Çeldirici — Miyeloperoksidaz nötrofillerde oksidatif mikrop öldürmede önemlidir."
+          ]
+        },
+        {
+          "heading": "TUS için kritik noktalar",
+          "points": [
+            "Eozinofiller helmintler ve alerjik inflamasyonda ön plandadır; IL-5 gelişimini destekler."
+          ]
+        }
+      ],
+      "practice": {
+        "question": "Eozinofil farklılaşması ve sağkalımından sorumlu temel sitokin nedir?",
+        "answer": "IL-5."
+      }
+    },
+    "card-2021-2-temel-22": {
+      "title": "Peyer plakları ve M hücreleri",
+      "subject": "Histoloji ve Embriyoloji",
+      "format_version": 2,
+      "sections": [
+        {
+          "heading": "Doğru cevabın gerekçesi",
+          "points": [
+            "E. M hücresi — Mikrokatlantılı M hücreleri follikül ilişkili epitelde luminal antijenleri alıp alttaki lenfoid dokuya transsitozla taşır."
+          ]
+        },
+        {
+          "heading": "Şık analizi ve ayırıcı bilgiler",
+          "points": [
+            "A. Çeldirici — Paneth hücreleri kript tabanında defensin ve lizozim salgılar.",
+            "B. Çeldirici — Bazal hücreler bazı epitellerde prekürsördür; özgül antijen örnekleme hücresi değildir.",
+            "C. Çeldirici — Enteroendokrin hücreler gastrointestinal hormon salgılar.",
+            "D. Çeldirici — Goblet hücreleri mukus üretir.",
+            "E. Doğru seçenek — M hücreleri Peyer plağı üzerindeki follikül ilişkili epitelin antijen örnekleyicileridir."
+          ]
+        },
+        {
+          "heading": "TUS için kritik noktalar",
+          "points": [
+            "Peyer plakları özellikle terminal ileumda yoğunlaşır."
+          ]
+        }
+      ],
+      "practice": {
+        "question": "İnce bağırsak kriptlerinde antibakteriyel defensin salgılayan hücre hangisidir?",
+        "answer": "Paneth hücresi."
+      }
+    },
+    "card-2021-2-temel-23": {
+      "title": "Heterotrimerik G proteinleri",
+      "subject": "Fizyoloji",
+      "format_version": 2,
+      "sections": [
+        {
+          "heading": "Doğru cevabın gerekçesi",
+          "points": [
+            "D. Gi aracılığı ile aktive olan inozitol trifosfat, endoplazmik retikulumdan Ca⁺² salıverilmesini sağlar. — Gs adenilat siklazı uyarır, Gi inhibe eder; Gq fosfolipaz C üzerinden IP3 ve DAG oluşturur. IP3 endoplazmik retikulumdan Ca²⁺ salınımını sağlar."
+          ]
+        },
+        {
+          "heading": "Şık analizi ve ayırıcı bilgiler",
+          "points": [
+            "A. Çeldirici — Gα'nın GDP yerine GTP bağlaması aktivasyonla ilişkilidir.",
+            "B. Çeldirici — Gq'nun klasik efektörü fosfolipaz Cβ'dır.",
+            "C. Çeldirici — Gs adenilat siklaz üzerinden cAMP'yi yükseltir.",
+            "D. Doğru seçenek — IP3-Ca²⁺ yolunun klasik G proteini Gq'dur, Gi değildir; bu nedenle yanlış seçenek.",
+            "E. Çeldirici — cAMP PKA'yı aktive eder."
+          ]
+        },
+        {
+          "heading": "TUS için kritik noktalar",
+          "points": [
+            "Gq: PLC, IP3/DAG; Gs: cAMP artışı; Gi: cAMP azalması."
+          ]
+        }
+      ],
+      "practice": {
+        "question": "Alfa-1 adrenerjik reseptör hangi G proteinine bağlanır?",
+        "answer": "Gq."
+      }
+    },
+    "card-2021-2-temel-24": {
+      "title": "Kas iğciği ve motor nöronlar",
+      "subject": "Fizyoloji",
+      "format_version": 2,
+      "sections": [
+        {
+          "heading": "Doğru cevabın gerekçesi",
+          "points": [
+            "B. İntrafüzal iskelet kası lifleri — Gama motor nöronlar kas iğciği intrafüzal liflerinin kasılabilir uçlarını innerve eder ve gerilme duyarlılığını düzenler."
+          ]
+        },
+        {
+          "heading": "Şık analizi ve ayırıcı bilgiler",
+          "points": [
+            "A. Çeldirici — Ekstrafüzal lifler alfa motor nöronlarla kasılır.",
+            "B. Doğru seçenek — İntrafüzal liflerin uçları gama motor nöronlarla innerve edilir.",
+            "C. Çeldirici — Tek üniteli düz kas otonom innervasyonla ilişkilidir.",
+            "D. Çeldirici — Çok üniteli düz kas da otonom sistemle kontrol edilir.",
+            "E. Çeldirici — Renshaw hücreleri spinal inhibitör internöronlardır; gama motor nöronun periferik hedefi değildir."
+          ]
+        },
+        {
+          "heading": "TUS için kritik noktalar",
+          "points": [
+            "Alfa-gama koaktivasyonu kas kısalırken iğciğin duyarlılığını korur."
+          ]
+        }
+      ],
+      "practice": {
+        "question": "Kas gerilmesini algılayan primer kas iğciği afferent lifi hangisidir?",
+        "answer": "Grup Ia afferenti."
+      }
+    }
+  },
+  "links": {
+    "2021-2-temel-1": "card-2021-2-temel-1",
+    "2021-2-temel-2": "card-2021-2-temel-2",
+    "2021-2-temel-3": "card-2021-2-temel-3",
+    "2021-2-temel-4": "card-2021-2-temel-4",
+    "2021-2-temel-5": "card-2021-2-temel-5",
+    "2021-2-temel-6": "card-2021-2-temel-6",
+    "2021-2-temel-7": "card-2021-2-temel-7",
+    "2021-2-temel-8": "card-2021-2-temel-8",
+    "2021-2-temel-9": "card-2021-2-temel-9",
+    "2021-2-temel-10": "card-2021-2-temel-10",
+    "2021-2-temel-11": "card-2021-2-temel-11",
+    "2021-2-temel-12": "card-2021-2-temel-12",
+    "2021-2-temel-13": "card-2021-2-temel-13",
+    "2021-2-temel-14": "card-2021-2-temel-14",
+    "2021-2-temel-15": "card-2021-2-temel-15",
+    "2021-2-temel-16": "card-2021-2-temel-16",
+    "2021-2-temel-17": "card-2021-2-temel-17",
+    "2021-2-temel-18": "card-2021-2-temel-18",
+    "2021-2-temel-19": "card-2021-2-temel-19",
+    "2021-2-temel-20": "card-2021-2-temel-20",
+    "2021-2-temel-21": "card-2021-2-temel-21",
+    "2021-2-temel-22": "card-2021-2-temel-22",
+    "2021-2-temel-23": "card-2021-2-temel-23",
+    "2021-2-temel-24": "card-2021-2-temel-24"
+  }
+}
