@@ -802,6 +802,804 @@
         "question": "Kas gerilmesini algılayan primer kas iğciği afferent lifi hangisidir?",
         "answer": "Grup Ia afferenti."
       }
+    },
+    "card-2021-2-temel-25": {
+      "title": "Sarkoplazmik retikulumda kalsiyum depolanması",
+      "subject": "Fizyoloji",
+      "format_version": 2,
+      "sections": [
+        {
+          "heading": "Doğru cevabın gerekçesi",
+          "points": [
+            "B. Kalsekuestrin — Kalsekuestrin, sarkoplazmik retikulum lümenindeki yüksek kapasiteli Ca²⁺ bağlayıcı proteindir; serbest lüminal kalsiyumu tamponlar."
+          ]
+        },
+        {
+          "heading": "Şık analizi ve ayırıcı bilgiler",
+          "points": [
+            "A. Çeldirici — Troponin C ince filament üzerinde sitozolik Ca²⁺ bağlar.",
+            "B. Doğru seçenek — Kalsekuestrin terminal sisternalerde Ca²⁺ depolanmasını destekler.",
+            "C. Çeldirici — Dihidropiridin reseptörü T-tübülde voltaj algılayıcısıdır.",
+            "D. Çeldirici — Riyanodin reseptörü SR membranında Ca²⁺ salan kanaldır.",
+            "E. Çeldirici — IP3 ikincil habercidir, protein değildir."
+          ]
+        },
+        {
+          "heading": "TUS için kritik noktalar",
+          "points": [
+            "SERCA kalsiyumu ATP kullanarak SR lümenine geri pompalar."
+          ]
+        }
+      ],
+      "practice": {
+        "question": "İskelet kasında T-tübül voltaj algılayıcısıyla mekanik bağlantı kuran SR kalsiyum kanalı hangisidir?",
+        "answer": "Riyanodin reseptörü tip 1 (RyR1)."
+      }
+    },
+    "card-2021-2-temel-26": {
+      "title": "Kardiyovasküler yaşlanma",
+      "subject": "Fizyoloji",
+      "format_version": 2,
+      "sections": [
+        {
+          "heading": "Doğru cevabın gerekçesi",
+          "points": [
+            "C. I, II ve IV — Yaşlanmayla sinüs düğümü pacemaker hücreleri, arteriyel kompliyans ve erken diyastolik pasif doluş azalır; nabız basıncı ise sertleşen arterlere bağlı artabilir."
+          ]
+        },
+        {
+          "heading": "Şık analizi ve ayırıcı bilgiler",
+          "points": [
+            "A. Çeldirici — I ve II doğru olsa da IV de azalır.",
+            "B. Çeldirici — III azalmaz; arter sertliğiyle nabız basıncı artabilir.",
+            "C. Doğru seçenek — I, II, IV değişiklikleri yaşlanmada azalma yönündedir.",
+            "D. Çeldirici — III yanlış, II de azaldığından eksik kombinasyon.",
+            "E. Çeldirici — III yanlış ve I dışarıda bırakılmıştır."
+          ]
+        },
+        {
+          "heading": "TUS için kritik noktalar",
+          "points": [
+            "Yaşla ventrikül gevşemesi yavaşlar, atriyal katkı göreli artar."
+          ]
+        }
+      ],
+      "practice": {
+        "question": "Yaşlı kişide artmış aort sertliği sistolik ve diyastolik basınç farkını nasıl etkiler?",
+        "answer": "Nabız basıncını artırma eğilimindedir."
+      }
+    },
+    "card-2021-2-temel-27": {
+      "title": "Arter basıncının belirleyicileri",
+      "subject": "Fizyoloji",
+      "format_version": 2,
+      "sections": [
+        {
+          "heading": "Doğru cevabın gerekçesi",
+          "points": [
+            "A. Aort kompliyansının artması — Aort kompliyansının artması aynı atım hacminde basınç salınımını azaltır; akut arter basıncı artışının beklenen nedeni değildir."
+          ]
+        },
+        {
+          "heading": "Şık analizi ve ayırıcı bilgiler",
+          "points": [
+            "A. Doğru seçenek — Artan kompliyans, sistolik basınç ve nabız basıncını tamponlar.",
+            "B. Çeldirici — Kalp debisindeki artış periferik direnç sabitken ortalama arter basıncını artırır.",
+            "C. Çeldirici — Atım hacmi artınca debi ve sistolik basınç artabilir.",
+            "D. Çeldirici — Venöz konstriksiyon venöz dönüşü ve atım hacmini artırabilir.",
+            "E. Çeldirici — Arteriyol konstriksiyonu toplam periferik direnci yükseltir."
+          ]
+        },
+        {
+          "heading": "TUS için kritik noktalar",
+          "points": [
+            "Ortalama arter basıncı yaklaşık kalp debisi × toplam periferik dirençtir."
+          ]
+        }
+      ],
+      "practice": {
+        "question": "Nabız basıncı temel olarak hangi iki hemodinamik değişkene bağlıdır?",
+        "answer": "Atım hacmi ve büyük arterlerin kompliyansı."
+      }
+    },
+    "card-2021-2-temel-28": {
+      "title": "Mide asit sekresyonunun vagal kontrolü",
+      "subject": "Fizyoloji",
+      "format_version": 2,
+      "sections": [
+        {
+          "heading": "Doğru cevabın gerekçesi",
+          "points": [
+            "C. II ve III — Vagus paryetal hücreyi ACh ile, ECL hücreyi histamin aracılı olarak ve G hücreyi GRP ile uyarır. D hücrelerinin somatostatin etkisi ise asit sekresyonunu azaltır."
+          ]
+        },
+        {
+          "heading": "Şık analizi ve ayırıcı bilgiler",
+          "points": [
+            "A. Çeldirici — I doğru, III yanlış; ikisinin yanlış olması istenmektedir.",
+            "B. Çeldirici — I ve IV doğrudur, bu nedenle elenir.",
+            "C. Doğru seçenek — II ve III yanlıştır: ECL histamin salgısıyla asidi artırır; D hücresi somatostatinle inhibe eder.",
+            "D. Çeldirici — I ve IV doğru olduğundan yanlış ifadelerin kombinasyonu değildir.",
+            "E. Çeldirici — IV doğru olduğundan elenir."
+          ]
+        },
+        {
+          "heading": "TUS için kritik noktalar",
+          "points": [
+            "Paryetal hücre: M3, H2, CCK-B reseptörleri; son basamak H⁺/K⁺ ATPaz."
+          ]
+        }
+      ],
+      "practice": {
+        "question": "ECL hücresinden salınarak paryetal hücrenin H2 reseptörünü uyaran mediyatör nedir?",
+        "answer": "Histamin."
+      }
+    },
+    "card-2021-2-temel-29": {
+      "title": "Büyüme hormonunun metabolik etkileri",
+      "subject": "Fizyoloji",
+      "format_version": 2,
+      "sections": [
+        {
+          "heading": "Doğru cevabın gerekçesi",
+          "points": [
+            "C. İskelet kasına glukoz girişini arttırmak — GH protein sentezini ve lipolizi destekler, glukoz kullanımını azaltan insülin antagonisti etkiler gösterir; bu nedenle kas glukoz alımını artırması tipik değildir."
+          ]
+        },
+        {
+          "heading": "Şık analizi ve ayırıcı bilgiler",
+          "points": [
+            "A. Çeldirici — GH aminoasit girişini/protein sentezini destekler.",
+            "B. Çeldirici — Lipolizi ve yağ asidi kullanımını artırabilir.",
+            "C. Doğru seçenek — İskelet kası glukoz alımını artırması klasik GH etkisi değildir; insülin direncine katkıda bulunabilir.",
+            "D. Çeldirici — GH fazlalığı lipoliz ve ketogenezi artırabilir.",
+            "E. Çeldirici — Gen transkripsiyonu ve protein sentezi artabilir."
+          ]
+        },
+        {
+          "heading": "TUS için kritik noktalar",
+          "points": [
+            "GH'nin büyümeye ilişkin etkilerinde IGF-1 önemlidir; metabolik etkilerinin bir bölümü doğrudandır."
+          ]
+        }
+      ],
+      "practice": {
+        "question": "Oral glukoz yüklemesinden sonra normalde GH düzeyi nasıl değişir?",
+        "answer": "Baskılanır; akromegalide yeterli baskılanma olmayabilir."
+      }
+    },
+    "card-2021-2-temel-30": {
+      "title": "Glukoza bağlı insülin sekresyonu",
+      "subject": "Fizyoloji",
+      "format_version": 2,
+      "sections": [
+        {
+          "heading": "Doğru cevabın gerekçesi",
+          "points": [
+            "D. ATP duyarlı K⁺ kanalı — Beta hücresinde glukoz metabolizması ATP/ADP oranını artırır, ATP duyarlı K⁺ kanalı kapanır, depolarizasyon ve voltaj bağımlı kalsiyum girişi insülin ekzositozunu başlatır."
+          ]
+        },
+        {
+          "heading": "Şık analizi ve ayırıcı bilgiler",
+          "points": [
+            "A. Çeldirici — Voltaj kapılı Na⁺ kanalı bu klasik glukoz algılama basamağının hedefi değildir.",
+            "B. Çeldirici — Na⁺/Ca²⁺ değiştirici kalsiyum homeostazına katkı sağlar; temel tetiklenen basamak bu değildir.",
+            "C. Çeldirici — Voltaj bağımlı Ca²⁺ kanalı inhibe olmaz, açılarak sekresyonu başlatır.",
+            "D. Doğru seçenek — ATP duyarlı K⁺ kanalı kapanır ve membran depolarize olur.",
+            "E. Çeldirici — Na⁺/K⁺ ATPaz iyon gradyanlarını sürdürür; temel glukoz tarafından inhibe edilen kanal değildir."
+          ]
+        },
+        {
+          "heading": "TUS için kritik noktalar",
+          "points": [
+            "Sülfonilüreler SUR1 alt birimi üzerinden KATP kanalını kapatır."
+          ]
+        }
+      ],
+      "practice": {
+        "question": "KATP kanalının kapanması sonrasında insülin granüllerinin ekzositozunu hangi iyon başlatır?",
+        "answer": "Ca²⁺."
+      }
+    },
+    "card-2021-2-temel-31": {
+      "title": "Kokleanın tonotopik organizasyonu",
+      "subject": "Fizyoloji",
+      "format_version": 2,
+      "sections": [
+        {
+          "heading": "Doğru cevabın gerekçesi",
+          "points": [
+            "C. Baziller zarın oval pencereye yakın kısmında — Baziler membranın bazal kısmı dar ve serttir, yüksek frekanslarla rezonansa girer. Apeksi daha geniş ve esnektir, düşük frekanslara duyarlıdır."
+          ]
+        },
+        {
+          "heading": "Şık analizi ve ayırıcı bilgiler",
+          "points": [
+            "A. Çeldirici — Reissner membranı scala vestibuli ile scala media'yı ayırır; frekans çözümlemesinin esas yapısı değildir.",
+            "B. Çeldirici — Helikotrema yakınındaki Reissner membranı yüksek frekans alanı değildir.",
+            "C. Doğru seçenek — Oval pencereye yakın baziler membran (bazal bölüm) yüksek frekansları kodlar.",
+            "D. Çeldirici — Orta bölüm orta frekanslarla ilişkilidir.",
+            "E. Çeldirici — Helikotrema yakınındaki apikal baziler membran düşük frekansları kodlar."
+          ]
+        },
+        {
+          "heading": "TUS için kritik noktalar",
+          "points": [
+            "Corti organı baziler membran üzerindedir; dış saç hücreleri koklear amplifikasyona katkıda bulunur."
+          ]
+        }
+      ],
+      "practice": {
+        "question": "Düşük frekanslı sesler baziler membranın hangi bölümünde maksimum titreşim oluşturur?",
+        "answer": "Apeks, helikotrema yakınında."
+      }
+    },
+    "card-2021-2-temel-32": {
+      "title": "İnen ağrı modülasyonu",
+      "subject": "Fizyoloji",
+      "format_version": 2,
+      "sections": [
+        {
+          "heading": "Doğru cevabın gerekçesi",
+          "points": [
+            "E. Spinal kord arka boynuzundaki kalsitonin gen ilişkili peptit salgılayan nöronlar — Periakuaduktal gri cevher, rostroventromedial medulla/rafe ve dorsal boynuz ara nöronları endojen analjezi sağlar. CGRP ise özellikle nosiseptif iletim ve nörojenik inflamasyonla ilişkilidir."
+          ]
+        },
+        {
+          "heading": "Şık analizi ve ayırıcı bilgiler",
+          "points": [
+            "A. Çeldirici — PAG ve periventriküler bölgelerde endojen opioid devreleri ağrı modülasyonuna katılır.",
+            "B. Çeldirici — Rafe magnus kaynaklı serotonerjik lifler inen ağrı modülasyonunda yer alır; çekirdeğin klasik lokalizasyonu medulladadır.",
+            "C. Çeldirici — Enkefalinli spinal ara nöronlar ağrı iletimini inhibe edebilir.",
+            "D. Çeldirici — GABAerjik ara nöronlar presinaptik ve postsinaptik inhibisyon oluşturabilir.",
+            "E. Doğru seçenek — CGRP nosiseptörlerinden salınması daha çok ağrı iletimi/vasodilatasyonla ilişkilidir, klasik analjezik inhibisyon öğesi değildir."
+          ]
+        },
+        {
+          "heading": "TUS için kritik noktalar",
+          "points": [
+            "Substans P ve CGRP primer nosiseptif afferentlerle ilişkilidir; enkefalin inhibitör modülasyona katılır."
+          ]
+        }
+      ],
+      "practice": {
+        "question": "Migren patofizyolojisinde vazodilatasyon ve trigeminal nosisepsiyonla ilişkili nöropeptid hangisidir?",
+        "answer": "CGRP."
+      }
+    },
+    "card-2021-2-temel-33": {
+      "title": "NADPH üreten enzimler",
+      "subject": "Biyokimya",
+      "format_version": 2,
+      "sections": [
+        {
+          "heading": "Doğru cevabın gerekçesi",
+          "points": [
+            "C. I ve III — Pentoz fosfat yolundaki G6PD ve sitozolik NADP bağımlı malik enzim NADPH üretir. GAPDH glikolizde NAD⁺'yı NADH'ye indirger."
+          ]
+        },
+        {
+          "heading": "Şık analizi ve ayırıcı bilgiler",
+          "points": [
+            "A. Çeldirici — I doğru fakat III de NADPH üretir.",
+            "B. Çeldirici — II yanlış; GAPDH NADH oluşturur.",
+            "C. Doğru seçenek — I ve III NADPH oluşturan basamakları katalizler.",
+            "D. Çeldirici — II yanlış, bu kombinasyon elenir.",
+            "E. Çeldirici — II yanlış, üçü birden doğru değildir."
+          ]
+        },
+        {
+          "heading": "TUS için kritik noktalar",
+          "points": [
+            "NADPH yağ asidi sentezi, glutatyon rejenerasyonu ve fagosit oksidatif patlamasında kullanılır."
+          ]
+        }
+      ],
+      "practice": {
+        "question": "Eritrositte NADPH üretiminin temel yolu hangisidir?",
+        "answer": "Pentoz fosfat yolu (heksoz monofosfat şantı)."
+      }
+    },
+    "card-2021-2-temel-34": {
+      "title": "Poliol yolu ve aldoz redüktaz",
+      "subject": "Biyokimya",
+      "format_version": 2,
+      "sections": [
+        {
+          "heading": "Doğru cevabın gerekçesi",
+          "points": [
+            "D. I, II ve IV — Aldoz redüktaz NADPH kullanarak glukozu sorbitole ve galaktozu galaktitole indirger. Lens ve sinir gibi dokularda birikim osmotik stres yapabilir; herediter fruktoz intoleransı aldolaz B kusurudur."
+          ]
+        },
+        {
+          "heading": "Şık analizi ve ayırıcı bilgiler",
+          "points": [
+            "A. Çeldirici — I ve II doğru ama IV de klasik poliol yolu özelliklerindendir.",
+            "B. Çeldirici — III yanlış olduğundan elenir.",
+            "C. Çeldirici — III yanlış ve I-II eksiktir.",
+            "D. Doğru seçenek — I, II ve IV doğrudur; III aldolaz B ile ilgilidir.",
+            "E. Çeldirici — III yanlış olduğundan elenir."
+          ]
+        },
+        {
+          "heading": "TUS için kritik noktalar",
+          "points": [
+            "Sorbitol dehidrogenaz sorbitolü fruktoza oksitler; NAD⁺ kullanır."
+          ]
+        }
+      ],
+      "practice": {
+        "question": "Herediter fruktoz intoleransının enzim defekti hangisidir?",
+        "answer": "Aldolaz B."
+      }
+    },
+    "card-2021-2-temel-35": {
+      "title": "Kan glukozu örnek stabilitesi",
+      "subject": "Biyokimya",
+      "format_version": 2,
+      "sections": [
+        {
+          "heading": "Doğru cevabın gerekçesi",
+          "points": [
+            "D. Sodyum florür — Sınav anahtarına göre sodyum florür enolazı inhibe ederek glikolizi azaltır. Fakat inhibisyon ilk saatlerde gecikebilir; güncel laboratuvar uygulamalarında tek başına yeterli görülmez."
+          ]
+        },
+        {
+          "heading": "Şık analizi ve ayırıcı bilgiler",
+          "points": [
+            "A. Çeldirici — Sitrat antikoagülandır; asidifiye sitrat tamponlu özel tüpler hızlı glikoliz inhibisyonu sağlayabilir, sıradan sitrat tüpü aynı değildir.",
+            "B. Çeldirici — Heparin antikoagülandır; tek başına glikolizi önlemez.",
+            "C. Çeldirici — Okzalat antikoagülandır, florürle birlikte kullanılabilir ancak enolaz inhibitörü değildir.",
+            "D. Doğru seçenek — Sodyum florür glikolizde enolazı inhibe eder; arşiv anahtarı budur.",
+            "E. Çeldirici — Potasyum klorür glukoz stabilizasyonu için standart katkı değildir."
+          ]
+        },
+        {
+          "heading": "TUS için kritik noktalar",
+          "points": [
+            "Güncel öneri hızlı glikoliz inhibitörü (ör. uygun sitrat tamponlu tüp) veya hızlı soğutma ve hücrelerden ayırmadır; tek başına florür gecikmeyi tamamen önlemez."
+          ]
+        }
+      ],
+      "practice": {
+        "question": "Sodyum florür glikolizin hangi enzimini inhibe eder?",
+        "answer": "Enolaz."
+      },
+      "sources": [
+        "Guidelines and Recommendations for Laboratory Analysis in the Diagnosis and Management of Diabetes Mellitus, 2023: https://pmc.ncbi.nlm.nih.gov/articles/PMC12376302/"
+      ]
+    },
+    "card-2021-2-temel-36": {
+      "title": "Nükleotid eksizyon onarımı",
+      "subject": "Biyokimya",
+      "format_version": 2,
+      "sections": [
+        {
+          "heading": "Doğru cevabın gerekçesi",
+          "points": [
+            "C. Pirimidin dimerlerinin oluşumu — UV ışığı pirimidin dimerleri ve diğer hacimli fotoproduktlar oluşturur. NER kusuru bunların onarımını engeller; kseroderma pigmentozum düşünülür."
+          ]
+        },
+        {
+          "heading": "Şık analizi ve ayırıcı bilgiler",
+          "points": [
+            "A. Çeldirici — Tranzisyon bir baz değişimi tipidir; klasik UV fotoproduktu değildir.",
+            "B. Çeldirici — İnsersiyon/delesyonlar başka mekanizmalarla oluşabilir.",
+            "C. Doğru seçenek — UV kaynaklı siklobütan pirimidin dimerleri NER ile onarılır.",
+            "D. Çeldirici — Baz metilasyon hasarı çeşitli yollarla onarılır; bu bulgu için klasik neden değildir.",
+            "E. Çeldirici — Çift zincir kırıkları homolog rekombinasyon veya NHEJ ile onarılır."
+          ]
+        },
+        {
+          "heading": "TUS için kritik noktalar",
+          "points": [
+            "Baz eksizyon onarımı küçük baz hasarlarını; NER hacimli lezyonları; MMR replikasyon eşleşme hatalarını düzeltir."
+          ]
+        }
+      ],
+      "practice": {
+        "question": "Kseroderma pigmentozumda temel klinik risk hangi çevresel etkene duyarlılıkla artar?",
+        "answer": "UV ışığı; deri kanseri riski yüksektir."
+      }
+    },
+    "card-2021-2-temel-37": {
+      "title": "DNA denatürasyonu ve Tm",
+      "subject": "Biyokimya",
+      "format_version": 2,
+      "sections": [
+        {
+          "heading": "Doğru cevabın gerekçesi",
+          "points": [
+            "C. I ve II — Çift zincirin ayrılması baz istiflenmesini bozarak 260 nm absorbansını artırır (hiperkromik etki). GC oranı yüksek DNA'nın Tm'si genellikle daha yüksektir; kovalent fosfodiester omurga korunur."
+          ]
+        },
+        {
+          "heading": "Şık analizi ve ayırıcı bilgiler",
+          "points": [
+            "A. Çeldirici — I doğru ancak II de doğrudur.",
+            "B. Çeldirici — III yanlış; omurga kopması denatürasyon değildir.",
+            "C. Doğru seçenek — I ve II doğru, III yanlıştır.",
+            "D. Çeldirici — III yanlış olduğundan elenir.",
+            "E. Çeldirici — III yanlış olduğundan elenir."
+          ]
+        },
+        {
+          "heading": "TUS için kritik noktalar",
+          "points": [
+            "Tm sarmalların yaklaşık yarısının ayrıldığı sıcaklıktır; tuz konsantrasyonu da Tm'yi etkiler."
+          ]
+        }
+      ],
+      "practice": {
+        "question": "DNA denatürasyonunda 260 nm absorbansındaki artışa ne ad verilir?",
+        "answer": "Hiperkromik etki."
+      }
+    },
+    "card-2021-2-temel-38": {
+      "title": "Aminoasit yan zincirleri ve protein katlanması",
+      "subject": "Biyokimya",
+      "format_version": 2,
+      "sections": [
+        {
+          "heading": "Doğru cevabın gerekçesi",
+          "points": [
+            "A. Asparagin — Asparaginin yüksüz polar amid yan zinciri hidrojen bağı kurabilir. Diğer seçenekler esas olarak nonpolar hidrofobik yan zincirlere sahiptir."
+          ]
+        },
+        {
+          "heading": "Şık analizi ve ayırıcı bilgiler",
+          "points": [
+            "A. Doğru seçenek — Asparagin amidi hidrojen bağı verici/alıcı özellik taşır.",
+            "B. Çeldirici — İzolösin dallı zincirli nonpolar aminoasittir.",
+            "C. Çeldirici — Valin dallı zincirli nonpolar aminoasittir.",
+            "D. Çeldirici — Metionin nonpolar tiyoeter içerir; klasik güçlü polar hidrojen bağı oluşturucu yan zincir değildir.",
+            "E. Çeldirici — Alanin metil yan zincirine sahiptir, nonpolardır."
+          ]
+        },
+        {
+          "heading": "TUS için kritik noktalar",
+          "points": [
+            "Serin, treonin, asparagin ve glutamin polar yüksüz aminoasitlerdir."
+          ]
+        }
+      ],
+      "practice": {
+        "question": "Proteinlerin tersiyer yapısında kovalent disülfid köprüsünü hangi aminoasit oluşturur?",
+        "answer": "Sistein."
+      }
+    },
+    "card-2021-2-temel-39": {
+      "title": "Retinol taşınması ve plazma proteinleri",
+      "subject": "Biyokimya",
+      "format_version": 2,
+      "sections": [
+        {
+          "heading": "Doğru cevabın gerekçesi",
+          "points": [
+            "A. Prealbümin — Soruda beklenen prealbümin (transtiretin) yanıtıdır. Bilimsel ayrım: retinol doğrudan RBP'ye bağlanır; RBP-retinol kompleksi prealbüminle ilişkilidir."
+          ]
+        },
+        {
+          "heading": "Şık analizi ve ayırıcı bilgiler",
+          "points": [
+            "A. Doğru seçenek — Prealbümin/transtiretin retinol bağlayıcı proteinle kompleks kurar. Doğrudan retinol bağlayıcı protein ise RBP4'tür; arşiv anahtarı A korunur.",
+            "B. Çeldirici — Alfa-1 antitripsin serin proteaz inhibitörüdür.",
+            "C. Çeldirici — Alfa-2 makroglobulin geniş spektrumlu proteaz inhibitörüdür.",
+            "D. Çeldirici — Haptoglobin serbest hemoglobini bağlar.",
+            "E. Çeldirici — Transferrin demir taşır."
+          ]
+        },
+        {
+          "heading": "TUS için kritik noktalar",
+          "points": [
+            "Transtiretin aynı zamanda tiroksin taşır; RBP ile kompleks oluşumu renal kaybı azaltır. Retinolü doğrudan bağlayan proteinle taşıyıcı kompleksi karıştırma."
+          ]
+        }
+      ],
+      "practice": {
+        "question": "Plazmada retinolü doğrudan bağlayan protein hangisidir?",
+        "answer": "Retinol bağlayıcı protein 4 (RBP4); transtiretin bu kompleksin taşıyıcı ortağıdır."
+      },
+      "sources": [
+        "Retinol Binding Protein and Its Interaction with Transthyretin: https://www.ncbi.nlm.nih.gov/books/NBK6223/"
+      ]
+    },
+    "card-2021-2-temel-40": {
+      "title": "SAM ve metilasyon reaksiyonları",
+      "subject": "Biyokimya",
+      "format_version": 2,
+      "sections": [
+        {
+          "heading": "Doğru cevabın gerekçesi",
+          "points": [
+            "D. Homosisteinden homosistin sentezi — SAM aktif metil vericisidir. Homosisteinin oksidasyonla disülfid yaparak homosistine dönüşmesi metilasyon gerektirmez."
+          ]
+        },
+        {
+          "heading": "Şık analizi ve ayırıcı bilgiler",
+          "points": [
+            "A. Çeldirici — PNMT norepinefrini SAM kullanarak epinefrine metiller.",
+            "B. Çeldirici — ASMT N-asetilserotonini SAM kullanarak melatonine dönüştürür.",
+            "C. Çeldirici — GAMT guanidinoasetatı SAM ile kreatine metiller.",
+            "D. Doğru seçenek — Homosistin iki homosisteinin disülfid bağıyla oksidasyonu sonucu oluşur; SAM kullanılmaz.",
+            "E. Çeldirici — PEMT fosfatidiletanolamini SAM kullanarak metiller."
+          ]
+        },
+        {
+          "heading": "TUS için kritik noktalar",
+          "points": [
+            "Homosisteinin metionine remetilasyonunda 5-metil-THF ve B12 rol alır."
+          ]
+        }
+      ],
+      "practice": {
+        "question": "SAM metil grubunu verdikten sonra hangi ürüne dönüşür?",
+        "answer": "S-adenozilhomosistein (SAH)."
+      }
+    },
+    "card-2021-2-temel-41": {
+      "title": "Fenilalanin kimyası",
+      "subject": "Biyokimya",
+      "format_version": 2,
+      "sections": [
+        {
+          "heading": "Doğru cevabın gerekçesi",
+          "points": [
+            "E. Nonpolar — Fenilalanin benzil yan zincirli aromatik, hidrofobik, nonpolar ve esansiyel aminoasittir."
+          ]
+        },
+        {
+          "heading": "Şık analizi ve ayırıcı bilgiler",
+          "points": [
+            "A. Çeldirici — Polar yüksüz gruba serin/asparagin gibi aminoasitler girer.",
+            "B. Çeldirici — Asidik yan zincirler aspartat ve glutamattır.",
+            "C. Çeldirici — Bazik yan zincirler lizin ve arjinin gibi aminoasitlerdir.",
+            "D. Çeldirici — Fenilalanin yan zinciri belirgin polar uç içermez; tipik amfipatik sınıf değildir.",
+            "E. Doğru seçenek — Benzil yan zinciri nonpolardır."
+          ]
+        },
+        {
+          "heading": "TUS için kritik noktalar",
+          "points": [
+            "Fenilalanin hidroksilaz ve BH4 ile tirozin sentezlenir."
+          ]
+        }
+      ],
+      "practice": {
+        "question": "Fenilketonüride en sık eksik olan enzim hangisidir?",
+        "answer": "Fenilalanin hidroksilaz."
+      }
+    },
+    "card-2021-2-temel-42": {
+      "title": "İzoelektrik nokta",
+      "subject": "Biyokimya",
+      "format_version": 2,
+      "sections": [
+        {
+          "heading": "Doğru cevabın gerekçesi",
+          "points": [
+            "B. 5,7 — Elektroforezde net yük sıfır olduğunda aminoasit elektriksel alanda belirgin yönlü göç etmez. Göçün olmadığı pH doğrudan pI'dır."
+          ]
+        },
+        {
+          "heading": "Şık analizi ve ayırıcı bilgiler",
+          "points": [
+            "A. Çeldirici — 4,7'de göç bilgisi verilmemiştir.",
+            "B. Doğru seçenek — 5,7'de göç olmadığından pI=5,7'dir.",
+            "C. Çeldirici — 6,5 bu deneyden çıkarılamaz.",
+            "D. Çeldirici — 7,4 fizyolojik pH'a yakın olsa da verilen aminoasidin pI'sı değildir.",
+            "E. Çeldirici — 8,3 bu deney verilerine uymaz."
+          ]
+        },
+        {
+          "heading": "TUS için kritik noktalar",
+          "points": [
+            "pH pI'dan düşükse net pozitif (katoda), yüksekse net negatif (anoda) yük oluşur."
+          ]
+        }
+      ],
+      "practice": {
+        "question": "pI=8,0 olan bir aminoasit pH=6 ortamında hangi elektroda göç eder?",
+        "answer": "Katoda (negatif elektrot)."
+      }
+    },
+    "card-2021-2-temel-43": {
+      "title": "C vitamini biyosentezi",
+      "subject": "Biyokimya",
+      "format_version": 2,
+      "sections": [
+        {
+          "heading": "Doğru cevabın gerekçesi",
+          "points": [
+            "C. L-gulonolakton oksidaz — İnsanlarda işlevsel L-gulonolakton oksidaz bulunmadığından glukozdan askorbik asit sentezinin son basamağı gerçekleşemez."
+          ]
+        },
+        {
+          "heading": "Şık analizi ve ayırıcı bilgiler",
+          "points": [
+            "A. Çeldirici — G6PD pentoz fosfat yolunda NADPH üretir.",
+            "B. Çeldirici — Pirüvat kinaz glikolizin son basamağında görev yapar.",
+            "C. Doğru seçenek — L-gulonolakton oksidaz askorbik asit sentezinin son basamağındadır.",
+            "D. Çeldirici — Glutatyon redüktaz NADPH ile okside glutatyonu indirger.",
+            "E. Çeldirici — Glutatyon peroksidaz peroksitleri indirger."
+          ]
+        },
+        {
+          "heading": "TUS için kritik noktalar",
+          "points": [
+            "C vitamini kollajen prolin/lizin hidroksilasyonu için gereklidir; eksikliği skorbüte neden olur."
+          ]
+        }
+      ],
+      "practice": {
+        "question": "C vitamini eksikliğinde kollajen sentezinin hangi reaksiyonları aksar?",
+        "answer": "Prolin ve lizin hidroksilasyonu."
+      }
+    },
+    "card-2021-2-temel-44": {
+      "title": "Kolesterol ve keton cisimleri sentezi",
+      "subject": "Biyokimya",
+      "format_version": 2,
+      "sections": [
+        {
+          "heading": "Doğru cevabın gerekçesi",
+          "points": [
+            "A. β-hidroksi-β-metilglutaril-KoA — Her iki metabolik yolda asetil-CoA'dan HMG-CoA oluşur. Kolesterol sentezi sitozol/ER ile, ketogenez karaciğer mitokondrisiyle ilişkilidir."
+          ]
+        },
+        {
+          "heading": "Şık analizi ve ayırıcı bilgiler",
+          "points": [
+            "A. Doğru seçenek — HMG-CoA iki yolun ortak ara ürünüdür.",
+            "B. Çeldirici — İzopentenil pirofosfat mevalonat yolunda kolesterol sentezine katılır.",
+            "C. Çeldirici — Beta-hidroksibütirat keton cismidir, kolesterol öncülü değildir.",
+            "D. Çeldirici — Skualen sterol sentezinde ara üründür.",
+            "E. Çeldirici — Farnezil pirofosfat sterol sentezi ve prenilasyonda kullanılır."
+          ]
+        },
+        {
+          "heading": "TUS için kritik noktalar",
+          "points": [
+            "HMG-CoA redüktaz mevalonat, HMG-CoA liyaz asetoasetat oluşturur."
+          ]
+        }
+      ],
+      "practice": {
+        "question": "Ketogenezin hız kısıtlayıcı mitokondriyal enzimi hangisidir?",
+        "answer": "Mitokondriyal HMG-CoA sentaz (HMGCS2)."
+      }
+    },
+    "card-2021-2-temel-45": {
+      "title": "Amfipatik ve nötral lipidler",
+      "subject": "Biyokimya",
+      "format_version": 2,
+      "sections": [
+        {
+          "heading": "Doğru cevabın gerekçesi",
+          "points": [
+            "B. Triaçilgliserol — Amfipatik lipidler hidrofilik ve hidrofobik kısımlar taşır. Triaçilgliserol üç yağ asidinin gliserole esterleşmesiyle oluşan nötral depo lipiddir, membran yüzeyinde polar baş taşımaz."
+          ]
+        },
+        {
+          "heading": "Şık analizi ve ayırıcı bilgiler",
+          "points": [
+            "A. Çeldirici — Yağ asidinin karboksil grubu polar, hidrokarbon zinciri hidrofobiktir.",
+            "B. Doğru seçenek — Triaçilgliserol büyük oranda hidrofobik nötral lipiddir.",
+            "C. Çeldirici — Sfingolipidler, özellikle sfingomiyelin ve glikosfingolipidler, polar baş ve hidrofobik zincir taşır.",
+            "D. Çeldirici — Fosfolipidler tipik amfipatik membran bileşenleridir.",
+            "E. Çeldirici — Kolesterol polar hidroksil grubu ve hidrofobik steroid çekirdeği taşır."
+          ]
+        },
+        {
+          "heading": "TUS için kritik noktalar",
+          "points": [
+            "Triaçilgliserol enerji deposu; fosfolipid ve kolesterol membran bileşenleridir."
+          ]
+        }
+      ],
+      "practice": {
+        "question": "Hücre membranında amfipatik fosfolipidlerin çift tabaka oluşturmasının temel nedeni nedir?",
+        "answer": "Polar başların suya, hidrofobik kuyrukların içe yönelmesi."
+      }
+    },
+    "card-2021-2-temel-46": {
+      "title": "Protein prenilasyonu",
+      "subject": "Biyokimya",
+      "format_version": 2,
+      "sections": [
+        {
+          "heading": "Doğru cevabın gerekçesi",
+          "points": [
+            "E. Prenilasyon — Prenilasyon, farnezil veya geranilgeranil gibi izoprenoid lipidlerin proteinlerin sistein kalıntılarına kovalent eklenmesidir; membran ilişkisini artırabilir."
+          ]
+        },
+        {
+          "heading": "Şık analizi ve ayırıcı bilgiler",
+          "points": [
+            "A. Çeldirici — ADP-ribozilasyon proteine ADP-riboz birimi ekler.",
+            "B. Çeldirici — Asetilasyon asetil grubu ekler; histon düzenlenmesinde önemlidir.",
+            "C. Çeldirici — Metilasyon metil grubu ekler.",
+            "D. Çeldirici — Gama karboksilasyon glutamatın karboksilasyonudur; K vitaminine bağlı reaksiyonlarda önemlidir.",
+            "E. Doğru seçenek — Prenilasyon hidrofobik izoprenoid lipid bağlanmasını sağlar."
+          ]
+        },
+        {
+          "heading": "TUS için kritik noktalar",
+          "points": [
+            "Ras ailesi gibi GTPazların membran lokalizasyonunda prenilasyon önemlidir."
+          ]
+        }
+      ],
+      "practice": {
+        "question": "Farnezil pirofosfatın bir proteine lipid olarak aktarılması hangi posttranslasyonel modifikasyondur?",
+        "answer": "Farnezilasyon; bir prenilasyon türü."
+      }
+    },
+    "card-2021-2-temel-47": {
+      "title": "Lipoid konjenital adrenal hiperplazi",
+      "subject": "Biyokimya",
+      "format_version": 2,
+      "sections": [
+        {
+          "heading": "Doğru cevabın gerekçesi",
+          "points": [
+            "C. Steroidogenik akut düzenleyici protein (StAR) defekti — StAR, kolesterolü mitokondrinin iç membranına taşınabilir hale getirir. Bu erken basamağın ağır kusuru tüm adrenal ve gonadal steroid sentezini ciddi biçimde bozar."
+          ]
+        },
+        {
+          "heading": "Şık analizi ve ayırıcı bilgiler",
+          "points": [
+            "A. Çeldirici — 21-hidroksilaz kusuru en sık KAH nedenidir; kortizol ve aldosteron etkilenebilir, androjen artar.",
+            "B. Çeldirici — 11β-hidroksilaz kusurunda DOC ve androjen artabilir; hipertansiyon görülebilir.",
+            "C. Doğru seçenek — StAR kusuru steroid biyosentezinin erken ortak basamağını etkiler; lipoid KAH.",
+            "D. Çeldirici — 17α-hidroksilaz kusurunda mineralokortikoid öncüller artabilir, seks steroidleri azalır.",
+            "E. Çeldirici — 3β-HSD kusuru birçok steroid grubunu etkiler fakat en erken ortak kolesterol taşıma kusuru değildir."
+          ]
+        },
+        {
+          "heading": "TUS için kritik noktalar",
+          "points": [
+            "StAR sonrası CYP11A1 kolesterolü pregnenolona dönüştürür."
+          ]
+        }
+      ],
+      "practice": {
+        "question": "Steroid sentezinde kolesterolden pregnenolona dönüşümü yapan enzim hangisidir?",
+        "answer": "CYP11A1 (kolesterol yan zincir ayırıcı enzim)."
+      }
+    },
+    "card-2021-2-temel-48": {
+      "title": "Fosfatidilinozitol sinyal yolu",
+      "subject": "Biyokimya",
+      "format_version": 2,
+      "sections": [
+        {
+          "heading": "Doğru cevabın gerekçesi",
+          "points": [
+            "D. Fosfatidilinozitol — Fosfatidilinozitol ve fosforile türevleri hücre içi sinyalde rol alır. PLC, PIP2'yi IP3 ve DAG'a ayırır; IP3 Ca²⁺ salınımını uyarır."
+          ]
+        },
+        {
+          "heading": "Şık analizi ve ayırıcı bilgiler",
+          "points": [
+            "A. Çeldirici — Fosfatidilserin iç yaprakta bulunur; apoptozda dış yüzeye çıkar.",
+            "B. Çeldirici — Fosfatidiletanolamin temel yapısal membran lipididir.",
+            "C. Çeldirici — Fosfatidilkolin yaygın membran ve lipoprotein bileşenidir.",
+            "D. Doğru seçenek — Fosfatidilinozitolün fosforile türevleri PLC ve PI3K sinyal yollarında görev yapar.",
+            "E. Çeldirici — Difosfatidilgliserol (kardiyolipin) özellikle mitokondri iç membranındadır."
+          ]
+        },
+        {
+          "heading": "TUS için kritik noktalar",
+          "points": [
+            "PIP2 → IP3 + DAG; IP3 Ca²⁺ salınımı, DAG PKC aktivasyonunda görev alır."
+          ]
+        }
+      ],
+      "practice": {
+        "question": "PI3K, PIP2'yi hangi sinyal lipidine dönüştürür?",
+        "answer": "PIP3 (fosfatidilinozitol-3,4,5-trisfosfat)."
+      }
     }
   },
   "links": {
@@ -828,6 +1626,30 @@
     "2021-2-temel-21": "card-2021-2-temel-21",
     "2021-2-temel-22": "card-2021-2-temel-22",
     "2021-2-temel-23": "card-2021-2-temel-23",
-    "2021-2-temel-24": "card-2021-2-temel-24"
+    "2021-2-temel-24": "card-2021-2-temel-24",
+    "2021-2-temel-25": "card-2021-2-temel-25",
+    "2021-2-temel-26": "card-2021-2-temel-26",
+    "2021-2-temel-27": "card-2021-2-temel-27",
+    "2021-2-temel-28": "card-2021-2-temel-28",
+    "2021-2-temel-29": "card-2021-2-temel-29",
+    "2021-2-temel-30": "card-2021-2-temel-30",
+    "2021-2-temel-31": "card-2021-2-temel-31",
+    "2021-2-temel-32": "card-2021-2-temel-32",
+    "2021-2-temel-33": "card-2021-2-temel-33",
+    "2021-2-temel-34": "card-2021-2-temel-34",
+    "2021-2-temel-35": "card-2021-2-temel-35",
+    "2021-2-temel-36": "card-2021-2-temel-36",
+    "2021-2-temel-37": "card-2021-2-temel-37",
+    "2021-2-temel-38": "card-2021-2-temel-38",
+    "2021-2-temel-39": "card-2021-2-temel-39",
+    "2021-2-temel-40": "card-2021-2-temel-40",
+    "2021-2-temel-41": "card-2021-2-temel-41",
+    "2021-2-temel-42": "card-2021-2-temel-42",
+    "2021-2-temel-43": "card-2021-2-temel-43",
+    "2021-2-temel-44": "card-2021-2-temel-44",
+    "2021-2-temel-45": "card-2021-2-temel-45",
+    "2021-2-temel-46": "card-2021-2-temel-46",
+    "2021-2-temel-47": "card-2021-2-temel-47",
+    "2021-2-temel-48": "card-2021-2-temel-48"
   }
 }
