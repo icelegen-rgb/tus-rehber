@@ -1600,6 +1600,2388 @@
         "question": "PI3K, PIP2'yi hangi sinyal lipidine dönüştürür?",
         "answer": "PIP3 (fosfatidilinozitol-3,4,5-trisfosfat)."
       }
+    },
+    "card-2021-2-temel-49": {
+      "title": "Kollajen sentezi",
+      "subject": "Biyokimya",
+      "format_version": 2,
+      "sections": [
+        {
+          "heading": "Doğru cevabın gerekçesi",
+          "points": [
+            "D. N ve C terminal propeptidlerin ayrılması — Prokollajenin terminal propeptidleri hücre dışında ayrılır ve tropokollajen fibrilleri oluşur."
+          ]
+        },
+        {
+          "heading": "Şık analizi ve ayırıcı bilgiler",
+          "points": [
+            "A. Diğer seçenek — Sinyal peptidi RER'de ayrılır.",
+            "B. Diğer seçenek — Prolin hidroksilasyonu RER'de C vitamini gerektirir.",
+            "C. Diğer seçenek — Hidroksilizin glikozilasyonu hücre içinde yapılır.",
+            "D. Arşivdeki doğru seçenek — N ve C uçları hücre dışında proteazlarla ayrılır.",
+            "E. Diğer seçenek — Üçlü heliks RER'de oluşur."
+          ]
+        },
+        {
+          "heading": "TUS için kritik noktalar",
+          "points": [
+            "Lizil oksidaz Cu bağımlı ekstraselüler çapraz bağ oluşturur."
+          ]
+        }
+      ],
+      "practice": {
+        "question": "Kollajen çapraz bağlarını katalizleyen bakır bağımlı enzim hangisidir?",
+        "answer": "Lizil oksidaz."
+      }
+    },
+    "card-2021-2-temel-50": {
+      "title": "Fagosit oksidatif patlama",
+      "subject": "Biyokimya",
+      "format_version": 2,
+      "sections": [
+        {
+          "heading": "Doğru cevabın gerekçesi",
+          "points": [
+            "B. NADPH oksidaz Miyeloperoksidaz — NADPH oksidaz O₂'yi süperokside indirger; MPO hidrojen peroksit ve klorürden HOCl üretir."
+          ]
+        },
+        {
+          "heading": "Şık analizi ve ayırıcı bilgiler",
+          "points": [
+            "A. Diğer seçenek — NADH dehidrogenaz mitokondri kompleks I enzimidir.",
+            "B. Arşivdeki doğru seçenek — NADPH oksidaz süperoksit, MPO HOCl oluşturur.",
+            "C. Diğer seçenek — SOD süperoksiti H₂O₂'ye dönüştürür, üretmez.",
+            "D. Diğer seçenek — MPO süperoksit üretmez; SOD HOCl oluşturmaz.",
+            "E. Diğer seçenek — İkinci enzim MPO olmalıdır."
+          ]
+        },
+        {
+          "heading": "TUS için kritik noktalar",
+          "points": [
+            "NADPH oksidaz kusuru kronik granülomatöz hastalıktır."
+          ]
+        }
+      ],
+      "practice": {
+        "question": "Kronik granülomatöz hastalıkta hangi akım sitometri testi kullanılır?",
+        "answer": "Dihidrorodamin (DHR) testi."
+      }
+    },
+    "card-2021-2-temel-51": {
+      "title": "K vitaminine bağımlı karboksilasyon",
+      "subject": "Biyokimya",
+      "format_version": 2,
+      "sections": [
+        {
+          "heading": "Doğru cevabın gerekçesi",
+          "points": [
+            "E. Fibrinojen — Fibrinojen K vitaminine bağımlı gama-karboksilasyon gösteren proteinlerden değildir."
+          ]
+        },
+        {
+          "heading": "Şık analizi ve ayırıcı bilgiler",
+          "points": [
+            "A. Diğer seçenek — Osteokalsin Gla kalıntıları içerir.",
+            "B. Diğer seçenek — Protein S K vitamini bağımlı antikoagülan proteindir.",
+            "C. Diğer seçenek — Protrombin (II) K bağımlıdır.",
+            "D. Diğer seçenek — Faktör X K bağımlıdır.",
+            "E. Arşivdeki doğru seçenek — Fibrinojen (I) K bağımlı değildir."
+          ]
+        },
+        {
+          "heading": "TUS için kritik noktalar",
+          "points": [
+            "II, VII, IX, X ve protein C/S; Gla Ca²⁺ bağlanmasını kolaylaştırır."
+          ]
+        }
+      ],
+      "practice": {
+        "question": "K vitamini antagonistlerinden en erken hangi koagülasyon faktörü etkilenir?",
+        "answer": "Kısa yarı ömürlü faktör VII."
+      }
+    },
+    "card-2021-2-temel-52": {
+      "title": "Tümör belirteçleri ve tarama",
+      "subject": "Biyokimya",
+      "format_version": 2,
+      "sections": [
+        {
+          "heading": "Doğru cevabın gerekçesi",
+          "points": [
+            "E. Prostat spesifik antijen — PSA seçenekler içinde uygun yaş/risk grubunda karar verilerek taramada kullanılabilen belirteçtir; tek başına tanı değildir."
+          ]
+        },
+        {
+          "heading": "Şık analizi ve ayırıcı bilgiler",
+          "points": [
+            "A. Diğer seçenek — Kalsitonin medüller tiroid kanserinde belirteçtir, genel tarama testi değildir.",
+            "B. Diğer seçenek — LDH özgül değildir; tümör yükü/prognozda yardımcıdır.",
+            "C. Diğer seçenek — CA19-9 pankreatobiliyer malignitelerde takipte kullanılır, genel tarama için uygun değildir.",
+            "D. Diğer seçenek — HER2 çoğunlukla doku belirteci ve tedavi seçiminde kullanılır.",
+            "E. Arşivdeki doğru seçenek — PSA prostat kanseri taramasında seçilmiş bireylerde ortak kararla kullanılabilir."
+          ]
+        },
+        {
+          "heading": "TUS için kritik noktalar",
+          "points": [
+            "Tarama, doğrulayıcı tanı ve tedavi izlemini ayır; PSA benign prostat hastalıklarında da artabilir."
+          ]
+        }
+      ],
+      "practice": {
+        "question": "AFP hangi primer karaciğer malignitesiyle ilişkilidir?",
+        "answer": "Hepatoselüler karsinom; AFP tek başına tanı koydurmaz."
+      }
+    },
+    "card-2021-2-temel-53": {
+      "title": "Gilbert sendromu",
+      "subject": "Biyokimya",
+      "format_version": 2,
+      "sections": [
+        {
+          "heading": "Doğru cevabın gerekçesi",
+          "points": [
+            "C. UDP-glukuroniltransferaz — Açlıkla artan izole konjuge olmayan hiperbilirubinemi, normal karaciğer enzimleri UGT1A1 aktivite azalmasını düşündürür."
+          ]
+        },
+        {
+          "heading": "Şık analizi ve ayırıcı bilgiler",
+          "points": [
+            "A. Diğer seçenek — Spektrin kusuru hemoliz ve sferositoz yapar.",
+            "B. Diğer seçenek — Biliverdin redüktaz bilirubin oluşumunda görev alır, olguda konjugasyon kusuru beklenir.",
+            "C. Arşivdeki doğru seçenek — UGT1A1 azalması bilirubin konjugasyonunu azaltır.",
+            "D. Diğer seçenek — G6PD kusuru oksidatif hemoliz yapar, LDH artabilir.",
+            "E. Diğer seçenek — ABCC2 kusuru Dubin-Johnson'da konjuge bilirubin artışı yapar."
+          ]
+        },
+        {
+          "heading": "TUS için kritik noktalar",
+          "points": [
+            "Gilbert hafif indirekt bilirubin artışı; Crigler-Najjar daha ağır UGT1A1 kusuru."
+          ]
+        }
+      ],
+      "practice": {
+        "question": "Dubin-Johnson sendromunda hangi taşıyıcı bozulur?",
+        "answer": "ABCC2 (MRP2)."
+      }
+    },
+    "card-2021-2-temel-54": {
+      "title": "Vitamin B12",
+      "subject": "Biyokimya",
+      "format_version": 2,
+      "sections": [
+        {
+          "heading": "Doğru cevabın gerekçesi",
+          "points": [
+            "B. Yapısında bulunan kobalt atomu en fazla dört bağ yapabilir. — Kobalamindeki kobalt korrin halkasına dört bağ ve iki aksiyal ligand ile altı koordinasyon yapabilir; dörtle sınırlı değildir."
+          ]
+        },
+        {
+          "heading": "Şık analizi ve ayırıcı bilgiler",
+          "points": [
+            "A. Diğer seçenek — Korrin yapısında dört pirol halkası vardır.",
+            "B. Arşivdeki doğru seçenek — Kobaltın koordinasyon sayısı dörtle sınırlı değildir; bu ifade yanlıştır.",
+            "C. Diğer seçenek — İntrinsik faktör-B12 kompleksi terminal ileumda emilir.",
+            "D. Diğer seçenek — Transkobalamin II kompleksi hücrelere reseptör aracılı alınır.",
+            "E. Diğer seçenek — Enterik emilim pankreas proteazları ve gastrik intrinsik faktöre bağlıdır."
+          ]
+        },
+        {
+          "heading": "TUS için kritik noktalar",
+          "points": [
+            "B12 eksikliğinde metilmalonik asit ve homosistein artar."
+          ]
+        }
+      ],
+      "practice": {
+        "question": "Folat eksikliğinden B12 eksikliğini ayırmaya yardımcı metabolit nedir?",
+        "answer": "Metilmalonik asit; B12 eksikliğinde yükselir."
+      }
+    },
+    "card-2021-2-temel-55": {
+      "title": "Anaerobik kültür örneği",
+      "subject": "Mikrobiyoloji",
+      "format_version": 2,
+      "sections": [
+        {
+          "heading": "Doğru cevabın gerekçesi",
+          "points": [
+            "A. Suprapubik aspirasyon örneği — Suprapubik aspirasyon, mesaneyi doğrudan örnekler ve kontaminasyonu azaltır; anaerobik transport koşulları gerektirir."
+          ]
+        },
+        {
+          "heading": "Şık analizi ve ayırıcı bilgiler",
+          "points": [
+            "A. Arşivdeki doğru seçenek — Mesaneden doğrudan örnekleme en uygun seçenektir.",
+            "B. Diğer seçenek — Orta akım idrarı üretral flora ile kontamine olabilir.",
+            "C. Diğer seçenek — Kateterle idrar rutin kültüre uygun olabilir, anaerobik kültür için aspirasyon tercih edilir.",
+            "D. Diğer seçenek — Kateter ucu kolonizasyonu gösterebilir.",
+            "E. Diğer seçenek — Torba idrarı kontaminasyon riski taşır."
+          ]
+        },
+        {
+          "heading": "TUS için kritik noktalar",
+          "points": [
+            "Anaerop kültürde uygun örnek kadar oksijensiz nakil de önemlidir."
+          ]
+        }
+      ],
+      "practice": {
+        "question": "Derin apse anaerobik kültüründe yüzey sürüntüsü yerine hangi örnek tercih edilir?",
+        "answer": "Aspirat veya uygun derin doku."
+      }
+    },
+    "card-2021-2-temel-56": {
+      "title": "Isıya duyarlı sıvıların sterilizasyonu",
+      "subject": "Mikrobiyoloji",
+      "format_version": 2,
+      "sections": [
+        {
+          "heading": "Doğru cevabın gerekçesi",
+          "points": [
+            "B. Filtrasyon — Membran filtrasyonu mikroorganizmaları fiziksel olarak uzaklaştırır; ısıya duyarlı sıvılara uygundur."
+          ]
+        },
+        {
+          "heading": "Şık analizi ve ayırıcı bilgiler",
+          "points": [
+            "A. Diğer seçenek — UV yüzeylerde etkindir, sıvıya penetrasyonu sınırlıdır.",
+            "B. Arşivdeki doğru seçenek — Filtrasyon ısıya duyarlı besiyerinin steril hazırlanmasında uygundur.",
+            "C. Diğer seçenek — Etilen oksit gazı daha çok ısı/nem duyarlı cihazlar içindir.",
+            "D. Diğer seçenek — Kuru ısı yüksek sıcaklık ister.",
+            "E. Diğer seçenek — Otoklav basınçlı buharla çalışır, termolabil bileşenleri bozabilir."
+          ]
+        },
+        {
+          "heading": "TUS için kritik noktalar",
+          "points": [
+            "Steril filtrasyon, endotoksinleri veya tüm virüsleri mutlaka uzaklaştırmaz."
+          ]
+        }
+      ],
+      "practice": {
+        "question": "Otoklavın biyolojik indikatörü hangi sporları içerir?",
+        "answer": "Geobacillus stearothermophilus."
+      }
+    },
+    "card-2021-2-temel-57": {
+      "title": "İntrinsik antibiyotik direnci",
+      "subject": "Mikrobiyoloji",
+      "format_version": 2,
+      "sections": [
+        {
+          "heading": "Doğru cevabın gerekçesi",
+          "points": [
+            "D. Klebsiella pneumoniae – Ampisilin — K. pneumoniae'nin doğal beta-laktamazı ampisilin direnci oluşturur."
+          ]
+        },
+        {
+          "heading": "Şık analizi ve ayırıcı bilgiler",
+          "points": [
+            "A. Diğer seçenek — P. aeruginosa sefepime intrinsik dirençli değildir; kazanılmış direnç olabilir.",
+            "B. Diğer seçenek — E. faecium'da vankomisin direnci kazanılmış olabilir.",
+            "C. Diğer seçenek — S. maltophilia TMP-SMX'e değişken duyarlıdır, klasik intrinsik direnç bu değildir.",
+            "D. Arşivdeki doğru seçenek — Klebsiella ampisiline doğal dirençlidir.",
+            "E. Diğer seçenek — S. aureus'un metisilin direnci mecA/mecC kazanımıyla ilişkilidir."
+          ]
+        },
+        {
+          "heading": "TUS için kritik noktalar",
+          "points": [
+            "İntrinsik direnç türün doğal özelliği; kazanılmış direnç suşa bağlıdır."
+          ]
+        }
+      ],
+      "practice": {
+        "question": "MRSA'nın PBP2a üretimini sağlayan en klasik gen hangisidir?",
+        "answer": "mecA."
+      }
+    },
+    "card-2021-2-temel-58": {
+      "title": "Francisella tularensis",
+      "subject": "Mikrobiyoloji",
+      "format_version": 2,
+      "sections": [
+        {
+          "heading": "Doğru cevabın gerekçesi",
+          "points": [
+            "E. Francisella tularensis — F. tularensis'in primer izolasyonu sistein içeren zenginleştirilmiş besiyerinde olur; laboratuvar biyogüvenliği önemlidir."
+          ]
+        },
+        {
+          "heading": "Şık analizi ve ayırıcı bilgiler",
+          "points": [
+            "A. Diğer seçenek — Brucella için sistein zorunlu klasik gereksinim değildir.",
+            "B. Diğer seçenek — H. influenzae X (hemin) ve V (NAD) faktörlerine gereksinim duyar.",
+            "C. Diğer seçenek — N. gonorrhoeae zengin çikolata/seçici besiyeri gerektirir.",
+            "D. Diğer seçenek — Listeria klasik besiyerlerinde üreyebilir.",
+            "E. Arşivdeki doğru seçenek — Francisella sisteinle zenginleştirilmiş ortam gerektirir."
+          ]
+        },
+        {
+          "heading": "TUS için kritik noktalar",
+          "points": [
+            "Tularemi şüphesi laboratuvara önceden bildirilmelidir."
+          ]
+        }
+      ],
+      "practice": {
+        "question": "Ülseroglandüler tularemide başlıca klinik ikili nedir?",
+        "answer": "İnokülasyon yerinde ülser ve bölgesel lenfadenopati."
+      }
+    },
+    "card-2021-2-temel-59": {
+      "title": "Anaeropların antibiyotik duyarlılığı",
+      "subject": "Mikrobiyoloji",
+      "format_version": 2,
+      "sections": [
+        {
+          "heading": "Doğru cevabın gerekçesi",
+          "points": [
+            "E. Bacteroides fragilis — B. fragilis karbapenemlerin anaerobik etkinlik spektrumundadır; gerçek tedavi duyarlılık ve klinik duruma göre belirlenir."
+          ]
+        },
+        {
+          "heading": "Şık analizi ve ayırıcı bilgiler",
+          "points": [
+            "A. Diğer seçenek — S. maltophilia doğal karbapenem direnci gösterir.",
+            "B. Diğer seçenek — MRSA rutin karbapenemlerle tedavi edilmez.",
+            "C. Diğer seçenek — E. faecium için klasik karbapenem etkinliği güvenilir değildir.",
+            "D. Diğer seçenek — C. indologenes sıklıkla karbapenem dirençlidir.",
+            "E. Arşivdeki doğru seçenek — B. fragilis birçok karbapeneme duyarlı olabilir; antibiyogram önemlidir."
+          ]
+        },
+        {
+          "heading": "TUS için kritik noktalar",
+          "points": [
+            "B. fragilis beta-laktamaz üretebilir; kaynak kontrolü önemlidir."
+          ]
+        }
+      ],
+      "practice": {
+        "question": "B. fragilis hangi oksijen gereksinimi grubundadır?",
+        "answer": "Zorunlu anaerop, gram negatif basil."
+      }
+    },
+    "card-2021-2-temel-60": {
+      "title": "Mobiluncus ve bakteriyel vajinozis",
+      "subject": "Mikrobiyoloji",
+      "format_version": 2,
+      "sections": [
+        {
+          "heading": "Doğru cevabın gerekçesi",
+          "points": [
+            "B. Mobiluncus spp. — Mobiluncus anaerop, kıvrık, gram değişken boyanabilen bir basildir; vajinozisle ilişkilidir."
+          ]
+        },
+        {
+          "heading": "Şık analizi ve ayırıcı bilgiler",
+          "points": [
+            "A. Diğer seçenek — Lactobacillus normal flora ve laktik asit üretimiyle ilişkilidir.",
+            "B. Arşivdeki doğru seçenek — Mobiluncus kıvrık gram değişken basildir.",
+            "C. Diğer seçenek — Bifidobacterium daha çok dallanan anaerop gram pozitif basildir.",
+            "D. Diğer seçenek — Actinomyces dallanan filamentöz basildir.",
+            "E. Diğer seçenek — Cutibacterium/Propionibacterium daha çok deri florasıyla ilişkilidir."
+          ]
+        },
+        {
+          "heading": "TUS için kritik noktalar",
+          "points": [
+            "Bakteriyel vajinoziste laktobasil azalması, yüksek pH ve clue cell görülebilir."
+          ]
+        }
+      ],
+      "practice": {
+        "question": "Bakteriyel vajinoziste Amsel kriterlerinden epitel hücrelerinde görülen bulgu nedir?",
+        "answer": "Clue cell (bakterilerle kaplı epitel hücresi)."
+      }
+    },
+    "card-2021-2-temel-61": {
+      "title": "Staphylococcus aureus besiyeri",
+      "subject": "Mikrobiyoloji",
+      "format_version": 2,
+      "sections": [
+        {
+          "heading": "Doğru cevabın gerekçesi",
+          "points": [
+            "D. Mannitol tuz agar — Mannitol tuz agarı yüksek tuzla stafilokokları seçer, mannitol fermentasyonunda renk değişimi ayırıcıdır."
+          ]
+        },
+        {
+          "heading": "Şık analizi ve ayırıcı bilgiler",
+          "points": [
+            "A. Diğer seçenek — Sabouraud mantarlar için kullanılır.",
+            "B. Diğer seçenek — MacConkey gram negatif enterik bakterileri seçer, laktozu ayırır.",
+            "C. Diğer seçenek — Löwenstein-Jensen mikobakteriler için kullanılır.",
+            "D. Arşivdeki doğru seçenek — Mannitol tuz agarı stafilokokları seçer, S. aureus genellikle fermentasyon pozitiftir.",
+            "E. Diğer seçenek — Sistin-tellürit difteri etkeni için uygundur."
+          ]
+        },
+        {
+          "heading": "TUS için kritik noktalar",
+          "points": [
+            "S. aureus koagülaz pozitif; S. epidermidis genellikle negatif."
+          ]
+        }
+      ],
+      "practice": {
+        "question": "Stafilokokları streptokoklardan ayıran en temel hızlı test hangisidir?",
+        "answer": "Katalaz testi."
+      }
+    },
+    "card-2021-2-temel-62": {
+      "title": "Kızıl ve streptokok pirojenik ekzotoksini",
+      "subject": "Mikrobiyoloji",
+      "format_version": 2,
+      "sections": [
+        {
+          "heading": "Doğru cevabın gerekçesi",
+          "points": [
+            "A. Pirojenik ekzotoksin — Farenjit sonrası zımpara benzeri döküntü, Pastia çizgileri ve perioral solukluk kızılı düşündürür; streptokokal pirojenik ekzotoksinler rol oynar."
+          ]
+        },
+        {
+          "heading": "Şık analizi ve ayırıcı bilgiler",
+          "points": [
+            "A. Arşivdeki doğru seçenek — Spe toksinleri döküntü ve süperantijen etkisiyle ilişkilidir.",
+            "B. Diğer seçenek — Streptolizinler hemoliz yapar; kızıl döküntüsünün temel nedeni değildir.",
+            "C. Diğer seçenek — Hiyalüronidaz doku yayılımına katkı verir.",
+            "D. Diğer seçenek — DNaz nükleik asitleri parçalar, invazyon/NET kaçışında rol alır.",
+            "E. Diğer seçenek — Streptokinaz fibrinolizi artırır."
+          ]
+        },
+        {
+          "heading": "TUS için kritik noktalar",
+          "points": [
+            "Kızıl etkeni S. pyogenes; damak bulguları ve çilek dili olabilir."
+          ]
+        }
+      ],
+      "practice": {
+        "question": "Kızılda fleksural bölgelerdeki belirgin kırmızı çizgiler nasıl adlandırılır?",
+        "answer": "Pastia çizgileri."
+      }
+    },
+    "card-2021-2-temel-63": {
+      "title": "Brusellozda Coombs testi",
+      "subject": "Mikrobiyoloji",
+      "format_version": 2,
+      "sections": [
+        {
+          "heading": "Doğru cevabın gerekçesi",
+          "points": [
+            "C. Brucella spp. — Anti-Brucella Coombs testi standart aglütinasyonda gözden kaçabilen blokan/nonaglütinan antikorların saptanmasına yardımcıdır."
+          ]
+        },
+        {
+          "heading": "Şık analizi ve ayırıcı bilgiler",
+          "points": [
+            "A. Diğer seçenek — Legionella için kültür, PCR veya idrar antijeni kullanılır.",
+            "B. Diğer seçenek — Mycoplasma pneumoniae tanısında moleküler testler/seroloji kullanılır.",
+            "C. Arşivdeki doğru seçenek — Brucella Coombs aglütinasyon testi özellikle uygun klinik bağlamda yardımcıdır.",
+            "D. Diğer seçenek — Listeria kültürle tanınabilir, Coombs standart değildir.",
+            "E. Diğer seçenek — Salmonella için kültür ve uygun moleküler testler esastır."
+          ]
+        },
+        {
+          "heading": "TUS için kritik noktalar",
+          "points": [
+            "Bruselloz serolojisi klinik, maruziyet ve kültürle birlikte değerlendirilir."
+          ]
+        }
+      ],
+      "practice": {
+        "question": "Brucella taramada kullanılan hızlı aglütinasyon testi hangisidir?",
+        "answer": "Rose Bengal testi."
+      }
+    },
+    "card-2021-2-temel-64": {
+      "title": "Zika virüsünde bulaş",
+      "subject": "Mikrobiyoloji",
+      "format_version": 2,
+      "sections": [
+        {
+          "heading": "Doğru cevabın gerekçesi",
+          "points": [
+            "A. Zikavirus — Arşiv anahtarı A'dır; Zika esas olarak sivrisinekle bulaşır. Ancak kan/trombosit transfüzyonuyla bulaşı belgelenmiştir, bu nedenle soru mutlak biçimde bilimsel olarak sorunludur."
+          ]
+        },
+        {
+          "heading": "Şık analizi ve ayırıcı bilgiler",
+          "points": [
+            "A. Arşivdeki doğru seçenek — Zika'nın esas yolu Aedes olsa da kan ürünleriyle nadir bulaş mümkündür.",
+            "B. Diğer seçenek — CMV kan ürünleriyle bulaşabilir.",
+            "C. Diğer seçenek — HDV kan yoluyla bulaşabilir ve HBV'ye bağımlıdır.",
+            "D. Diğer seçenek — EBV esas olarak tükürükle bulaşır, transfüzyonla bulaş da mümkündür.",
+            "E. Diğer seçenek — HTLV-1 kan, cinsel temas ve emzirme ile bulaşabilir."
+          ]
+        },
+        {
+          "heading": "TUS için kritik noktalar",
+          "points": [
+            "Arşiv cevabını koru ancak Zika'nın kanla bulaşmadığını kesin bilgi olarak öğrenme."
+          ]
+        }
+      ],
+      "practice": {
+        "question": "Zika'nın başlıca vektörü nedir?",
+        "answer": "Aedes cinsi sivrisinekler."
+      },
+      "sources": [
+        "CDC, Zika and Blood and Tissue Safety: https://www.cdc.gov/zika/blood-tissue-safety/"
+      ]
+    },
+    "card-2021-2-temel-65": {
+      "title": "Arbovirüsler",
+      "subject": "Mikrobiyoloji",
+      "format_version": 2,
+      "sections": [
+        {
+          "heading": "Doğru cevabın gerekçesi",
+          "points": [
+            "C. Bunyavirus — Bunyavirales üyelerinin bir bölümü artropodlarla taşınır; hantavirüs gibi istisnalar vardır."
+          ]
+        },
+        {
+          "heading": "Şık analizi ve ayırıcı bilgiler",
+          "points": [
+            "A. Diğer seçenek — Arenavirüsler çoğunlukla kemirgen temasıyla bulaşır.",
+            "B. Diğer seçenek — Calicivirüsler sıklıkla fekal-oral bulaşır.",
+            "C. Arşivdeki doğru seçenek — Birçok bunyavirüs sivrisinek, kene veya tatarcıkla bulaşır.",
+            "D. Diğer seçenek — Picornavirüslerde enterik/solunumsal yollar tipiktir.",
+            "E. Diğer seçenek — Parvovirüs B19 çoğunlukla damlacık yoluyla bulaşır."
+          ]
+        },
+        {
+          "heading": "TUS için kritik noktalar",
+          "points": [
+            "Arbovirüs sınıflaması bulaş özelliğine dayanır; ailede istisna olabilir."
+          ]
+        }
+      ],
+      "practice": {
+        "question": "Kırım-Kongo kanamalı ateşi başlıca hangi vektörle bulaşır?",
+        "answer": "Hyalomma cinsi keneler."
+      }
+    },
+    "card-2021-2-temel-66": {
+      "title": "EBV ve atipik lenfosit",
+      "subject": "Mikrobiyoloji",
+      "format_version": 2,
+      "sections": [
+        {
+          "heading": "Doğru cevabın gerekçesi",
+          "points": [
+            "D. Downey cisimcikleri — Enfeksiyöz mononükleozdaki Downey hücreleri EBV enfekte B hücrelerine yanıt veren reaktif CD8 T lenfositleridir."
+          ]
+        },
+        {
+          "heading": "Şık analizi ve ayırıcı bilgiler",
+          "points": [
+            "A. Diğer seçenek — Cowdry A intranükleer viral inklüzyondur, özellikle herpesle ilişkilidir.",
+            "B. Diğer seçenek — İnklüzyon cisimciği genel terimdir, reaktif T hücresi değildir.",
+            "C. Diğer seçenek — Negri cisimciği kuduzda nöron sitoplazmasındadır.",
+            "D. Arşivdeki doğru seçenek — Downey hücreleri aktive T lenfositleridir.",
+            "E. Diğer seçenek — Tzanck hücresi büllöz/viral lezyonlarda sitolojik epitel hücresidir."
+          ]
+        },
+        {
+          "heading": "TUS için kritik noktalar",
+          "points": [
+            "EBV B hücresine CD21 ile bağlanır; atipik lenfosit B değil reaktif T hücresidir."
+          ]
+        }
+      ],
+      "practice": {
+        "question": "EBV'nin B hücresi girişindeki temel reseptörü hangisidir?",
+        "answer": "CD21 (CR2)."
+      }
+    },
+    "card-2021-2-temel-67": {
+      "title": "Ekzantem subitum",
+      "subject": "Mikrobiyoloji",
+      "format_version": 2,
+      "sections": [
+        {
+          "heading": "Doğru cevabın gerekçesi",
+          "points": [
+            "D. HHV-6 — Roseola infantum (altıncı hastalık) sıklıkla HHV-6B, daha az HHV-7 ile oluşur."
+          ]
+        },
+        {
+          "heading": "Şık analizi ve ayırıcı bilgiler",
+          "points": [
+            "A. Diğer seçenek — HSV-1 mukokutanöz herpes ve ensefalit yapabilir.",
+            "B. Diğer seçenek — HSV-2 genital herpesle ilişkilidir.",
+            "C. Diğer seçenek — HHV-5 CMV'dir.",
+            "D. Arşivdeki doğru seçenek — HHV-6B tipik etkendir.",
+            "E. Diğer seçenek — HHV-8 Kaposi sarkomuyla ilişkilidir."
+          ]
+        },
+        {
+          "heading": "TUS için kritik noktalar",
+          "points": [
+            "Yüksek ateş düştüğünde gövdeden başlayan döküntü roseola için tipiktir."
+          ]
+        }
+      ],
+      "practice": {
+        "question": "Ekzantem subitumda döküntü ateşin hangi aşamasında belirginleşir?",
+        "answer": "Ateş düşerken veya düştükten sonra."
+      }
+    },
+    "card-2021-2-temel-68": {
+      "title": "Mantar üreme yapıları",
+      "subject": "Mikrobiyoloji",
+      "format_version": 2,
+      "sections": [
+        {
+          "heading": "Doğru cevabın gerekçesi",
+          "points": [
+            "A. Rhizopus — Rhizopus Mucorales üyesidir ve sporangium içinde sporangiospor oluşturur."
+          ]
+        },
+        {
+          "heading": "Şık analizi ve ayırıcı bilgiler",
+          "points": [
+            "A. Arşivdeki doğru seçenek — Rhizopus aseksüel sporangiospor üretir.",
+            "B. Diğer seçenek — Aspergillus konidiofor üzerinde konidyum oluşturur.",
+            "C. Diğer seçenek — Scedosporium aseksüel konidyumlar oluşturur.",
+            "D. Diğer seçenek — Fusarium makro ve mikrokonidyumlarla bilinir.",
+            "E. Diğer seçenek — Penicillium fırça biçimli konidiofor taşır."
+          ]
+        },
+        {
+          "heading": "TUS için kritik noktalar",
+          "points": [
+            "Mucorales tipik geniş, az septalı hifler; Aspergillus septalı dar açılı dallanma."
+          ]
+        }
+      ],
+      "practice": {
+        "question": "Rhizopus'u Mucor'dan morfolojik ayırmada hangi yapı yardımcıdır?",
+        "answer": "Rizoidler."
+      }
+    },
+    "card-2021-2-temel-69": {
+      "title": "Blastomyces morfolojisi",
+      "subject": "Mikrobiyoloji",
+      "format_version": 2,
+      "sections": [
+        {
+          "heading": "Doğru cevabın gerekçesi",
+          "points": [
+            "A. Blastomyces dermatitidis — Blastomyces dermatitidis dokuda kalın duvarlı ve geniş tabanlı tomurcuklanan maya görünümü gösterir."
+          ]
+        },
+        {
+          "heading": "Şık analizi ve ayırıcı bilgiler",
+          "points": [
+            "A. Arşivdeki doğru seçenek — Geniş tabanlı tek tomurcuk Blastomyces için karakteristiktir.",
+            "B. Diğer seçenek — Coccidioides endosporlu sferül oluşturur.",
+            "C. Diğer seçenek — Histoplasma küçük hücre içi mayalardır.",
+            "D. Diğer seçenek — Paracoccidioides çoklu tomurcuklarla dümen görünümü yapar.",
+            "E. Diğer seçenek — Talaromyces dokuda fisyonla bölünme ve enine septum gösterebilir."
+          ]
+        },
+        {
+          "heading": "TUS için kritik noktalar",
+          "points": [
+            "Dimorfik mantarlarda doku morfolojisi ayırıcı tanıda önemlidir."
+          ]
+        }
+      ],
+      "practice": {
+        "question": "Makrofaj içinde küçük mayalar şeklinde görülen sistemik dimorfik mantar hangisidir?",
+        "answer": "Histoplasma capsulatum."
+      }
+    },
+    "card-2021-2-temel-70": {
+      "title": "Candida albicans virülansı",
+      "subject": "Mikrobiyoloji",
+      "format_version": 2,
+      "sections": [
+        {
+          "heading": "Doğru cevabın gerekçesi",
+          "points": [
+            "D. Melanin — Klasik C. albicans virülans faktörleri adezyon, ısı toleransı, hif geçişi ve hidrolitik enzimlerdir; melanin başlıca klasik faktör değildir."
+          ]
+        },
+        {
+          "heading": "Şık analizi ve ayırıcı bilgiler",
+          "points": [
+            "A. Diğer seçenek — 37 °C'de üreme konak adaptasyonudur.",
+            "B. Diğer seçenek — Gerçek hif invazyonla ilişkilidir.",
+            "C. Diğer seçenek — Salgılanan aspartil proteazlar rol oynar.",
+            "D. Arşivdeki doğru seçenek — Melanin özellikle Cryptococcus gibi mantarlarda klasik virülans faktörüdür.",
+            "E. Diğer seçenek — Adezinler epitele tutunmayı destekler."
+          ]
+        },
+        {
+          "heading": "TUS için kritik noktalar",
+          "points": [
+            "Germ tüp oluşumu C. albicans tanısında kullanılır; C. dubliniensis de pozitif olabilir."
+          ]
+        }
+      ],
+      "practice": {
+        "question": "Cryptococcus'un kapsül dışında klasik pigment virülans faktörü hangisidir?",
+        "answer": "Melanin."
+      }
+    },
+    "card-2021-2-temel-71": {
+      "title": "Sestod morfolojisi",
+      "subject": "Mikrobiyoloji",
+      "format_version": 2,
+      "sections": [
+        {
+          "heading": "Doğru cevabın gerekçesi",
+          "points": [
+            "C. Erişkinlerinin transvers kesitleri yuvarlaktır. — Sestodlar dorsoventral yassı, çoğu segmentli ve hermafrodittir; yuvarlak kesit nematodlara daha tipiktir."
+          ]
+        },
+        {
+          "heading": "Şık analizi ve ayırıcı bilgiler",
+          "points": [
+            "A. Diğer seçenek — Çoğu erişkin proglottidlerden oluşur.",
+            "B. Diğer seçenek — Genellikle hermafrodittir.",
+            "C. Arşivdeki doğru seçenek — Transvers kesit yuvarlak değil yassıdır.",
+            "D. Diğer seçenek — Siklofillide yumurtalarında çengelli onkosfer tipiktir; tüm sestodlar aynı değildir.",
+            "E. Diğer seçenek — Sindirim kanalından yoksundur, tegumentten emilim yapar."
+          ]
+        },
+        {
+          "heading": "TUS için kritik noktalar",
+          "points": [
+            "Skoleks tutunma, proglottidler üreme işlevinde rol alır."
+          ]
+        }
+      ],
+      "practice": {
+        "question": "Erişkin yassı ve segmentli parazitlerin besin emilim yüzeyi nedir?",
+        "answer": "Tegument."
+      }
+    },
+    "card-2021-2-temel-72": {
+      "title": "Entamoeba histolytica tanısı",
+      "subject": "Mikrobiyoloji",
+      "format_version": 2,
+      "sections": [
+        {
+          "heading": "Doğru cevabın gerekçesi",
+          "points": [
+            "E. Entamoeba histolytica trofozoiti — Nativ inceleme E. histolytica'yı E. dispar gibi benzer türlerden ayırmaya çoğunlukla yetmez; antijen/PCR gerekebilir."
+          ]
+        },
+        {
+          "heading": "Şık analizi ve ayırıcı bilgiler",
+          "points": [
+            "A. Diğer seçenek — Giardia hareketli trofozoiti taze örnekte görülebilir.",
+            "B. Diğer seçenek — Giardia kist morfolojisi nativ/iyotlu preparatta tanınabilir.",
+            "C. Diğer seçenek — Cystoisospora büyük ookisti mikroskopide görülebilir, özel boyama duyarlılığı artırır.",
+            "D. Diğer seçenek — E. coli kisti çekirdek sayısıyla ayırt edilebilir.",
+            "E. Arşivdeki doğru seçenek — E. histolytica trofozoiti benzer türlerden nativ incelemeyle güvenilir ayrılmaz."
+          ]
+        },
+        {
+          "heading": "TUS için kritik noktalar",
+          "points": [
+            "Trofozoit içinde eritrosit fagositozu amebiyaz lehine güçlü bulgudur."
+          ]
+        }
+      ],
+      "practice": {
+        "question": "E. histolytica ile E. dispar ayrımında hangi yöntemler kullanılır?",
+        "answer": "Tür özgül antijen testi veya PCR."
+      }
+    },
+    "card-2021-2-temel-73": {
+      "title": "Profesyonel antijen sunan hücreler",
+      "subject": "Mikrobiyoloji",
+      "format_version": 2,
+      "sections": [
+        {
+          "heading": "Doğru cevabın gerekçesi",
+          "points": [
+            "B. Dendritik hücre — Olgun dendritik hücreler yüksek MHC ve kostimülatör ekspresyonuyla naif T hücrelerini primer olarak aktive eder."
+          ]
+        },
+        {
+          "heading": "Şık analizi ve ayırıcı bilgiler",
+          "points": [
+            "A. Diğer seçenek — Makrofaj özellikle efektör T hücrelerine antijen sunar.",
+            "B. Arşivdeki doğru seçenek — Dendritik hücre naif T lenfosit aktivasyonunda en etkilidir.",
+            "C. Diğer seçenek — B hücresi antijen özgül sunum yapabilir ancak primer aktivasyonda DC ön plandadır.",
+            "D. Diğer seçenek — Nötrofil ana profesyonel APC değildir.",
+            "E. Diğer seçenek — Fibroblast tipik profesyonel APC değildir."
+          ]
+        },
+        {
+          "heading": "TUS için kritik noktalar",
+          "points": [
+            "MHC II-peptid CD4 TCR ile; CD80/86-CD28 kostimülasyonla etkileşir."
+          ]
+        }
+      ],
+      "practice": {
+        "question": "CD8 T hücresine normalde hücre dışı antijenin MHC I ile sunulmasına ne ad verilir?",
+        "answer": "Çapraz sunum."
+      }
+    },
+    "card-2021-2-temel-74": {
+      "title": "Polisakkarit aşılar",
+      "subject": "Mikrobiyoloji",
+      "format_version": 2,
+      "sections": [
+        {
+          "heading": "Doğru cevabın gerekçesi",
+          "points": [
+            "D. Neisseria meningitidis — Meningokok kapsül polisakkariti aşı antijeni olabilir; güncel aşılar çoğunlukla konjuge formdadır."
+          ]
+        },
+        {
+          "heading": "Şık analizi ve ayırıcı bilgiler",
+          "points": [
+            "A. Diğer seçenek — Difteri aşısı toksoiddir.",
+            "B. Diğer seçenek — Tetanoz aşısı toksoiddir.",
+            "C. Diğer seçenek — Boğmaca aşısı aselüler protein veya tam hücrelidir.",
+            "D. Arşivdeki doğru seçenek — Meningokok kapsül polisakkariti aşı hedefidir.",
+            "E. Diğer seçenek — BCG canlı atenüe bakteridir."
+          ]
+        },
+        {
+          "heading": "TUS için kritik noktalar",
+          "points": [
+            "Konjugasyon T bağımlı yanıt, immün hafıza ve küçük çocuklarda daha iyi yanıt sağlar."
+          ]
+        }
+      ],
+      "practice": {
+        "question": "Hib konjuge aşısının polisakkarit antijeni hangisidir?",
+        "answer": "Poliribozilribitol fosfat (PRP)."
+      }
+    },
+    "card-2021-2-temel-75": {
+      "title": "Alternatif kompleman yolu",
+      "subject": "Mikrobiyoloji",
+      "format_version": 2,
+      "sections": [
+        {
+          "heading": "Doğru cevabın gerekçesi",
+          "points": [
+            "C. C3b’nin mikroorganizmanın yüzeyine bağlanması — C3 spontan hidroliziyle başlayan alternatif yol, yabancı yüzeyde C3b ve faktör B/D ile C3 konvertazı oluşturur."
+          ]
+        },
+        {
+          "heading": "Şık analizi ve ayırıcı bilgiler",
+          "points": [
+            "A. Diğer seçenek — C1 antijen-antikor kompleksine bağlanınca klasik yol aktive olur.",
+            "B. Diğer seçenek — Serbest antikorlar klasik yolu etkin biçimde başlatmaz.",
+            "C. Arşivdeki doğru seçenek — Mikrobiyal yüzeyde C3b alternatif konvertaz oluşumunu sağlar.",
+            "D. Diğer seçenek — Properdin C3bBb'yi stabilize eder; bazı yüzeylerde başlangıcı da kolaylaştırabilir, klasik sınav anahtarı C'dir.",
+            "E. Diğer seçenek — Fikolin lektin yoluna aittir."
+          ]
+        },
+        {
+          "heading": "TUS için kritik noktalar",
+          "points": [
+            "Alternatif C3 konvertaz C3bBb, klasik ve lektin C4b2a."
+          ]
+        }
+      ],
+      "practice": {
+        "question": "Terminal membran atak kompleksi hangi kompleman proteinlerinden oluşur?",
+        "answer": "C5b-C9."
+      }
+    },
+    "card-2021-2-temel-76": {
+      "title": "Viral bulaş yolları",
+      "subject": "Mikrobiyoloji",
+      "format_version": 2,
+      "sections": [
+        {
+          "heading": "Doğru cevabın gerekçesi",
+          "points": [
+            "D. Norovirus — Norovirüsün baskın bulaşı fekal-oral, kontamine yiyecek/su ve yüzeylerdir; kusmuk aerosolü de kontaminasyon sağlayabilir."
+          ]
+        },
+        {
+          "heading": "Şık analizi ve ayırıcı bilgiler",
+          "points": [
+            "A. Diğer seçenek — Adenovirüs solunum yolu ve diğer yollarla bulaşabilir.",
+            "B. Diğer seçenek — SARS-CoV solunum yoluyla bulaşabilir.",
+            "C. Diğer seçenek — İnfluenza solunum damlacıkları/aerosolleriyle taşınır.",
+            "D. Arşivdeki doğru seçenek — Norovirüs esas olarak fekal-oral bulaşır.",
+            "E. Diğer seçenek — Parvovirüs B19 solunum damlacıklarıyla bulaşabilir."
+          ]
+        },
+        {
+          "heading": "TUS için kritik noktalar",
+          "points": [
+            "Norovirüs çok düşük enfeksiyöz dozla salgınlara yol açabilir."
+          ]
+        }
+      ],
+      "practice": {
+        "question": "Norovirüsün klasik klinik tablosu nedir?",
+        "answer": "Akut kusma ve sulu ishal."
+      }
+    },
+    "card-2021-2-temel-77": {
+      "title": "Apoptoz yolakları",
+      "subject": "Patoloji",
+      "format_version": 2,
+      "sections": [
+        {
+          "heading": "Doğru cevabın gerekçesi",
+          "points": [
+            "B. Kaspaz 3 — İntrinsik kaspaz-9 ve ekstrinsik kaspaz-8/10 yolları yürütücü kaspaz-3 aktivasyonunda birleşir."
+          ]
+        },
+        {
+          "heading": "Şık analizi ve ayırıcı bilgiler",
+          "points": [
+            "A. Diğer seçenek — Bcl-2 antiapoptotik mitokondriyal düzenleyicidir.",
+            "B. Arşivdeki doğru seçenek — Kaspaz-3 iki yolun ortak yürütücüsüdür.",
+            "C. Diğer seçenek — Fas ekstrinsik ölüm reseptörüdür.",
+            "D. Diğer seçenek — BAX intrinsik mitokondriyal permeabilizasyonu artırır.",
+            "E. Diğer seçenek — TNFR1 ekstrinsik sinyal ile ilişkilidir."
+          ]
+        },
+        {
+          "heading": "TUS için kritik noktalar",
+          "points": [
+            "İntrinsik yolda sitokrom c + Apaf-1 apoptosom oluşturur."
+          ]
+        }
+      ],
+      "practice": {
+        "question": "Mitokondri yolunda başlatıcı kaspaz hangisidir?",
+        "answer": "Kaspaz-9."
+      }
+    },
+    "card-2021-2-temel-78": {
+      "title": "Akut inflamasyonda lökosit adezyonu",
+      "subject": "Patoloji",
+      "format_version": 2,
+      "sections": [
+        {
+          "heading": "Doğru cevabın gerekçesi",
+          "points": [
+            "A. IL-1, TNF-α — IL-1 ve TNF endotel aktivasyonunu ve E-selektin, ICAM-1, VCAM-1 ekspresyonunu artırır."
+          ]
+        },
+        {
+          "heading": "Şık analizi ve ayırıcı bilgiler",
+          "points": [
+            "A. Arşivdeki doğru seçenek — IL-1/TNF endoteli aktive eder.",
+            "B. Diğer seçenek — IL-8 kemotaksi/integrin aktivasyonunda rol alır, IL-10 antiinflamatuvardır.",
+            "C. Diğer seçenek — IL-2 T hücre gelişimi, IL-12 Th1 ile ilgilidir.",
+            "D. Diğer seçenek — Lipoksin rezolüsyon, prostasiklin vazodilatasyonla ilişkili.",
+            "E. Diğer seçenek — TGF-beta doku onarımı/immün düzenleme, EGF büyüme sinyali."
+          ]
+        },
+        {
+          "heading": "TUS için kritik noktalar",
+          "points": [
+            "Selektin rolling; integrin sıkı adezyon; PECAM-1 transendotelyal migrasyon."
+          ]
+        }
+      ],
+      "practice": {
+        "question": "Lökositlerin endotelde yuvarlanmasında hangi adezyon molekül ailesi önemlidir?",
+        "answer": "Selektinler."
+      }
+    },
+    "card-2021-2-temel-79": {
+      "title": "Yüksek irtifa serebral ödemi",
+      "subject": "Patoloji",
+      "format_version": 2,
+      "sections": [
+        {
+          "heading": "Doğru cevabın gerekçesi",
+          "points": [
+            "C. Serebral ödem — Hızlı irtifa artışı sonrası baş ağrısı ve ataksi/bilinç değişikliği yüksek irtifa serebral ödemini düşündürür; acil bir tablodur."
+          ]
+        },
+        {
+          "heading": "Şık analizi ve ayırıcı bilgiler",
+          "points": [
+            "A. Diğer seçenek — Subdural hematom için travma öyküsü tipik ipucudur.",
+            "B. Diğer seçenek — Hava embolisi farklı maruziyetlerle ilişkilidir.",
+            "C. Arşivdeki doğru seçenek — Hipobarik hipokside kan-beyin bariyeri geçirgenliği ve ödem artabilir.",
+            "D. Diğer seçenek — PE solunum bulguları yapabilir, bu nörolojik örüntüyü daha az açıklar.",
+            "E. Diğer seçenek — Hemoraji fokal belirti verebilir; irtifa örüntüsü ödemi destekler."
+          ]
+        },
+        {
+          "heading": "TUS için kritik noktalar",
+          "points": [
+            "Yüksek irtifada ataksi ve bilinç değişikliği ciddi uyarı bulgularıdır."
+          ]
+        }
+      ],
+      "practice": {
+        "question": "Yüksek irtifada belirgin hipoksemi ve akciğer ödemi hangi tabloyu düşündürür?",
+        "answer": "Yüksek irtifa pulmoner ödemi (HAPE)."
+      }
+    },
+    "card-2021-2-temel-80": {
+      "title": "Wilms tümörü ve Beckwith-Wiedemann sendromu",
+      "subject": "Patoloji",
+      "format_version": 2,
+      "sections": [
+        {
+          "heading": "Doğru cevabın gerekçesi",
+          "points": [
+            "E. Adrenal sitomegali — Trifazik blastemal-stromal-epitelyal Wilms tümörü ve 11p15 imprinting anomalisi Beckwith-Wiedemann spektrumunu destekler; adrenal sitomegali eşlik edebilir."
+          ]
+        },
+        {
+          "heading": "Şık analizi ve ayırıcı bilgiler",
+          "points": [
+            "A. Diğer seçenek — Aniridi WAGR (WT1, 11p13) ile ilişkilidir.",
+            "B. Diğer seçenek — At nalı böbrek Wilms riskini artırabilir ancak verilen 11p15 bulgusunun tipik eşleşmesi değildir.",
+            "C. Diğer seçenek — Gonadal disgenezi Denys-Drash/WT1 ile ilişkilidir.",
+            "D. Diğer seçenek — Diffüz mezangial skleroz Denys-Drash ile ilişkilidir.",
+            "E. Arşivdeki doğru seçenek — Adrenal sitomegali Beckwith-Wiedemann bulgularındandır."
+          ]
+        },
+        {
+          "heading": "TUS için kritik noktalar",
+          "points": [
+            "BWS: makroglossi, lateralize aşırı büyüme, omfalosel, neonatal hipoglisemi."
+          ]
+        }
+      ],
+      "practice": {
+        "question": "Aniridi, genitoüriner anomali ve Wilms birlikteliği hangi sendromdur?",
+        "answer": "WAGR."
+      }
+    },
+    "card-2021-2-temel-81": {
+      "title": "Kaposi sarkomu",
+      "subject": "Patoloji",
+      "format_version": 2,
+      "sections": [
+        {
+          "heading": "Doğru cevabın gerekçesi",
+          "points": [
+            "B. Kaposi sarkomu — Mor deri lezyonu, düzensiz yarık benzeri vasküler alanlar, ekstravaze eritrosit ve hemosiderin Kaposi sarkomunu düşündürür."
+          ]
+        },
+        {
+          "heading": "Şık analizi ve ayırıcı bilgiler",
+          "points": [
+            "A. Diğer seçenek — Basiller anjiyomatozis Bartonella ilişkili lobüler damar proliferasyonu ve nötrofillerle seyredebilir.",
+            "B. Arşivdeki doğru seçenek — Kaposi HHV-8 ilişkili vasküler neoplazidir.",
+            "C. Diğer seçenek — Hemanjiyoperisitom terimi günümüzde çoğunlukla soliter fibröz tümörle ilişkilidir.",
+            "D. Diğer seçenek — Anjiyosarkom belirgin atipik endotelyal hücreler ve infiltratif büyüme gösterir.",
+            "E. Diğer seçenek — Hemanjiyoendotelyoma ara malignite davranışı gösterebilir; klasik görünüm farklıdır."
+          ]
+        },
+        {
+          "heading": "TUS için kritik noktalar",
+          "points": [
+            "Kaposi'de iğsi hücreler ve HHV-8 LANA immünohistokimyası tanıyı destekler."
+          ]
+        }
+      ],
+      "practice": {
+        "question": "Kaposi sarkomu ile ilişkili virüs hangisidir?",
+        "answer": "HHV-8."
+      }
+    },
+    "card-2021-2-temel-82": {
+      "title": "Küçük hücreli akciğer karsinomu",
+      "subject": "Patoloji",
+      "format_version": 2,
+      "sections": [
+        {
+          "heading": "Doğru cevabın gerekçesi",
+          "points": [
+            "B. Küçük hücreli karsinom — Küçük hücreli karsinom yüksek dereceli nöroendokrin tümördür; hızlı proliferasyon, mitoz ve yaygın nekroz tipiktir."
+          ]
+        },
+        {
+          "heading": "Şık analizi ve ayırıcı bilgiler",
+          "points": [
+            "A. Diğer seçenek — Tipik karsinoid düşük dereceli ve nekrozsuzdur.",
+            "B. Arşivdeki doğru seçenek — Küçük hücreli karsinom yüksek mitoz, nekroz ve nükleer molding gösterir.",
+            "C. Diğer seçenek — Skuamöz karsinom da nekroz yapabilir ancak küçük hücrelide yaygın nekroz daha karakteristiktir.",
+            "D. Diğer seçenek — Müsinöz adenokarsinom müsin üretimiyle öne çıkar.",
+            "E. Diğer seçenek — Papiller adenokarsinom papiller yapıyla tanımlanır."
+          ]
+        },
+        {
+          "heading": "TUS için kritik noktalar",
+          "points": [
+            "Küçük hücreli karsinomda sinaptofizin, kromogranin, INSM1 destekleyebilir."
+          ]
+        }
+      ],
+      "practice": {
+        "question": "Küçük hücreli akciğer kanserinde paraneoplastik hiponatremi hangi sendromla ilişkilidir?",
+        "answer": "SIADH."
+      }
+    },
+    "card-2021-2-temel-83": {
+      "title": "Benign prostat hiperplazisi",
+      "subject": "Patoloji",
+      "format_version": 2,
+      "sections": [
+        {
+          "heading": "Doğru cevabın gerekçesi",
+          "points": [
+            "B. Yalnız II — BPH başlıca transizyon/periüretral zonda stromal ve glandüler hiperplazidir; DHT temel hormonal uyarandır."
+          ]
+        },
+        {
+          "heading": "Şık analizi ve ayırıcı bilgiler",
+          "points": [
+            "A. Diğer seçenek — I yanlış; periferik zon prostat kanseri için klasik yerleşimdir.",
+            "B. Arşivdeki doğru seçenek — Yalnız II doğrudur; DHT büyümede önemlidir.",
+            "C. Diğer seçenek — I yanlış olduğundan bu kombinasyon elenir.",
+            "D. Diğer seçenek — I ve III yanlış; stroma da prolifere olur.",
+            "E. Diğer seçenek — III yanlış; yalnız II doğrudur."
+          ]
+        },
+        {
+          "heading": "TUS için kritik noktalar",
+          "points": [
+            "5-alfa redüktaz testosteronu DHT'ye dönüştürür."
+          ]
+        }
+      ],
+      "practice": {
+        "question": "Prostat adenokarsinomu en sık hangi zonda ortaya çıkar?",
+        "answer": "Periferik zon."
+      }
+    },
+    "card-2021-2-temel-84": {
+      "title": "Alport sendromu",
+      "subject": "Patoloji",
+      "format_version": 2,
+      "sections": [
+        {
+          "heading": "Doğru cevabın gerekçesi",
+          "points": [
+            "A. Alport sendromu — Ailede erkeklerde böbrek yetmezliği, hematüri, GBM'de sepet örgüsü ve immün depo yokluğu tip IV kollajen kusuruna uyar."
+          ]
+        },
+        {
+          "heading": "Şık analizi ve ayırıcı bilgiler",
+          "points": [
+            "A. Arşivdeki doğru seçenek — Alport GBM laminasyonu/splitting ile karakteristiktir.",
+            "B. Diğer seçenek — Nefronofitizis tubulointerstisyel hasar ve kistlerle ilişkilidir.",
+            "C. Diğer seçenek — IgA nefropatisinde mezangial IgA depozitleri bulunur.",
+            "D. Diğer seçenek — Reflü nefropatisi kortikal skar ve tübülointerstisyel hasar yapar.",
+            "E. Diğer seçenek — ADPKD yaygın renal kistler ile seyreder."
+          ]
+        },
+        {
+          "heading": "TUS için kritik noktalar",
+          "points": [
+            "COL4A5 X'e bağlı en sık tip; COL4A3/4 otozomal formlar yapabilir."
+          ]
+        }
+      ],
+      "practice": {
+        "question": "Alport'ta böbrek dışı iki klasik tutulum nedir?",
+        "answer": "Sensörinöral işitme kaybı ve anterior lentikonus gibi oküler bulgular."
+      }
+    },
+    "card-2021-2-temel-85": {
+      "title": "Endometrioid endometrium kanseri",
+      "subject": "Patoloji",
+      "format_version": 2,
+      "sections": [
+        {
+          "heading": "Doğru cevabın gerekçesi",
+          "points": [
+            "A. Endometrioid adenokarsinom — Endometrioid tümörlerde PTEN/PI3K yolu bozuklukları ve MMR defekti daha sık görülür."
+          ]
+        },
+        {
+          "heading": "Şık analizi ve ayırıcı bilgiler",
+          "points": [
+            "A. Arşivdeki doğru seçenek — Endometrioid adenokarsinom PTEN ve MMR değişiklikleriyle ilişkilidir.",
+            "B. Diğer seçenek — Şeffaf hücreli karsinom farklı moleküler profiller gösterebilir.",
+            "C. Diğer seçenek — Seröz karsinomda TP53 anomalisi tipiktir.",
+            "D. Diğer seçenek — Müsinöz farklılaşma endometrioid spektrumda bulunabilir, klasik eşleşme değildir.",
+            "E. Diğer seçenek — Karsinosarkom sıklıkla yüksek dereceli TP53-anormal tümördür."
+          ]
+        },
+        {
+          "heading": "TUS için kritik noktalar",
+          "points": [
+            "Güncel moleküler sınıflama POLE, MMRd, NSMP ve p53-anormal grupları içerir."
+          ]
+        }
+      ],
+      "practice": {
+        "question": "Seröz endometrium kanserlerinde en sık vurgulanan tümör baskılayıcı gen hangisidir?",
+        "answer": "TP53."
+      }
+    },
+    "card-2021-2-temel-86": {
+      "title": "Medüller özellikli meme karsinomu",
+      "subject": "Patoloji",
+      "format_version": 2,
+      "sections": [
+        {
+          "heading": "Doğru cevabın gerekçesi",
+          "points": [
+            "C. Medüller karsinom — Yoğun lenfositik infiltrasyon, solid sinsityal büyüme ve az desmoplazi klasik medüller morfolojinin özellikleridir."
+          ]
+        },
+        {
+          "heading": "Şık analizi ve ayırıcı bilgiler",
+          "points": [
+            "A. Diğer seçenek — Müsinöz karsinom ekstraselüler müsinle yumuşak olabilir ama yoğun lenfositik reaksiyon ayırt edicisi değildir.",
+            "B. Diğer seçenek — Papiller karsinom fibrovasküler korlu papillalar içerir.",
+            "C. Arşivdeki doğru seçenek — Medüller özellikli meme karsinomunda lenfositik reaksiyon yoğundur.",
+            "D. Diğer seçenek — DCIS bazal membranı aşmaz, invaziv desmoplazi beklenmez.",
+            "E. Diğer seçenek — Tübüler karsinom iyi diferansiye tübüler yapılardan oluşur."
+          ]
+        },
+        {
+          "heading": "TUS için kritik noktalar",
+          "points": [
+            "Yeni sınıflamalarda medüller patern invaziv meme karsinomu NST spektrumunda değerlendirilebilir."
+          ]
+        }
+      ],
+      "practice": {
+        "question": "BRCA1 ilişkili meme kanserinde hangi reseptör profili sık görülür?",
+        "answer": "Triple negatif (ER, PR, HER2 negatif)."
+      }
+    },
+    "card-2021-2-temel-87": {
+      "title": "Von Hippel-Lindau sendromu",
+      "subject": "Patoloji",
+      "format_version": 2,
+      "sections": [
+        {
+          "heading": "Doğru cevabın gerekçesi",
+          "points": [
+            "A. Serebellar hemanjiyoblastom — Feokromositoma ve berrak hücreli renal karsinom VHL'de birlikte görülebilir; serebellar veya retinal hemanjiyoblastom klasik eşlikçidir."
+          ]
+        },
+        {
+          "heading": "Şık analizi ve ayırıcı bilgiler",
+          "points": [
+            "A. Arşivdeki doğru seçenek — Serebellar hemanjiyoblastom VHL'nin klasik tümörüdür.",
+            "B. Diğer seçenek — Pilositik astrositom özellikle NF1 ile ilişkili olabilir.",
+            "C. Diğer seçenek — Optik gliom NF1 ile tipiktir.",
+            "D. Diğer seçenek — Papiller tiroid karsinomu VHL'nin tipik bileşeni değildir.",
+            "E. Diğer seçenek — Kolon adenokarsinomu ailesel polipozis/Lynch ile ilişkilendirilebilir."
+          ]
+        },
+        {
+          "heading": "TUS için kritik noktalar",
+          "points": [
+            "VHL kaybı HIF stabilizasyonu ve VEGF artışı yapar."
+          ]
+        }
+      ],
+      "practice": {
+        "question": "VHL'de tipik böbrek tümörünün histolojik tipi nedir?",
+        "answer": "Berrak hücreli renal hücreli karsinom."
+      }
+    },
+    "card-2021-2-temel-88": {
+      "title": "Pemfigus vulgaris ve akantoliz",
+      "subject": "Patoloji",
+      "format_version": 2,
+      "sections": [
+        {
+          "heading": "Doğru cevabın gerekçesi",
+          "points": [
+            "A. Akantoliz — Anti-desmoglein 3 desmozomal adezyonu bozarak suprabazal intraepidermal ayrılma (akantoliz) ve büller yapar."
+          ]
+        },
+        {
+          "heading": "Şık analizi ve ayırıcı bilgiler",
+          "points": [
+            "A. Arşivdeki doğru seçenek — Akantoliz keratinositler arası bağlantının kaybıdır.",
+            "B. Diğer seçenek — Diskeratoz tek hücrelerin anormal erken keratinizasyonudur.",
+            "C. Diğer seçenek — Akantoz epidermal kalınlaşmadır.",
+            "D. Diğer seçenek — Hiperkeratoz stratum corneum kalınlaşmasıdır.",
+            "E. Diğer seçenek — Erozyon yüzeyel epidermis kaybıdır, primer ayrılma mekanizması değildir."
+          ]
+        },
+        {
+          "heading": "TUS için kritik noktalar",
+          "points": [
+            "Pemfigus vulgaris ağ tarzı IgG; büllöz pemfigoid bazal membranda lineer IgG/C3."
+          ]
+        }
+      ],
+      "practice": {
+        "question": "Büllöz pemfigoidde hedeflenen hemidesmozomal antijenler hangileridir?",
+        "answer": "BP180 ve BP230."
+      }
+    },
+    "card-2021-2-temel-89": {
+      "title": "Kristal artritleri",
+      "subject": "Patoloji",
+      "format_version": 2,
+      "sections": [
+        {
+          "heading": "Doğru cevabın gerekçesi",
+          "points": [
+            "C. Gut artriti — Arşiv anahtarı gut artritidir; tipik tanı iğne biçimli, güçlü negatif çift kırıcı monosodyum ürat kristallerinin gösterilmesidir. Kart görseli ayrıca değerlendirilmelidir."
+          ]
+        },
+        {
+          "heading": "Şık analizi ve ayırıcı bilgiler",
+          "points": [
+            "A. Diğer seçenek — RA'da tanımlayıcı ürat kristali beklenmez.",
+            "B. Diğer seçenek — OA dejeneratiftir, bu kristaller karakteristik değildir.",
+            "C. Arşivdeki doğru seçenek — Gut monosodyum ürat kristalleriyle tanınır.",
+            "D. Diğer seçenek — Septik artrit kültür ve klinik değerlendirme gerektirir; kristal enfeksiyonu dışlamaz.",
+            "E. Diğer seçenek — CPPD romboid, zayıf pozitif çift kırıcı kristaller yapar."
+          ]
+        },
+        {
+          "heading": "TUS için kritik noktalar",
+          "points": [
+            "İğne-negatif: gut; romboid-pozitif: CPPD. Görseli doğrudan doğrulamadan anahtar değişmez."
+          ]
+        }
+      ],
+      "practice": {
+        "question": "Psödogutta hangi kristal birikir?",
+        "answer": "Kalsiyum pirofosfat dihidrat."
+      }
+    },
+    "card-2021-2-temel-90": {
+      "title": "Multipl skleroz patogenezi",
+      "subject": "Patoloji",
+      "format_version": 2,
+      "sections": [
+        {
+          "heading": "Doğru cevabın gerekçesi",
+          "points": [
+            "D. T lenfositler — Ataklı nörolojik seyir ve periventriküler demiyelinizasyon MS ile uyumludur. Klasik patogenezde otoreaktif T lenfositler önemli; B hücrelerinin de rolü vardır."
+          ]
+        },
+        {
+          "heading": "Şık analizi ve ayırıcı bilgiler",
+          "points": [
+            "A. Diğer seçenek — B hücreleri de rol oynar, modern MS patogenezi çok hücrelidir; sınavda temel T hücre seçilmiştir.",
+            "B. Diğer seçenek — Atipik glial hücreler neoplaziyi düşündürür.",
+            "C. Diğer seçenek — Kırmızı nöron akut iskemik hasarın bulgusudur.",
+            "D. Arşivdeki doğru seçenek — T lenfositler inflamatuvar demiyelinizasyonda temel rol oynar.",
+            "E. Diğer seçenek — Plazma hücreleri intratekal Ig üretimine katkı verir, ancak tek temel sorumlu değildir."
+          ]
+        },
+        {
+          "heading": "TUS için kritik noktalar",
+          "points": [
+            "BOS oligoklonal bant, periventriküler ve spinal plaklar; aksonal hasar da olur."
+          ]
+        }
+      ],
+      "practice": {
+        "question": "MS'te periventriküler venlere dik uzanan plaklar nasıl adlandırılır?",
+        "answer": "Dawson parmakları."
+      }
+    },
+    "card-2021-2-temel-91": {
+      "title": "Kobalamin eksikliği",
+      "subject": "Patoloji",
+      "format_version": 2,
+      "sections": [
+        {
+          "heading": "Doğru cevabın gerekçesi",
+          "points": [
+            "B. Kobalamin — Total gastrektomi intrinsik faktörü ortadan kaldırır; yıllar sonra B12 eksikliği megaloblastik anemi ve subakut kombine dejenerasyon yapabilir."
+          ]
+        },
+        {
+          "heading": "Şık analizi ve ayırıcı bilgiler",
+          "points": [
+            "A. Diğer seçenek — A vitamini eksikliği gece körlüğü/epitelyal değişiklikler yapar.",
+            "B. Arşivdeki doğru seçenek — Kobalamin eksikliği posterior ve lateral kolon tutulumuyla ilişkilidir.",
+            "C. Diğer seçenek — Niasin eksikliği pellagra yapar.",
+            "D. Diğer seçenek — Tiamin eksikliği Wernicke ve beriberi ile ilişkilidir.",
+            "E. Diğer seçenek — Riboflavin eksikliği keiloz ve glossit yapabilir."
+          ]
+        },
+        {
+          "heading": "TUS için kritik noktalar",
+          "points": [
+            "B12 eksikliğinde nörolojik bulgular anemi olmadan da görülebilir."
+          ]
+        }
+      ],
+      "practice": {
+        "question": "B12 eksikliğinde hangi iki metabolit artar?",
+        "answer": "Metilmalonik asit ve homosistein."
+      }
+    },
+    "card-2021-2-temel-92": {
+      "title": "Amiloidoz tipleri",
+      "subject": "Patoloji",
+      "format_version": 2,
+      "sections": [
+        {
+          "heading": "Doğru cevabın gerekçesi",
+          "points": [
+            "D. II, IV ve V — Hemodiyaliz β2-mikroglobulin, herediter ATTR nöropati ve wild-type ATTR senil sistemik amiloidozla ilişkilidir. MM AL, FMF AA yapar."
+          ]
+        },
+        {
+          "heading": "Şık analizi ve ayırıcı bilgiler",
+          "points": [
+            "A. Diğer seçenek — I ve III yanlış; MM AL, FMF AA.",
+            "B. Diğer seçenek — I yanlış olduğundan elenir.",
+            "C. Diğer seçenek — I ve III yanlış.",
+            "D. Arşivdeki doğru seçenek — II, IV ve V doğru eşleşmelerdir.",
+            "E. Diğer seçenek — III yanlış olduğundan elenir."
+          ]
+        },
+        {
+          "heading": "TUS için kritik noktalar",
+          "points": [
+            "AL immünoglobulin hafif zincir; AA kronik inflamasyonda SAA; ATTR transtiretin."
+          ]
+        }
+      ],
+      "practice": {
+        "question": "Uzun süreli diyaliz ilişkili amiloidoz proteini hangisidir?",
+        "answer": "β2-mikroglobulin."
+      }
+    },
+    "card-2021-2-temel-93": {
+      "title": "Akut romatizmal ateş patogenezi",
+      "subject": "Patoloji",
+      "format_version": 2,
+      "sections": [
+        {
+          "heading": "Doğru cevabın gerekçesi",
+          "points": [
+            "C. Moleküler benzeşim — GAS farenjiti sonrası streptokok antijenlerine karşı çapraz reaksiyon veren bağışıklık yanıtı kalp dokusunu etkileyebilir (moleküler taklit)."
+          ]
+        },
+        {
+          "heading": "Şık analizi ve ayırıcı bilgiler",
+          "points": [
+            "A. Diğer seçenek — Santral tolerans kaybı farklı otoimmünite mekanizmasıdır.",
+            "B. Diğer seçenek — HLA-B27 seronegatif spondiloartritle ilişkilidir.",
+            "C. Arşivdeki doğru seçenek — Moleküler benzeşim, streptokok ile konak proteinleri arasındaki çapraz reaksiyonu açıklar.",
+            "D. Diğer seçenek — Periferik tolerans kaybı genel mekanizma, ayırt edici olan moleküler taklittir.",
+            "E. Diğer seçenek — Anerji bozulması genel otoimmünite mekanizmasıdır."
+          ]
+        },
+        {
+          "heading": "TUS için kritik noktalar",
+          "points": [
+            "Romatizmal karditte Aschoff cisimciği ve Anitschkow hücreleri tipik histolojidir."
+          ]
+        }
+      ],
+      "practice": {
+        "question": "Akut romatizmal ateşten sonraki en sık kronik kapak tutulumu hangisidir?",
+        "answer": "Mitral kapak."
+      }
+    },
+    "card-2021-2-temel-94": {
+      "title": "Anaplazi ve diferansiyasyon",
+      "subject": "Patoloji",
+      "format_version": 2,
+      "sections": [
+        {
+          "heading": "Doğru cevabın gerekçesi",
+          "points": [
+            "E. Farklılaşma kaybı — Anaplazi tümör hücrelerinin morfolojik/işlevsel farklılaşma kaybıdır."
+          ]
+        },
+        {
+          "heading": "Şık analizi ve ayırıcı bilgiler",
+          "points": [
+            "A. Diğer seçenek — Fonksiyonel benzerlik iyi diferansiyasyonla uyumludur.",
+            "B. Diğer seçenek — Proliferatif aktivite artabilir ama anaplazinin tanımı değildir.",
+            "C. Diğer seçenek — Metaplazi bir diferansiye hücre tipinin başka tipe dönüşümüdür.",
+            "D. Diğer seçenek — Polarite korunması anaplazinin aksine iyi mimari düzeni gösterir.",
+            "E. Arşivdeki doğru seçenek — Farklılaşma kaybı anaplazinin özüdür."
+          ]
+        },
+        {
+          "heading": "TUS için kritik noktalar",
+          "points": [
+            "Pleomorfizm, hiperkromazi, yüksek çekirdek/sitoplazma oranı, atipik mitoz ve polarite kaybı görülebilir."
+          ]
+        }
+      ],
+      "practice": {
+        "question": "Tümörün diferansiyasyon derecesi ve anatomik yayılımı hangi iki kavramla ifade edilir?",
+        "answer": "Grade (derece) ve stage (evre)."
+      }
+    },
+    "card-2021-2-temel-95": {
+      "title": "Splenomegali ayırıcı tanısı",
+      "subject": "Patoloji",
+      "format_version": 2,
+      "sections": [
+        {
+          "heading": "Doğru cevabın gerekçesi",
+          "points": [
+            "B. Miyelodisplastik sendrom — MDS'de temel bulgu displastik hematopoez ve sitopenidir; belirgin splenomegali diğer seçeneklere göre daha az tipiktir."
+          ]
+        },
+        {
+          "heading": "Şık analizi ve ayırıcı bilgiler",
+          "points": [
+            "A. Diğer seçenek — Siroz portal hipertansiyona bağlı konjestif splenomegali yapabilir.",
+            "B. Arşivdeki doğru seçenek — MDS'de splenomegali olabilir ama tipik başlıca bulgu değildir.",
+            "C. Diğer seçenek — EBV mononükleozda dalak büyüyebilir.",
+            "D. Diğer seçenek — Gaucher'de depo hücreleri hepatosplenomegali oluşturur.",
+            "E. Diğer seçenek — Hairy cell lösemide splenomegali klasik bulgudur."
+          ]
+        },
+        {
+          "heading": "TUS için kritik noktalar",
+          "points": [
+            "Çok büyük dalak hairy cell lösemi, miyelofibroz, KML ve bazı depo hastalıklarında görülür."
+          ]
+        }
+      ],
+      "practice": {
+        "question": "Hairy cell lösemi ile sık ilişkili sürücü mutasyon hangisidir?",
+        "answer": "BRAF V600E."
+      }
+    },
+    "card-2021-2-temel-96": {
+      "title": "Gastrointestinal lenfomalar",
+      "subject": "Patoloji",
+      "format_version": 2,
+      "sections": [
+        {
+          "heading": "Doğru cevabın gerekçesi",
+          "points": [
+            "A. Marjinal zon lenfoma — Seçenekler içinde ekstranodal marjinal zon (MALT) lenfoma gastrointestinal, özellikle mide lokalizasyonuyla klasiktir; DLBCL de GI lenfomada sık görülür."
+          ]
+        },
+        {
+          "heading": "Şık analizi ve ayırıcı bilgiler",
+          "points": [
+            "A. Arşivdeki doğru seçenek — MALT lenfoma GI traktusta, özellikle midede sık görülür.",
+            "B. Diğer seçenek — Mantle hücreli lenfoma multipl lenfomatöz polipozis yapabilir.",
+            "C. Diğer seçenek — Folliküler lenfoma GI'da görülebilir, duodenal tipi bulunur.",
+            "D. Diğer seçenek — Burkitt özellikle pediatrik abdominal kitle ile gelebilir.",
+            "E. Diğer seçenek — Enteropati ilişkili T hücreli lenfoma çölyakla ilişkilidir, daha nadirdir."
+          ]
+        },
+        {
+          "heading": "TUS için kritik noktalar",
+          "points": [
+            "H. pylori ilişkili erken gastrik MALT lenfomada eradikasyon yanıtı olabilir."
+          ]
+        }
+      ],
+      "practice": {
+        "question": "Çölyak hastalığıyla ilişkili agresif intestinal lenfoma hangisidir?",
+        "answer": "Enteropati ilişkili T hücreli lenfoma (EATL)."
+      }
+    },
+    "card-2021-2-temel-97": {
+      "title": "Larenks karsinomları",
+      "subject": "Patoloji",
+      "format_version": 2,
+      "sections": [
+        {
+          "heading": "Doğru cevabın gerekçesi",
+          "points": [
+            "B. Subglottik lokalizasyon en sık yerleşim yeridir. — Larenks kanserlerinin çoğu skuamöz hücrelidir; en sık glottik yerleşim görülür, subglottik tümörler nadirdir."
+          ]
+        },
+        {
+          "heading": "Şık analizi ve ayırıcı bilgiler",
+          "points": [
+            "A. Diğer seçenek — Skuamöz hücreli karsinom en sık histolojik tiptir.",
+            "B. Arşivdeki doğru seçenek — Subglottik bölge en sık yerleşim değildir; glottik daha sıktır.",
+            "C. Diğer seçenek — Tütün ve alkol önemli risk faktörleridir.",
+            "D. Diğer seçenek — İleri erişkin yaşta sıklığı artar.",
+            "E. Diğer seçenek — Akciğer kanserinden daha az sıktır."
+          ]
+        },
+        {
+          "heading": "TUS için kritik noktalar",
+          "points": [
+            "Glottik tümör erken ses kısıklığıyla, supraglottik tümör daha geç/yutma yakınmalarıyla belirti verebilir."
+          ]
+        }
+      ],
+      "practice": {
+        "question": "Glottik kanserin erken klasik belirtisi nedir?",
+        "answer": "Persistan ses kısıklığı."
+      }
+    },
+    "card-2021-2-temel-98": {
+      "title": "Biliyer obstrüksiyon",
+      "subject": "Patoloji",
+      "format_version": 2,
+      "sections": [
+        {
+          "heading": "Doğru cevabın gerekçesi",
+          "points": [
+            "C. Primer biliyer kolanjit — Primer biliyer kolanjit küçük intrahepatik safra kanallarının otoimmün hasarıdır; ekstrahepatik mekanik tıkanıklık değildir."
+          ]
+        },
+        {
+          "heading": "Şık analizi ve ayırıcı bilgiler",
+          "points": [
+            "A. Diğer seçenek — Koledok taşı ekstrahepatik tıkanıklık yapabilir.",
+            "B. Diğer seçenek — Pankreas başı kanseri distal koledoku sıkıştırabilir.",
+            "C. Arşivdeki doğru seçenek — PBC intrahepatik küçük kanal hastalığıdır.",
+            "D. Diğer seçenek — Biliyer atrezi ekstrahepatik kanalları etkileyebilir.",
+            "E. Diğer seçenek — Ampulla Vateri tümörü distal safra akımını engelleyebilir."
+          ]
+        },
+        {
+          "heading": "TUS için kritik noktalar",
+          "points": [
+            "PBC antimitochondrial antikor (AMA); PSC intra/ekstrahepatik büyük kanallarda segmental darlıklar."
+          ]
+        }
+      ],
+      "practice": {
+        "question": "PBC için en karakteristik otoantikor hangisidir?",
+        "answer": "AMA, özellikle AMA-M2."
+      }
+    },
+    "card-2021-2-temel-99": {
+      "title": "Karbamazepin otoindüksiyonu",
+      "subject": "Farmakoloji",
+      "format_version": 2,
+      "sections": [
+        {
+          "heading": "Doğru cevabın gerekçesi",
+          "points": [
+            "B. Karbamazepin — Karbamazepin başta CYP3A4 olmak üzere metabolizan enzimlerin ekspresyonunu artırır; kendi klirensi zamanla yükselir."
+          ]
+        },
+        {
+          "heading": "Şık analizi ve ayırıcı bilgiler",
+          "points": [
+            "A. Diğer seçenek — Fenitoin güçlü indükleyicidir ama klasik otoindüksiyon örneği karbamazepindir.",
+            "B. Arşivdeki doğru seçenek — Karbamazepin kendi metabolizmasını indükler.",
+            "C. Diğer seçenek — Vigabatrin GABA transaminazı irreversibl inhibe eder, otoindüksiyon tipik değildir.",
+            "D. Diğer seçenek — Tiagabin GABA geri alımını inhibe eder.",
+            "E. Diğer seçenek — Gabapentin renal atılır, CYP otoindüksiyonu beklenmez."
+          ]
+        },
+        {
+          "heading": "TUS için kritik noktalar",
+          "points": [
+            "Karbamazepin CYP3A4 substratı/indükleyicisidir; ilaç etkileşimleri önemlidir."
+          ]
+        }
+      ],
+      "practice": {
+        "question": "Karbamazepin kullanımında elektrolit açısından hangi bozukluk izlenebilir?",
+        "answer": "Hiponatremi (SIADH benzeri etki)."
+      }
+    },
+    "card-2021-2-temel-100": {
+      "title": "Muskarinik agonistler",
+      "subject": "Farmakoloji",
+      "format_version": 2,
+      "sections": [
+        {
+          "heading": "Doğru cevabın gerekçesi",
+          "points": [
+            "B. Betanekol — Betanekol asetilkolinesteraza dirençli muskarinik agonisttir; mesane detrüsör ve gastrointestinal düz kas kontraksiyonunu artırır. Arşiv bilgisi indikasyon örneğidir."
+          ]
+        },
+        {
+          "heading": "Şık analizi ve ayırıcı bilgiler",
+          "points": [
+            "A. Diğer seçenek — Metakolin bronş provokasyon testinde kullanılır.",
+            "B. Arşivdeki doğru seçenek — Betanekol nonobstrüktif üriner retansiyonda klasik muskarinik ajandır.",
+            "C. Diğer seçenek — Karbakol oftalmik uygulamalarda miyozis oluşturabilir.",
+            "D. Diğer seçenek — Pilokarpin glokom ve kserostomi için kullanılabilir.",
+            "E. Diğer seçenek — Sevimelin ağız kuruluğunda M3 ağırlıklı agonisttir."
+          ]
+        },
+        {
+          "heading": "TUS için kritik noktalar",
+          "points": [
+            "M3 aktivasyonu düz kas kontraksiyonu ve bez sekresyonunu artırır; mekanik tıkanıklıkta kolinerjik uyarı uygun değildir."
+          ]
+        }
+      ],
+      "practice": {
+        "question": "Bronş hiperreaktivite testinde kullanılan muskarinik agonist hangisidir?",
+        "answer": "Metakolin."
+      }
+    },
+    "card-2021-2-temel-101": {
+      "title": "Esmolol farmakokinetiği",
+      "subject": "Farmakoloji",
+      "format_version": 2,
+      "sections": [
+        {
+          "heading": "Doğru cevabın gerekçesi",
+          "points": [
+            "A. Esmolol — Esmolol eritrosit esterazlarıyla çok hızlı metabolize olan, intravenöz uygulanan kısa etkili beta-1 blokördür; oral kullanılmaz."
+          ]
+        },
+        {
+          "heading": "Şık analizi ve ayırıcı bilgiler",
+          "points": [
+            "A. Arşivdeki doğru seçenek — Esmolol oral kullanım için uygun değildir; çok kısa yarı ömrü vardır.",
+            "B. Diğer seçenek — Penbutolol oral beta blokördür.",
+            "C. Diğer seçenek — Pindolol oral ve parsiyel agonist özelliklidir.",
+            "D. Diğer seçenek — Carvedilol belirgin ilk geçişe rağmen oral kullanılır.",
+            "E. Diğer seçenek — Nebivolol oral beta-1 selektif ajandır."
+          ]
+        },
+        {
+          "heading": "TUS için kritik noktalar",
+          "points": [
+            "Esmolol akut titrasyon için kısa etkilidir; ilaç uygulama kararı klinik izleme bağlıdır."
+          ]
+        }
+      ],
+      "practice": {
+        "question": "Esmololü hızla metabolize eden enzim grubu nedir?",
+        "answer": "Başlıca eritrosit sitozolik esterazları."
+      }
+    },
+    "card-2021-2-temel-102": {
+      "title": "Organofosfatlı zehirlenmede kolinerjik toksidrom",
+      "subject": "Farmakoloji",
+      "format_version": 2,
+      "sections": [
+        {
+          "heading": "Doğru cevabın gerekçesi",
+          "points": [
+            "E. Üriner retansiyon — Asetilkolinesteraz inhibisyonu muskarinik ve nikotinik aşırı aktivite yapar. Mesane kontraksiyonu beklenir, üriner retansiyon klasik değildir."
+          ]
+        },
+        {
+          "heading": "Şık analizi ve ayırıcı bilgiler",
+          "points": [
+            "A. Diğer seçenek — Salivasyon artışı muskarinik bulgudur.",
+            "B. Diğer seçenek — Bradikardi muskarinik bulgu olabilir.",
+            "C. Diğer seçenek — Miyozis muskarinik etkidir.",
+            "D. Diğer seçenek — Bronkospazm ve sekresyon artışı tipiktir.",
+            "E. Arşivdeki doğru seçenek — Üriner retansiyon daha çok antimuskarinik tabloyla ilişkilidir."
+          ]
+        },
+        {
+          "heading": "TUS için kritik noktalar",
+          "points": [
+            "Kolinerjik toksidromda ıslak cilt/sekresyonlar ile antikolinerjik tablodaki kuruluk ayrımda yararlıdır."
+          ]
+        }
+      ],
+      "practice": {
+        "question": "Kolinerjik toksidromda pupiller tipik olarak nasıl görünür?",
+        "answer": "Miyotik; klinik istisnalar olabilir."
+      }
+    },
+    "card-2021-2-temel-103": {
+      "title": "Proton pompa inhibitörü yan etkileri",
+      "subject": "Farmakoloji",
+      "format_version": 2,
+      "sections": [
+        {
+          "heading": "Doğru cevabın gerekçesi",
+          "points": [
+            "E. Hipermagnezemi — Uzun süre PPI kullanımı hipomagnezemi ile ilişkilendirilebilir, hipermagnezemi beklenen yan etki değildir."
+          ]
+        },
+        {
+          "heading": "Şık analizi ve ayırıcı bilgiler",
+          "points": [
+            "A. Diğer seçenek — Akut interstisyel nefrit tanınmış nadir PPI reaksiyonudur.",
+            "B. Diğer seçenek — C. difficile enfeksiyonu riskiyle ilişki gösterilmiştir.",
+            "C. Diğer seçenek — Kalça kırığı riskiyle gözlemsel ilişki vardır.",
+            "D. Diğer seçenek — Uzun süreli kullanım B12 emilimini etkileyebilir.",
+            "E. Arşivdeki doğru seçenek — Hipermagnezemi değil hipomagnezemi bilinen olası etkidir."
+          ]
+        },
+        {
+          "heading": "TUS için kritik noktalar",
+          "points": [
+            "Gözlemsel ilişki nedenselliğe eşit değildir; doğru ilaç endikasyonu önemlidir."
+          ]
+        }
+      ],
+      "practice": {
+        "question": "PPI'ların hedefi paryetal hücrede hangi pompadır?",
+        "answer": "H⁺/K⁺ ATPaz."
+      }
+    },
+    "card-2021-2-temel-104": {
+      "title": "Antidepresanlarda cinsel işlev bozukluğu",
+      "subject": "Farmakoloji",
+      "format_version": 2,
+      "sections": [
+        {
+          "heading": "Doğru cevabın gerekçesi",
+          "points": [
+            "D. Mirtazapin — Mirtazapin alfa-2 antagonistidir; 5-HT2 ve 5-HT3 blokajı nedeniyle serotonerjik geri alım inhibitörlerine kıyasla cinsel yan etki riski genelde daha düşüktür."
+          ]
+        },
+        {
+          "heading": "Şık analizi ve ayırıcı bilgiler",
+          "points": [
+            "A. Diğer seçenek — İmipramin trisikliktir; cinsel ve antikolinerjik yan etkiler görülebilir.",
+            "B. Diğer seçenek — Sitalopram SSRI olup cinsel işlev bozukluğu yapabilir.",
+            "C. Diğer seçenek — Venlafaksin SNRI ve cinsel yan etki riski taşır.",
+            "D. Arşivdeki doğru seçenek — Mirtazapinde risk genellikle daha düşüktür; sıfır değildir.",
+            "E. Diğer seçenek — Fluvoksamin SSRI'dır, cinsel yan etki yapabilir."
+          ]
+        },
+        {
+          "heading": "TUS için kritik noktalar",
+          "points": [
+            "Mirtazapinde H1 antagonizması sedasyon ve kilo artışıyla ilişkilidir."
+          ]
+        }
+      ],
+      "practice": {
+        "question": "Mirtazapin presinaptik hangi reseptörü antagonize eder?",
+        "answer": "Alfa-2 adrenerjik otoreseptör/heteroreseptörler."
+      }
+    },
+    "card-2021-2-temel-105": {
+      "title": "Fluoksetin MAO inhibitörü etkileşimi",
+      "subject": "Farmakoloji",
+      "format_version": 2,
+      "sections": [
+        {
+          "heading": "Doğru cevabın gerekçesi",
+          "points": [
+            "E. Tranilsipromin — Tranilsipromin MAO inhibitörüdür. Fluoksetin ve aktif metabolitinin uzun yarı ömründen dolayı MAOI başlamadan önce 14 gün değil, güncel ürün bilgisine göre en az 5 hafta beklenir. Arşivdeki E anahtarı ajan bakımından korunmuştur."
+          ]
+        },
+        {
+          "heading": "Şık analizi ve ayırıcı bilgiler",
+          "points": [
+            "A. Diğer seçenek — Sertralin SSRI; değişim stratejisi etkileşim ve klinik duruma göre belirlenir.",
+            "B. Diğer seçenek — Venlafaksin SNRI; MAOI değildir.",
+            "C. Diğer seçenek — Maprotilin tetrasiklik antidepresandır; MAOI değildir.",
+            "D. Diğer seçenek — Mirtazapin alfa-2 antagonisti; MAOI değildir.",
+            "E. Arşivdeki doğru seçenek — Tranilsipromin MAOI'dir, serotonerjik etkileşim ciddi risk oluşturur."
+          ]
+        },
+        {
+          "heading": "TUS için kritik noktalar",
+          "points": [
+            "Yön önemlidir: MAOI'den fluoksetine geçişte en az 14 gün, fluoksetinden MAOI'ye geçişte en az 5 hafta. Klinik değişim hekim gözetimindedir."
+          ]
+        }
+      ],
+      "practice": {
+        "question": "Fluoksetinin uzun bekleme süresine katkıda bulunan aktif metaboliti hangisidir?",
+        "answer": "Norfluoksetin."
+      },
+      "sources": [
+        "DailyMed fluoxetine prescribing information, 2.9: https://www.dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=6f4e4e9f-9ded-452f-b3ef-ab6aa9c72952"
+      ]
+    },
+    "card-2021-2-temel-106": {
+      "title": "Antikolinerjik toksidrom",
+      "subject": "Farmakoloji",
+      "format_version": 2,
+      "sections": [
+        {
+          "heading": "Doğru cevabın gerekçesi",
+          "points": [
+            "E. Antikolinerjik — Kuru cilt/mukoza, midriyazis, taşikardi, mesane boşalım bozukluğu antimuskarinik sendromu düşündürür; bu eğitim senaryosu acil klinik değerlendirme gerektirir."
+          ]
+        },
+        {
+          "heading": "Şık analizi ve ayırıcı bilgiler",
+          "points": [
+            "A. Diğer seçenek — Benzodiazepin toksidromunda sedasyon ön plandadır.",
+            "B. Diğer seçenek — Opioid toksidromunda bilinç ve solunum baskılanması tipiktir.",
+            "C. Diğer seçenek — SSRI ilişkili serotonin sendromunda hiperrefleksi ve klonus görülebilir.",
+            "D. Diğer seçenek — Sempatomimetik tabloda terleme, taşikardi ve midriyazis olabilir; kuruluk ayrımda yardımcıdır.",
+            "E. Arşivdeki doğru seçenek — Antikolinerjik toksidromda sekresyon azalması ve mesane boşalım bozukluğu beklenir."
+          ]
+        },
+        {
+          "heading": "TUS için kritik noktalar",
+          "points": [
+            "Antikolinerjik ve sempatomimetik toksidromda benzer otonom bulgular olabilir; cilt nemi ayırıcıdır."
+          ]
+        }
+      ],
+      "practice": {
+        "question": "Antikolinerjik sendromda kuruluğa karşı sempatomimetik sendromda tipik cilt bulgusu nedir?",
+        "answer": "Terleme."
+      }
+    },
+    "card-2021-2-temel-107": {
+      "title": "Omalizumab",
+      "subject": "Farmakoloji",
+      "format_version": 2,
+      "sections": [
+        {
+          "heading": "Doğru cevabın gerekçesi",
+          "points": [
+            "C. Omalizumab — Omalizumab serbest IgE'yi bağlayan monoklonal antikordur; seçilmiş ağır alerjik astım ve kronik spontan ürtiker tedavisinde kullanılabilir."
+          ]
+        },
+        {
+          "heading": "Şık analizi ve ayırıcı bilgiler",
+          "points": [
+            "A. Diğer seçenek — Etanersept TNF reseptör füzyon proteinidir.",
+            "B. Diğer seçenek — İnfliksimab anti-TNF antikorudur.",
+            "C. Arşivdeki doğru seçenek — Omalizumab anti-IgE'dir.",
+            "D. Diğer seçenek — Ustekinumab IL-12/23 p40 hedefler.",
+            "E. Diğer seçenek — Alefasept CD2 ile ilişkili T hücre modülatörüdür."
+          ]
+        },
+        {
+          "heading": "TUS için kritik noktalar",
+          "points": [
+            "Anti-IgE: omalizumab; anti-IL5: mepolizumab; anti-IL5R: benralizumab."
+          ]
+        }
+      ],
+      "practice": {
+        "question": "Omalizumab hangi immünoglobulinin serbest fraksiyonunu hedefler?",
+        "answer": "IgE."
+      }
+    },
+    "card-2021-2-temel-108": {
+      "title": "Parenteral analjezikler",
+      "subject": "Farmakoloji",
+      "format_version": 2,
+      "sections": [
+        {
+          "heading": "Doğru cevabın gerekçesi",
+          "points": [
+            "D. I ve II — Ketorolak ve parasetamolün parenteral formları bulunur; selekoksib klasik oral COX-2 inhibitörüdür."
+          ]
+        },
+        {
+          "heading": "Şık analizi ve ayırıcı bilgiler",
+          "points": [
+            "A. Diğer seçenek — Ketorolak doğru ama parasetamol de vardır.",
+            "B. Diğer seçenek — Parasetamol doğru ama ketorolak da vardır.",
+            "C. Diğer seçenek — Selekoksib rutin parenteral değildir.",
+            "D. Arşivdeki doğru seçenek — I ve II doğru eşleşmedir.",
+            "E. Diğer seçenek — III yanlış olduğundan elenir."
+          ]
+        },
+        {
+          "heading": "TUS için kritik noktalar",
+          "points": [
+            "Parecoxib parenteral COX-2 inhibitörü ön ilacıdır; selekoksib ile karıştırma."
+          ]
+        }
+      ],
+      "practice": {
+        "question": "Parenteral COX-2 inhibitörü olarak kullanılan valdekoksib ön ilacı nedir?",
+        "answer": "Parecoxib."
+      }
+    },
+    "card-2021-2-temel-109": {
+      "title": "Dislipidemi ilaçları",
+      "subject": "Farmakoloji",
+      "format_version": 2,
+      "sections": [
+        {
+          "heading": "Doğru cevabın gerekçesi",
+          "points": [
+            "E. Omega-3 yağ asiti esterleri – Trigliserid düzeylerinde artma — Omega-3 yağ asitlerinin temel lipid etkisi trigliseridi düşürmektir; artış doğru eşleşme değildir."
+          ]
+        },
+        {
+          "heading": "Şık analizi ve ayırıcı bilgiler",
+          "points": [
+            "A. Diğer seçenek — Fibratlar PPAR-alfa ile trigliseridi düşürür.",
+            "B. Diğer seçenek — Kolestipol safra asidi bağlayarak LDL'yi düşürür, TG'yi artırabilir.",
+            "C. Diğer seçenek — Niasin HDL'yi artırabilir; rutin klinik kullanım yararı/riski farklıdır.",
+            "D. Diğer seçenek — PCSK9 inhibitörleri LDL reseptör yıkımını azaltarak LDL'yi düşürür.",
+            "E. Arşivdeki doğru seçenek — Omega-3 yağ asitleri TG'yi düşürür; yanlış eşleştirme budur."
+          ]
+        },
+        {
+          "heading": "TUS için kritik noktalar",
+          "points": [
+            "Lipid laboratuvar etkisi ile klinik sonuç yararı aynı şey değildir."
+          ]
+        }
+      ],
+      "practice": {
+        "question": "Statinlerin başlıca moleküler hedefi hangisidir?",
+        "answer": "HMG-CoA redüktaz."
+      }
+    },
+    "card-2021-2-temel-110": {
+      "title": "Makrolidler ve QT",
+      "subject": "Farmakoloji",
+      "format_version": 2,
+      "sections": [
+        {
+          "heading": "Doğru cevabın gerekçesi",
+          "points": [
+            "B. Azitromisin — Azitromisin QT uzaması ve torsades riskiyle ilişkilidir; özellikle predispozan faktörler varsa önemlidir."
+          ]
+        },
+        {
+          "heading": "Şık analizi ve ayırıcı bilgiler",
+          "points": [
+            "A. Diğer seçenek — Ampisilin temel QT uzatan antibiyotiklerden değildir.",
+            "B. Arşivdeki doğru seçenek — Azitromisin makroliddir ve QT uzatabilir.",
+            "C. Diğer seçenek — Seftriaksonun klasik belirgin QT etkisi yoktur.",
+            "D. Diğer seçenek — Doksisiklin klasik QT uzatan antibiyotiklerden değildir.",
+            "E. Diğer seçenek — Amikasin nefro/ototoksisiteyle ilişkilidir."
+          ]
+        },
+        {
+          "heading": "TUS için kritik noktalar",
+          "points": [
+            "Makrolid ile bazı florokinolonlarda QT riski; elektrolit bozukluğu ve diğer QT uzatan ajanlar riski artırır."
+          ]
+        }
+      ],
+      "practice": {
+        "question": "Torsades de pointes hangi EKG özelliğine eşlik eden polimorfik VT'dir?",
+        "answer": "Uzamış QT aralığı."
+      }
+    },
+    "card-2021-2-temel-111": {
+      "title": "Parenteral antikoagülanlar",
+      "subject": "Farmakoloji",
+      "format_version": 2,
+      "sections": [
+        {
+          "heading": "Doğru cevabın gerekçesi",
+          "points": [
+            "A. Argatroban — Argatroban intravenöz direkt trombin inhibitörüdür; heparin ilişkili trombositopenide kullanılabilir."
+          ]
+        },
+        {
+          "heading": "Şık analizi ve ayırıcı bilgiler",
+          "points": [
+            "A. Arşivdeki doğru seçenek — Argatroban IV direkt trombin inhibitörüdür.",
+            "B. Diğer seçenek — Dabigatran oral direkt trombin inhibitörüdür.",
+            "C. Diğer seçenek — Tikagrelor oral P2Y12 antiplatelet ajandır.",
+            "D. Diğer seçenek — Edoksaban oral direkt Xa inhibitörüdür.",
+            "E. Diğer seçenek — Vorapaksar oral PAR-1 antiplatelet ajandır."
+          ]
+        },
+        {
+          "heading": "TUS için kritik noktalar",
+          "points": [
+            "Antikoagülanlar koagülasyon faktörlerini; antiplateletler trombosit aktivasyonunu hedefler."
+          ]
+        }
+      ],
+      "practice": {
+        "question": "Fondaparinuks hangi koagülasyon faktörünü antitrombin üzerinden inhibe eder?",
+        "answer": "Faktör Xa."
+      }
+    },
+    "card-2021-2-temel-112": {
+      "title": "Leishmaniasis ilaçları",
+      "subject": "Farmakoloji",
+      "format_version": 2,
+      "sections": [
+        {
+          "heading": "Doğru cevabın gerekçesi",
+          "points": [
+            "E. Dapson — Dapson klasik leishmaniasis tedavisi değildir; kullanılan ajan tür, coğrafya, klinik form ve duyarlılığa göre değişir."
+          ]
+        },
+        {
+          "heading": "Şık analizi ve ayırıcı bilgiler",
+          "points": [
+            "A. Diğer seçenek — Sodyum stiboglukonat pentavalan antimon bileşiğidir.",
+            "B. Diğer seçenek — Meglumin antimonat pentavalan antimon bileşiğidir.",
+            "C. Diğer seçenek — Amfoterisin B, özellikle liposomal form, bazı leishmaniasis türlerinde kullanılır.",
+            "D. Diğer seçenek — Miltefosin bazı kutanöz/viseral türlerde oral seçenektir.",
+            "E. Arşivdeki doğru seçenek — Dapson daha çok lepra gibi hastalıkların tedavisinde kullanılan sülfon türevidir."
+          ]
+        },
+        {
+          "heading": "TUS için kritik noktalar",
+          "points": [
+            "Viseral leishmaniasis: ateş, splenomegali, pansitopeni; tanı/tür tedavi seçimini etkiler."
+          ]
+        }
+      ],
+      "practice": {
+        "question": "Leishmania'nın memeli makrofajındaki formu hangisidir?",
+        "answer": "Amastigot."
+      }
+    },
+    "card-2021-2-temel-113": {
+      "title": "HIV antiviral sınıfları",
+      "subject": "Farmakoloji",
+      "format_version": 2,
+      "sections": [
+        {
+          "heading": "Doğru cevabın gerekçesi",
+          "points": [
+            "C. Nelfinavir — Nelfinavir HIV proteazını inhibe eder, viral poliproteinlerin olgunlaşmasını bozar."
+          ]
+        },
+        {
+          "heading": "Şık analizi ve ayırıcı bilgiler",
+          "points": [
+            "A. Diğer seçenek — Entekavir HBV polimeraz/revers transkriptaz inhibitörü nükleozid analoğudur.",
+            "B. Diğer seçenek — Tenofovir nükleotid analog revers transkriptaz inhibitörüdür.",
+            "C. Arşivdeki doğru seçenek — Nelfinavir proteaz inhibitörüdür.",
+            "D. Diğer seçenek — Elvitegravir integraz inhibitörüdür.",
+            "E. Diğer seçenek — Nevirapin nonnükleozid revers transkriptaz inhibitörüdür."
+          ]
+        },
+        {
+          "heading": "TUS için kritik noktalar",
+          "points": [
+            "-navir son eki proteaz inhibitörlerinde sık; -gravir integraz inhibitörleri."
+          ]
+        }
+      ],
+      "practice": {
+        "question": "Elvitegravir HIV replikasyonunun hangi basamağını engeller?",
+        "answer": "Viral DNA'nın konak genomuna integrazla katılmasını."
+      }
+    },
+    "card-2021-2-temel-114": {
+      "title": "Sıtma kemoprofilaksisi",
+      "subject": "Farmakoloji",
+      "format_version": 2,
+      "sections": [
+        {
+          "heading": "Doğru cevabın gerekçesi",
+          "points": [
+            "A. Doksisiklin — Doksisiklin klorokin dirençli bölgelerde kullanılabilen kemoprofilaksi seçeneklerinden biridir; gerçek seçim destinasyon ve bireysel duruma göre yapılır."
+          ]
+        },
+        {
+          "heading": "Şık analizi ve ayırıcı bilgiler",
+          "points": [
+            "A. Arşivdeki doğru seçenek — Doksisiklin uygun profilaksi seçeneklerinden biridir.",
+            "B. Diğer seçenek — Amikasin aminoglikoziddir, sıtma profilaksisi için kullanılmaz.",
+            "C. Diğer seçenek — Metronidazol anaerop ve bazı protozoonlara etkili; sıtma profilaksisi değildir.",
+            "D. Diğer seçenek — Eritromisin klasik sıtma profilaksisi değildir.",
+            "E. Diğer seçenek — Albendazol helmint tedavisinde kullanılır."
+          ]
+        },
+        {
+          "heading": "TUS için kritik noktalar",
+          "points": [
+            "Atovakuon-proguanil ve meflokin de bazı bölgelerde seçenek olabilir; güncel seyahat rehberi ve kontrendikasyonlara bakılır."
+          ]
+        }
+      ],
+      "practice": {
+        "question": "P. vivax ve P. ovale'nin karaciğer hipnozoitlerine yönelik tedavi öncesi hangi enzim değerlendirilir?",
+        "answer": "G6PD."
+      }
+    },
+    "card-2021-2-temel-115": {
+      "title": "Antrasiklin kardiyotoksisitesi",
+      "subject": "Farmakoloji",
+      "format_version": 2,
+      "sections": [
+        {
+          "heading": "Doğru cevabın gerekçesi",
+          "points": [
+            "B. Epirubisin — Epirubisin antrasiklindir; kümülatif dozla ilişkili miyokard hasarı ve dilate kardiyomiyopati yapabilir."
+          ]
+        },
+        {
+          "heading": "Şık analizi ve ayırıcı bilgiler",
+          "points": [
+            "A. Diğer seçenek — Paklitaksel mikrotübül stabilizatörüdür, klasik kümülatif kardiyomiyopati antrasiklin kadar belirgin değildir.",
+            "B. Arşivdeki doğru seçenek — Epirubisin antrasiklin kardiyotoksisitesiyle ilişkilidir.",
+            "C. Diğer seçenek — Etoposid topoizomeraz II inhibitörüdür; miyelosüpresyon ve sekonder lösemi riski önemlidir.",
+            "D. Diğer seçenek — İrinotekan topoizomeraz I inhibitörüdür; diyare/nötropeni tipiktir.",
+            "E. Diğer seçenek — Eribulin mikrotübül dinamiği inhibitörüdür; nöropati/myelosüpresyon görülebilir."
+          ]
+        },
+        {
+          "heading": "TUS için kritik noktalar",
+          "points": [
+            "Antrasiklinlerde kalp fonksiyonunun izlenmesi gerekir; topoizomeraz IIβ ve oksidatif hasar rol oynar."
+          ]
+        }
+      ],
+      "practice": {
+        "question": "Antrasiklin kardiyotoksisitesinin azaltılmasında seçilmiş hastalarda kullanılan ajan hangisidir?",
+        "answer": "Deksrazoksan."
+      }
+    },
+    "card-2021-2-temel-116": {
+      "title": "Finasterid",
+      "subject": "Farmakoloji",
+      "format_version": 2,
+      "sections": [
+        {
+          "heading": "Doğru cevabın gerekçesi",
+          "points": [
+            "D. I ve II — Finasterid tip II 5-alfa redüktazı inhibe ederek DHT düzeyini azaltır; BPH ve erkek tipi saç dökülmesinde kullanılır."
+          ]
+        },
+        {
+          "heading": "Şık analizi ve ayırıcı bilgiler",
+          "points": [
+            "A. Diğer seçenek — I doğru fakat II de doğrudur.",
+            "B. Diğer seçenek — II doğru fakat I de doğrudur.",
+            "C. Diğer seçenek — III yanlış; doğrudan androjen reseptör antagonisti değildir.",
+            "D. Arşivdeki doğru seçenek — I ve II doğru kombinasyondur.",
+            "E. Diğer seçenek — III yanlış olduğundan elenir."
+          ]
+        },
+        {
+          "heading": "TUS için kritik noktalar",
+          "points": [
+            "Dutasterid tip I ve II 5-alfa redüktazı inhibe eder; finasterid ağırlıkla tip II."
+          ]
+        }
+      ],
+      "practice": {
+        "question": "Doğrudan androjen reseptör antagonizması yapan nonsteroidal antiandrojen örneği nedir?",
+        "answer": "Flutamid."
+      }
+    },
+    "card-2021-2-temel-117": {
+      "title": "Tiazolidindion yan etkileri",
+      "subject": "Farmakoloji",
+      "format_version": 2,
+      "sections": [
+        {
+          "heading": "Doğru cevabın gerekçesi",
+          "points": [
+            "A. Rosiglitazon — Rosiglitazon PPAR-gama agonistidir; sıvı retansiyonu, kilo artışı, kalp yetmezliği alevlenmesi ve kırık riski ile ilişkilidir."
+          ]
+        },
+        {
+          "heading": "Şık analizi ve ayırıcı bilgiler",
+          "points": [
+            "A. Arşivdeki doğru seçenek — Rosiglitazon bu yan etki kombinasyonunu açıklayan tiazolidindiondur.",
+            "B. Diğer seçenek — Sitagliptin DPP-4 inhibitörüdür; kilo açısından genelde nötrdür.",
+            "C. Diğer seçenek — Eksenatid GLP-1 agonisti olup kilo azalması ve gastrointestinal etkiler yapabilir.",
+            "D. Diğer seçenek — Akarboz alfa glukozidaz inhibitörüdür; gaz ve diyare yapabilir.",
+            "E. Diğer seçenek — Metformin gastrointestinal yan etkiler ve laktik asidoz açısından özel risklerle ilişkilidir."
+          ]
+        },
+        {
+          "heading": "TUS için kritik noktalar",
+          "points": [
+            "Tiazolidindionlar insülin duyarlılığını artırır; semptomatik kalp yetmezliğinde klinik kısıtlamalar vardır."
+          ]
+        }
+      ],
+      "practice": {
+        "question": "Tiazolidindionların nükleer reseptör hedefi hangisidir?",
+        "answer": "PPAR-gama."
+      }
+    },
+    "card-2021-2-temel-118": {
+      "title": "Fomepizol etki mekanizması",
+      "subject": "Farmakoloji",
+      "format_version": 2,
+      "sections": [
+        {
+          "heading": "Doğru cevabın gerekçesi",
+          "points": [
+            "A. Alkol dehidrogenaz — Metanolün toksik metabolitlere dönüşmesinin ilk basamağını katalizleyen alkol dehidrogenazı fomepizol inhibe eder. Zehirlenme acil tıbbi değerlendirme gerektirir."
+          ]
+        },
+        {
+          "heading": "Şık analizi ve ayırıcı bilgiler",
+          "points": [
+            "A. Arşivdeki doğru seçenek — Alkol dehidrogenaz fomepizolün hedefidir.",
+            "B. Diğer seçenek — Aldehit dehidrogenaz sonraki oksidasyon basamaklarında rol oynar, hedef değildir.",
+            "C. Diğer seçenek — DOPA dekarboksilaz katekolamin sentez yolundadır.",
+            "D. Diğer seçenek — Mikrozomal etanol oksidasyon sistemi farklı bir metabolik yoldur.",
+            "E. Diğer seçenek — Monoamin oksidaz monoamin nörotransmitterleri yıkar."
+          ]
+        },
+        {
+          "heading": "TUS için kritik noktalar",
+          "points": [
+            "Fomepizol toksik metabolit oluşumunu engelleyen antidottur; klinik yönetim profesyonel değerlendirme gerektirir."
+          ]
+        }
+      ],
+      "practice": {
+        "question": "Fomepizolün etilen glikol zehirlenmesindeki ortak enzim hedefi nedir?",
+        "answer": "Alkol dehidrogenaz."
+      }
+    },
+    "card-2021-2-temel-119": {
+      "title": "Portal hipertansiyonda beta blokörler",
+      "subject": "Farmakoloji",
+      "format_version": 2,
+      "sections": [
+        {
+          "heading": "Doğru cevabın gerekçesi",
+          "points": [
+            "A. Propranolol — Nonselektif propranolol beta-1 blokajıyla kalp debisini ve beta-2 blokajıyla splanknik akımı azaltarak portal basıncı düşürebilir."
+          ]
+        },
+        {
+          "heading": "Şık analizi ve ayırıcı bilgiler",
+          "points": [
+            "A. Arşivdeki doğru seçenek — Propranolol nonselektif beta blokör olup uygun siroz hastalarında varis kanaması profilaksisinde kullanılır.",
+            "B. Diğer seçenek — Bosentan endotelin reseptör antagonistidir, pulmoner arteriyel hipertansiyonla ilişkilidir.",
+            "C. Diğer seçenek — Sildenafil PDE5 inhibitörüdür; varis profilaksisinin klasik ajanı değildir.",
+            "D. Diğer seçenek — Enalapril ACE inhibitörüdür; sirozda hemodinamik risk nedeniyle rutin varis profilaksisi değildir.",
+            "E. Diğer seçenek — Kandesartan ARB'dir; klasik varis profilaksisi değildir."
+          ]
+        },
+        {
+          "heading": "TUS için kritik noktalar",
+          "points": [
+            "Nonselektif beta blokörler propranolol, nadolol ve carvedilol; seçimi hemodinamiye bağlıdır."
+          ]
+        }
+      ],
+      "practice": {
+        "question": "Portal hipertansiyonda alfa-1 blokajı da olan nonselektif beta blokör hangisidir?",
+        "answer": "Carvedilol."
+      }
+    },
+    "card-2021-2-temel-120": {
+      "title": "Psöriazis topikal tedavisi",
+      "subject": "Farmakoloji",
+      "format_version": 2,
+      "sections": [
+        {
+          "heading": "Doğru cevabın gerekçesi",
+          "points": [
+            "D. İmikuimod — İmikuimod TLR7 agonisti ile lokal immün aktivasyon oluşturur; psöriazis topikal tedavisinde standart yeri yoktur ve alevlenme yapabilir."
+          ]
+        },
+        {
+          "heading": "Şık analizi ve ayırıcı bilgiler",
+          "points": [
+            "A. Diğer seçenek — Kalsitriol vitamin D analoğu olarak keratinosit farklılaşmasını düzenler.",
+            "B. Diğer seçenek — Topikal kortikosteroid sınıfı psöriaziste kullanılabilir; preparat gücü ve bölge önemlidir.",
+            "C. Diğer seçenek — Tazaroten topikal retinoiddir.",
+            "D. Arşivdeki doğru seçenek — İmikuimod immün yanıt modülatörüdür, standart psöriazis tedavisi değildir.",
+            "E. Diğer seçenek — Kalsipotrien vitamin D analoğudur."
+          ]
+        },
+        {
+          "heading": "TUS için kritik noktalar",
+          "points": [
+            "Topikal seçenekler kortikosteroidler, vitamin D analogları ve retinoidlerdir; immün aktivatörleri karıştırma."
+          ]
+        }
+      ],
+      "practice": {
+        "question": "Kalsipotrien keratinositlerde hangi nükleer reseptör üzerinden etki gösterir?",
+        "answer": "Vitamin D reseptörü (VDR)."
+      }
     }
   },
   "links": {
@@ -1650,6 +4032,78 @@
     "2021-2-temel-45": "card-2021-2-temel-45",
     "2021-2-temel-46": "card-2021-2-temel-46",
     "2021-2-temel-47": "card-2021-2-temel-47",
-    "2021-2-temel-48": "card-2021-2-temel-48"
+    "2021-2-temel-48": "card-2021-2-temel-48",
+    "2021-2-temel-49": "card-2021-2-temel-49",
+    "2021-2-temel-50": "card-2021-2-temel-50",
+    "2021-2-temel-51": "card-2021-2-temel-51",
+    "2021-2-temel-52": "card-2021-2-temel-52",
+    "2021-2-temel-53": "card-2021-2-temel-53",
+    "2021-2-temel-54": "card-2021-2-temel-54",
+    "2021-2-temel-55": "card-2021-2-temel-55",
+    "2021-2-temel-56": "card-2021-2-temel-56",
+    "2021-2-temel-57": "card-2021-2-temel-57",
+    "2021-2-temel-58": "card-2021-2-temel-58",
+    "2021-2-temel-59": "card-2021-2-temel-59",
+    "2021-2-temel-60": "card-2021-2-temel-60",
+    "2021-2-temel-61": "card-2021-2-temel-61",
+    "2021-2-temel-62": "card-2021-2-temel-62",
+    "2021-2-temel-63": "card-2021-2-temel-63",
+    "2021-2-temel-64": "card-2021-2-temel-64",
+    "2021-2-temel-65": "card-2021-2-temel-65",
+    "2021-2-temel-66": "card-2021-2-temel-66",
+    "2021-2-temel-67": "card-2021-2-temel-67",
+    "2021-2-temel-68": "card-2021-2-temel-68",
+    "2021-2-temel-69": "card-2021-2-temel-69",
+    "2021-2-temel-70": "card-2021-2-temel-70",
+    "2021-2-temel-71": "card-2021-2-temel-71",
+    "2021-2-temel-72": "card-2021-2-temel-72",
+    "2021-2-temel-73": "card-2021-2-temel-73",
+    "2021-2-temel-74": "card-2021-2-temel-74",
+    "2021-2-temel-75": "card-2021-2-temel-75",
+    "2021-2-temel-76": "card-2021-2-temel-76",
+    "2021-2-temel-77": "card-2021-2-temel-77",
+    "2021-2-temel-78": "card-2021-2-temel-78",
+    "2021-2-temel-79": "card-2021-2-temel-79",
+    "2021-2-temel-80": "card-2021-2-temel-80",
+    "2021-2-temel-81": "card-2021-2-temel-81",
+    "2021-2-temel-82": "card-2021-2-temel-82",
+    "2021-2-temel-83": "card-2021-2-temel-83",
+    "2021-2-temel-84": "card-2021-2-temel-84",
+    "2021-2-temel-85": "card-2021-2-temel-85",
+    "2021-2-temel-86": "card-2021-2-temel-86",
+    "2021-2-temel-87": "card-2021-2-temel-87",
+    "2021-2-temel-88": "card-2021-2-temel-88",
+    "2021-2-temel-89": "card-2021-2-temel-89",
+    "2021-2-temel-90": "card-2021-2-temel-90",
+    "2021-2-temel-91": "card-2021-2-temel-91",
+    "2021-2-temel-92": "card-2021-2-temel-92",
+    "2021-2-temel-93": "card-2021-2-temel-93",
+    "2021-2-temel-94": "card-2021-2-temel-94",
+    "2021-2-temel-95": "card-2021-2-temel-95",
+    "2021-2-temel-96": "card-2021-2-temel-96",
+    "2021-2-temel-97": "card-2021-2-temel-97",
+    "2021-2-temel-98": "card-2021-2-temel-98",
+    "2021-2-temel-99": "card-2021-2-temel-99",
+    "2021-2-temel-100": "card-2021-2-temel-100",
+    "2021-2-temel-101": "card-2021-2-temel-101",
+    "2021-2-temel-102": "card-2021-2-temel-102",
+    "2021-2-temel-103": "card-2021-2-temel-103",
+    "2021-2-temel-104": "card-2021-2-temel-104",
+    "2021-2-temel-105": "card-2021-2-temel-105",
+    "2021-2-temel-106": "card-2021-2-temel-106",
+    "2021-2-temel-107": "card-2021-2-temel-107",
+    "2021-2-temel-108": "card-2021-2-temel-108",
+    "2021-2-temel-109": "card-2021-2-temel-109",
+    "2021-2-temel-110": "card-2021-2-temel-110",
+    "2021-2-temel-111": "card-2021-2-temel-111",
+    "2021-2-temel-112": "card-2021-2-temel-112",
+    "2021-2-temel-113": "card-2021-2-temel-113",
+    "2021-2-temel-114": "card-2021-2-temel-114",
+    "2021-2-temel-115": "card-2021-2-temel-115",
+    "2021-2-temel-116": "card-2021-2-temel-116",
+    "2021-2-temel-117": "card-2021-2-temel-117",
+    "2021-2-temel-118": "card-2021-2-temel-118",
+    "2021-2-temel-119": "card-2021-2-temel-119",
+    "2021-2-temel-120": "card-2021-2-temel-120"
   }
 }
