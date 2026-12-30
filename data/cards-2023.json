@@ -5,6 +5,12 @@
       "subject": "Dahiliye",
       "sections": [
         {
+          "heading": "Doğru cevabın gerekçesi",
+          "points": [
+            "D. P. aeruginosa klasik artmış risk etkeni değil"
+          ]
+        },
+        {
           "heading": "Temel bilgiler",
           "points": [
             "NADPH oksidaz kusuru fagositlerin oksidatif patlamasını bozar."
@@ -26,12 +32,23 @@
             "DHR akım sitometrisi tanıda kullanılır."
           ]
         }
-      ]
+      ],
+      "practice": {
+        "question": "Kronik granülomatöz hastalıkta fagosit oksidatif patlamasını değerlendiren akım sitometri testi nedir?",
+        "answer": "Dihidrorodamin (DHR) testi."
+      },
+      "format_version": 2
     },
     "card-2023-1-klinik-10": {
       "title": "Akut göğüs ağrısı",
       "subject": "Dahiliye",
       "sections": [
+        {
+          "heading": "Doğru cevabın gerekçesi",
+          "points": [
+            "C. Triküspit yetmezliği tipik akut ağrı nedeni değil"
+          ]
+        },
         {
           "heading": "Temel bilgiler",
           "points": [
@@ -54,12 +71,23 @@
             "Perikardit ağrısı öne eğilmekle azalabilir."
           ]
         }
-      ]
+      ],
+      "practice": {
+        "question": "Akut perikarditte göğüs ağrısı hangi pozisyonda tipik olarak azalır?",
+        "answer": "Oturup öne eğilmekle."
+      },
+      "format_version": 2
     },
     "card-2023-1-klinik-17": {
       "title": "Hipokalsemi",
       "subject": "Dahiliye",
       "sections": [
+        {
+          "heading": "Doğru cevabın gerekçesi",
+          "points": [
+            "E. Süt-alkali sendromu hiperkalsemi yapar"
+          ]
+        },
         {
           "heading": "Temel bilgiler",
           "points": [
@@ -82,12 +110,23 @@
             "Süt-alkali sendromu hiperkalsemi, alkaloz ve böbrek hasarıyla ilişkilidir."
           ]
         }
-      ]
+      ],
+      "practice": {
+        "question": "Süt-alkali sendromunun klasik üçlüsü nedir?",
+        "answer": "Hiperkalsemi, metabolik alkaloz ve böbrek fonksiyon bozukluğu."
+      },
+      "format_version": 2
     },
     "card-2023-1-klinik-21": {
       "title": "Onkojen enfeksiyonlar",
       "subject": "Dahiliye",
       "sections": [
+        {
+          "heading": "Doğru cevabın gerekçesi",
+          "points": [
+            "C. HHV8: Kaposi, serviks değil"
+          ]
+        },
         {
           "heading": "Temel bilgiler",
           "points": [
@@ -110,12 +149,23 @@
             "Serviks kanseri yüksek riskli HPV ile ilişkilidir."
           ]
         }
-      ]
+      ],
+      "practice": {
+        "question": "HHV-8 ile güçlü ilişkili vasküler tümör hangisidir?",
+        "answer": "Kaposi sarkomu."
+      },
+      "format_version": 2
     },
     "card-2023-1-klinik-30": {
       "title": "Seboreik dermatit",
       "subject": "Dahiliye",
       "sections": [
+        {
+          "heading": "Doğru cevabın gerekçesi",
+          "points": [
+            "C. Klindamisin standart tedavi değil"
+          ]
+        },
         {
           "heading": "Temel bilgiler",
           "points": [
@@ -138,12 +188,23 @@
             "Yüzde uzun süre güçlü steroid kullanımından kaçınılır."
           ]
         }
-      ]
+      ],
+      "practice": {
+        "question": "Seboreik dermatitle ilişkili lipofilik maya cinsi hangisidir?",
+        "answer": "Malassezia."
+      },
+      "format_version": 2
     },
     "card-2023-1-klinik-38": {
       "title": "Epidemiyolojik terimler",
       "subject": "Dahiliye",
       "sections": [
+        {
+          "heading": "Doğru cevabın gerekçesi",
+          "points": [
+            "B. Endemi sürekli varlık"
+          ]
+        },
         {
           "heading": "Temel bilgiler",
           "points": [
@@ -166,12 +227,23 @@
             "Endemi hastalığın hafif olduğu anlamına gelmez."
           ]
         }
-      ]
+      ],
+      "practice": {
+        "question": "Beklenen düzeyin üzerinde belirli bir toplum ve zamanda görülen olgu artışı hangi terimle tanımlanır?",
+        "answer": "Epidemi (salgın)."
+      },
+      "format_version": 2
     },
     "card-2023-1-klinik-41": {
       "title": "İyot-131",
       "subject": "Dahiliye",
       "sections": [
+        {
+          "heading": "Doğru cevabın gerekçesi",
+          "points": [
+            "B. I-131 beta ve gama"
+          ]
+        },
         {
           "heading": "Temel bilgiler",
           "points": [
@@ -194,12 +266,23 @@
             "I-123 daha çok tanısal tiroid görüntülemede kullanılır."
           ]
         }
-      ]
+      ],
+      "practice": {
+        "question": "I-131 tiroid hücrelerinde hangi taşıyıcı üzerinden tutulur?",
+        "answer": "Sodyum-iyodür simporteri (NIS)."
+      },
+      "format_version": 2
     },
     "card-2023-1-klinik-47": {
       "title": "Kızlarda puberte",
       "subject": "Pediatri",
       "sections": [
+        {
+          "heading": "Doğru cevabın gerekçesi",
+          "points": [
+            "C. Telarş-pubarş-menarş tipik"
+          ]
+        },
         {
           "heading": "Temel bilgiler",
           "points": [
@@ -222,12 +305,23 @@
             "Telarş meme gelişimi, pubarş pubik kıllanmadır."
           ]
         }
-      ]
+      ],
+      "practice": {
+        "question": "Kızlarda menarş genellikle ilk meme gelişiminden yaklaşık ne kadar sonra görülür?",
+        "answer": "Yaklaşık 2–3 yıl sonra; bireysel değişkenlik vardır."
+      },
+      "format_version": 2
     },
     "card-2023-1-klinik-55": {
       "title": "Çocukluk bronşiektazisi",
       "subject": "Pediatri",
       "sections": [
+        {
+          "heading": "Doğru cevabın gerekçesi",
+          "points": [
+            "E. Poland sendromu klasik neden değil"
+          ]
+        },
         {
           "heading": "Temel bilgiler",
           "points": [
@@ -250,12 +344,23 @@
             "Kistik fibrozis de önemli bir nedendir."
           ]
         }
-      ]
+      ],
+      "practice": {
+        "question": "Bronşiektazi, kronik sinüzit ve situs inversus birlikteliği hangi sendromu düşündürür?",
+        "answer": "Kartagener sendromu (primer siliyer diskinezi)."
+      },
+      "format_version": 2
     },
     "card-2023-1-klinik-83": {
       "title": "BI-RADS",
       "subject": "Genel Cerrahi",
       "sections": [
+        {
+          "heading": "Doğru cevabın gerekçesi",
+          "points": [
+            "C. 3: muhtemelen benign, kısa aralıklı takip"
+          ]
+        },
         {
           "heading": "Temel bilgiler",
           "points": [
@@ -278,12 +383,23 @@
             "BI-RADS 2 benign; 3 genellikle ilk 6 ayda kontrol gerektirir."
           ]
         }
-      ]
+      ],
+      "practice": {
+        "question": "BI-RADS 0 kategorisi hangi sonraki adımı gerektirir?",
+        "answer": "Ek görüntüleme veya önceki görüntülerle karşılaştırma; değerlendirme tamamlanmamıştır."
+      },
+      "format_version": 2
     },
     "card-2023-1-klinik-92": {
       "title": "İnguinal herni",
       "subject": "Genel Cerrahi",
       "sections": [
+        {
+          "heading": "Doğru cevabın gerekçesi",
+          "points": [
+            "B. İnferior epigastrik damarlar referans"
+          ]
+        },
         {
           "heading": "Temel bilgiler",
           "points": [
@@ -306,12 +422,23 @@
             "Direkt medial, indirekt lateral yerleşir."
           ]
         }
-      ]
+      ],
+      "practice": {
+        "question": "İndirekt inguinal herni inferior epigastrik damarlara göre hangi taraftan geçer?",
+        "answer": "Lateralinden."
+      },
+      "format_version": 2
     },
     "card-2023-1-klinik-113": {
       "title": "Oosit mayozu",
       "subject": "Kadın Hastalıkları ve Doğum",
       "sections": [
+        {
+          "heading": "Doğru cevabın gerekçesi",
+          "points": [
+            "D. Metafaz II ovule oosit"
+          ]
+        },
         {
           "heading": "Temel bilgiler",
           "points": [
@@ -334,12 +461,23 @@
             "Fertilizasyon mayoz II'nin tamamlanmasını tetikler."
           ]
         }
-      ]
+      ],
+      "practice": {
+        "question": "Sekonder oositin mayoz II'yi tamamlamasını tetikleyen olay nedir?",
+        "answer": "Fertilizasyon (sperm-oosit füzyonuyla başlayan aktivasyon)."
+      },
+      "format_version": 2
     },
     "card-2023-1-temel-2": {
       "title": "Pubis ve adduktor kaslar",
       "subject": "Anatomi",
       "sections": [
+        {
+          "heading": "Doğru cevabın gerekçesi",
+          "points": [
+            "C. Pectineus superior pubik ramus"
+          ]
+        },
         {
           "heading": "Temel bilgiler",
           "points": [
@@ -362,12 +500,23 @@
             "Pectineus pecten pubis kökenlidir."
           ]
         }
-      ]
+      ],
+      "practice": {
+        "question": "Pubisin superior ramusundan başlayan, uylukta adduksiyon ve fleksiyona yardım eden kas hangisidir?",
+        "answer": "M. pectineus."
+      },
+      "format_version": 2
     },
     "card-2023-1-temel-15": {
       "title": "Proteazom",
       "subject": "Histoloji ve Embriyoloji",
       "sections": [
+        {
+          "heading": "Doğru cevabın gerekçesi",
+          "points": [
+            "D. Proteazom membransız"
+          ]
+        },
         {
           "heading": "Temel bilgiler",
           "points": [
@@ -390,12 +539,23 @@
             "Ubikitin işaretli proteinler 26S proteazomda yıkılır."
           ]
         }
-      ]
+      ],
+      "practice": {
+        "question": "Ubiquitin işaretli proteinlerin ATP bağımlı yıkımı hangi hücresel kompleksle gerçekleşir?",
+        "answer": "26S proteazom."
+      },
+      "format_version": 2
     },
     "card-2023-1-temel-27": {
       "title": "Peptid hormonlar",
       "subject": "Fizyoloji",
       "sections": [
+        {
+          "heading": "Doğru cevabın gerekçesi",
+          "points": [
+            "D. G proteinleri ve ikinci haberciler sık kullanılır"
+          ]
+        },
         {
           "heading": "Temel bilgiler",
           "points": [
@@ -418,12 +578,23 @@
             "Tüm peptid hormonlar GPCR kullanmaz; insülin reseptörü tirozin kinazdır."
           ]
         }
-      ]
+      ],
+      "practice": {
+        "question": "İnsülin reseptörü peptid hormon reseptörleri içinde hangi enzimatik sınıfa girer?",
+        "answer": "Reseptör tirozin kinaz."
+      },
+      "format_version": 2
     },
     "card-2023-1-temel-36": {
       "title": "İzoelektrik nokta",
       "subject": "Biyokimya",
       "sections": [
+        {
+          "heading": "Doğru cevabın gerekçesi",
+          "points": [
+            "D. II ve III: yük değişir"
+          ]
+        },
         {
           "heading": "Temel bilgiler",
           "points": [
@@ -446,12 +617,23 @@
             "Glutamat negatif, lizin pozitif yan zincir taşır."
           ]
         }
-      ]
+      ],
+      "practice": {
+        "question": "Bir proteinin izoelektrik noktasında ortalama net yükü nedir?",
+        "answer": "Sıfır; çözünürlük çoğu zaman en düşüktür."
+      },
+      "format_version": 2
     },
     "card-2023-1-temel-41": {
       "title": "S-adenozilmetionin",
       "subject": "Biyokimya",
       "sections": [
+        {
+          "heading": "Doğru cevabın gerekçesi",
+          "points": [
+            "D. Metionin SAM öncülü"
+          ]
+        },
         {
           "heading": "Temel bilgiler",
           "points": [
@@ -474,12 +656,23 @@
             "SAM metil aktarımından sonra S-adenozilhomosisteine dönüşür."
           ]
         }
-      ]
+      ],
+      "practice": {
+        "question": "SAM metil grubunu aktardıktan sonra hangi moleküle dönüşür?",
+        "answer": "S-adenozilhomosistein (SAH)."
+      },
+      "format_version": 2
     },
     "card-2023-1-temel-50": {
       "title": "Kolorektal karsinogenez",
       "subject": "Biyokimya",
       "sections": [
+        {
+          "heading": "Doğru cevabın gerekçesi",
+          "points": [
+            "E. BAX apoptozu artırır, inhibe etmez"
+          ]
+        },
         {
           "heading": "Temel bilgiler",
           "points": [
@@ -502,12 +695,23 @@
             "BCL2 antiapoptotik, BAX proapoptotiktir."
           ]
         }
-      ]
+      ],
+      "practice": {
+        "question": "Klasik adenoma-karsinom dizisinde erken rol alan tümör baskılayıcı gen hangisidir?",
+        "answer": "APC."
+      },
+      "format_version": 2
     },
     "card-2023-1-temel-59": {
       "title": "Streptokokal tonsillit",
       "subject": "Mikrobiyoloji",
       "sections": [
+        {
+          "heading": "Doğru cevabın gerekçesi",
+          "points": [
+            "E. Makrolid veya klindamisin 50S'yi inhibe eder"
+          ]
+        },
         {
           "heading": "Temel bilgiler",
           "points": [
@@ -530,12 +734,23 @@
             "Makrolid direnci bölgesel değişir."
           ]
         }
-      ]
+      ],
+      "practice": {
+        "question": "Akut romatizmal ateş en klasik olarak hangi streptokok enfeksiyonundan sonra gelişir?",
+        "answer": "Grup A streptokokal farenjit."
+      },
+      "format_version": 2
     },
     "card-2023-1-temel-68": {
       "title": "Ergosterol",
       "subject": "Mikrobiyoloji",
       "sections": [
+        {
+          "heading": "Doğru cevabın gerekçesi",
+          "points": [
+            "D. Aspergillus mantar, ergosterol içerir"
+          ]
+        },
         {
           "heading": "Temel bilgiler",
           "points": [
@@ -558,12 +773,23 @@
             "Pneumocystis mantar olmasına rağmen ergosterol hedefli ilaçlara tipik yanıt vermez."
           ]
         }
-      ]
+      ],
+      "practice": {
+        "question": "Azol antifungaller ergosterol biyosentezindeki hangi enzimi inhibe eder?",
+        "answer": "Lanosterol 14-α-demetilaz (CYP51)."
+      },
+      "format_version": 2
     },
     "card-2023-1-temel-73": {
       "title": "Th1 ve makrofaj",
       "subject": "Mikrobiyoloji",
       "sections": [
+        {
+          "heading": "Doğru cevabın gerekçesi",
+          "points": [
+            "A. Th1-IFN-gamma doğru"
+          ]
+        },
         {
           "heading": "Temel bilgiler",
           "points": [
@@ -586,12 +812,23 @@
             "IL-12 Th1 farklılaşmasını destekler."
           ]
         }
-      ]
+      ],
+      "practice": {
+        "question": "Th1 farklılaşmasını destekleyen, makrofaj ve dendritik hücre kaynaklı sitokin hangisidir?",
+        "answer": "IL-12."
+      },
+      "format_version": 2
     },
     "card-2023-1-temel-80": {
       "title": "Metastatik kalsifikasyon",
       "subject": "Patoloji",
       "sections": [
+        {
+          "heading": "Doğru cevabın gerekçesi",
+          "points": [
+            "D. Sarkoidoz hiperkalsemi yapabilir"
+          ]
+        },
         {
           "heading": "Temel bilgiler",
           "points": [
@@ -614,12 +851,23 @@
             "Sarkoidozda makrofaj 1-alfa hidroksilaz aktivitesi artabilir."
           ]
         }
-      ]
+      ],
+      "practice": {
+        "question": "Hasarlı ve nekrotik dokuda normal serum kalsiyum düzeyleriyle ortaya çıkan kalsifikasyon tipi nedir?",
+        "answer": "Distrofik kalsifikasyon."
+      },
+      "format_version": 2
     },
     "card-2023-1-temel-87": {
       "title": "Yolk sac tümörü",
       "subject": "Patoloji",
       "sections": [
+        {
+          "heading": "Doğru cevabın gerekçesi",
+          "points": [
+            "A. Yolk sac tipik"
+          ]
+        },
         {
           "heading": "Temel bilgiler",
           "points": [
@@ -642,12 +890,23 @@
             "AFP artışı ve Schiller-Duval cisimleri tipiktir."
           ]
         }
-      ]
+      ],
+      "practice": {
+        "question": "Yolk sac tümöründe yükselen serum tümör belirteci hangisidir?",
+        "answer": "Alfa-fetoprotein (AFP)."
+      },
+      "format_version": 2
     },
     "card-2023-1-temel-102": {
       "title": "Oksibutinin",
       "subject": "Farmakoloji",
       "sections": [
+        {
+          "heading": "Doğru cevabın gerekçesi",
+          "points": [
+            "A. Oksibutinin mesane"
+          ]
+        },
         {
           "heading": "Temel bilgiler",
           "points": [
@@ -670,12 +929,23 @@
             "Ağız kuruluğu, kabızlık ve üriner retansiyon görülebilir."
           ]
         }
-      ]
+      ],
+      "practice": {
+        "question": "Aşırı aktif mesane tedavisinde beta-3 adrenerjik agonist olarak kullanılan ilaç hangisidir?",
+        "answer": "Mirabegron."
+      },
+      "format_version": 2
     },
     "card-2023-2-klinik-6": {
       "title": "STEMI fibrinolizi",
       "subject": "Dahiliye",
       "sections": [
+        {
+          "heading": "Doğru cevabın gerekçesi",
+          "points": [
+            "C. Tenekteplaz fibrinolitik"
+          ]
+        },
         {
           "heading": "Temel bilgiler",
           "points": [
@@ -698,12 +968,23 @@
             "NSTEMI'de fibrinoliz kullanılmaz; tenekteplazın AKS dışı kullanım alanları da vardır."
           ]
         }
-      ]
+      ],
+      "practice": {
+        "question": "Tenekteplaz plazminojen üzerinden hangi enzimin oluşumunu artırır?",
+        "answer": "Plazmin; fibrini parçalar."
+      },
+      "format_version": 2
     },
     "card-2023-2-klinik-23": {
       "title": "Yaşlılarda düşme",
       "subject": "Dahiliye",
       "sections": [
+        {
+          "heading": "Doğru cevabın gerekçesi",
+          "points": [
+            "B. Osteoporoz daha çok kırık riskini artırır"
+          ]
+        },
         {
           "heading": "Temel bilgiler",
           "points": [
@@ -726,12 +1007,23 @@
             "Düşme riski ile düşmeye bağlı kırık riski farklıdır."
           ]
         }
-      ]
+      ],
+      "practice": {
+        "question": "Yaşlılarda düşme riskini azaltmaya yönelik temel işlevsel egzersiz bileşenleri nelerdir?",
+        "answer": "Denge ve kas gücü egzersizleri."
+      },
+      "format_version": 2
     },
     "card-2023-2-klinik-31": {
       "title": "Sürveyans",
       "subject": "Dahiliye",
       "sections": [
+        {
+          "heading": "Doğru cevabın gerekçesi",
+          "points": [
+            "C. Sürveyans sürekli izlem"
+          ]
+        },
         {
           "heading": "Temel bilgiler",
           "points": [
@@ -754,12 +1046,23 @@
             "Sürveyans verisi halk sağlığı eylemine dönüştürülür."
           ]
         }
-      ]
+      ],
+      "practice": {
+        "question": "Sürveyans döngüsünde veri toplama ve analizden sonra hangi adım halk sağlığı eylemi için gereklidir?",
+        "answer": "Bulguların ilgili kişilere zamanında iletilmesi ve eyleme dönüştürülmesi."
+      },
+      "format_version": 2
     },
     "card-2023-2-klinik-36": {
       "title": "Yumurta alerjisi ve kızamık aşısı",
       "subject": "Pediatri",
       "sections": [
+        {
+          "heading": "Doğru cevabın gerekçesi",
+          "points": [
+            "D. Doğrudan aşı uygulanabilir"
+          ]
+        },
         {
           "heading": "Temel bilgiler",
           "points": [
@@ -782,12 +1085,23 @@
             "Önceki aşı dozuna veya bileşenine ciddi alerji ayrı değerlendirilir."
           ]
         }
-      ]
+      ],
+      "practice": {
+        "question": "Kızamık aşısı canlı mı inaktive mi bir aşıdır?",
+        "answer": "Canlı atenüe aşı."
+      },
+      "format_version": 2
     },
     "card-2023-2-klinik-41": {
       "title": "Özofagusta düğme pil",
       "subject": "Pediatri",
       "sections": [
+        {
+          "heading": "Doğru cevabın gerekçesi",
+          "points": [
+            "A. Acil çıkarma gerekir"
+          ]
+        },
         {
           "heading": "Temel bilgiler",
           "points": [
@@ -810,12 +1124,23 @@
             "Özofagustaki düğme pil zaman kritik acildir."
           ]
         }
-      ]
+      ],
+      "practice": {
+        "question": "Özofagusta takılı düğme pil neden acil çıkarılmalıdır?",
+        "answer": "Elektriksel reaksiyonla alkali hasar oluşturarak hızla doku nekrozuna neden olabilir."
+      },
+      "format_version": 2
     },
     "card-2023-2-klinik-46": {
       "title": "Fizyolojik bebek anemisi",
       "subject": "Pediatri",
       "sections": [
+        {
+          "heading": "Doğru cevabın gerekçesi",
+          "points": [
+            "C. EPO azalması fizyolojik anemi"
+          ]
+        },
         {
           "heading": "Temel bilgiler",
           "points": [
@@ -838,12 +1163,23 @@
             "Term bebekte Hb nadiri yaklaşık 8-12. haftadadır."
           ]
         }
-      ]
+      ],
+      "practice": {
+        "question": "Fizyolojik bebek anemisinde doğum sonrası oksijenlenmenin artması eritropoietini nasıl etkiler?",
+        "answer": "EPO salımı azalır."
+      },
+      "format_version": 2
     },
     "card-2023-2-klinik-64": {
       "title": "ATLS hemorajik şok",
       "subject": "Genel Cerrahi",
       "sections": [
+        {
+          "heading": "Doğru cevabın gerekçesi",
+          "points": [
+            "B. Konfüzyon daha ileri sınıfı düşündürür"
+          ]
+        },
         {
           "heading": "Temel bilgiler",
           "points": [
@@ -866,12 +1202,23 @@
             "Klasik sınıflama yaklaşık değerlerdir; klinik değerlendirme esastır."
           ]
         }
-      ]
+      ],
+      "practice": {
+        "question": "Hemorajik şokta ilk kompansatuvar kardiyovasküler bulgulardan biri nedir?",
+        "answer": "Taşikardi; kan basıncı başlangıçta korunabilir."
+      },
+      "format_version": 2
     },
     "card-2023-2-klinik-71": {
       "title": "Bethesda tiroid sitolojisi",
       "subject": "Genel Cerrahi",
       "sections": [
+        {
+          "heading": "Doğru cevabın gerekçesi",
+          "points": [
+            "D. V malignite şüphesi"
+          ]
+        },
         {
           "heading": "Temel bilgiler",
           "points": [
@@ -894,12 +1241,23 @@
             "II benign kategoridir."
           ]
         }
-      ]
+      ],
+      "practice": {
+        "question": "Bethesda VI tiroid sitolojisi nasıl adlandırılır?",
+        "answer": "Malign."
+      },
+      "format_version": 2
     },
     "card-2023-2-klinik-90": {
       "title": "Ani ağrısız görme kaybı",
       "subject": "Genel Cerrahi",
       "sections": [
+        {
+          "heading": "Doğru cevabın gerekçesi",
+          "points": [
+            "C. Retinal arter tıkanıklığı klasik acil tanı"
+          ]
+        },
         {
           "heading": "Temel bilgiler",
           "points": [
@@ -922,12 +1280,23 @@
             "Retinal arter tıkanıklığı acil inme değerlendirmesi gerektirir."
           ]
         }
-      ]
+      ],
+      "practice": {
+        "question": "Santral retinal arter oklüzyonunda klasik fundus bulgusu nedir?",
+        "answer": "Soluk retina üzerinde kiraz kırmızısı makula."
+      },
+      "format_version": 2
     },
     "card-2023-2-klinik-99": {
       "title": "Over rezervi",
       "subject": "Kadın Hastalıkları ve Doğum",
       "sections": [
+        {
+          "heading": "Doğru cevabın gerekçesi",
+          "points": [
+            "E. Progesteron daha çok ovulasyon değerlendirmesi"
+          ]
+        },
         {
           "heading": "Temel bilgiler",
           "points": [
@@ -950,12 +1319,23 @@
             "Rezerv testleri tek başına doğal gebelik olasılığını belirlemez."
           ]
         }
-      ]
+      ],
+      "practice": {
+        "question": "Over rezervini değerlendirmede sık kullanılan iki ölçüm hangisidir?",
+        "answer": "Anti-Müllerian hormon (AMH) ve antral folikül sayısı."
+      },
+      "format_version": 2
     },
     "card-2023-2-temel-7": {
       "title": "Hipokampal formasyon",
       "subject": "Anatomi",
       "sections": [
+        {
+          "heading": "Doğru cevabın gerekçesi",
+          "points": [
+            "C. I-II-IV doğru"
+          ]
+        },
         {
           "heading": "Temel bilgiler",
           "points": [
@@ -978,12 +1358,23 @@
             "Fornix hipokampusun önemli efferent yoludur."
           ]
         }
-      ]
+      ],
+      "practice": {
+        "question": "Yeni deklaratif anıların oluşumunda önemli medial temporal yapı hangisidir?",
+        "answer": "Hipokampus."
+      },
+      "format_version": 2
     },
     "card-2023-2-temel-19": {
       "title": "Hepatik stellat hücre",
       "subject": "Histoloji ve Embriyoloji",
       "sections": [
+        {
+          "heading": "Doğru cevabın gerekçesi",
+          "points": [
+            "B. Perisinüzoidal Disse aralığı"
+          ]
+        },
         {
           "heading": "Temel bilgiler",
           "points": [
@@ -1006,12 +1397,23 @@
             "Stellat hücre aktivasyonu fibrozise katkı verir."
           ]
         }
-      ]
+      ],
+      "practice": {
+        "question": "Hepatik stellat hücreler normalde hangi vitamini depolar?",
+        "answer": "A vitamini (retinoid)."
+      },
+      "format_version": 2
     },
     "card-2023-2-temel-24": {
       "title": "Tiroid iyodür taşınması",
       "subject": "Fizyoloji",
       "sections": [
+        {
+          "heading": "Doğru cevabın gerekçesi",
+          "points": [
+            "C. NIS bazolateral taşıyıcıdır; arşiv anahtarı C"
+          ]
+        },
         {
           "heading": "Temel bilgiler",
           "points": [
@@ -1034,12 +1436,23 @@
             "Arşiv anahtarı C ile standart fizyoloji D arasında uyuşmazlık var; orijinal ÖSYM anahtarı ve olası iptal kontrol edilmeli."
           ]
         }
-      ]
+      ],
+      "practice": {
+        "question": "İyodürün follikül lümenine apikal taşınmasında rol alan taşıyıcı hangisidir?",
+        "answer": "Pendrin."
+      },
+      "format_version": 2
     },
     "card-2023-2-temel-31": {
       "title": "MikroRNA",
       "subject": "Biyokimya",
       "sections": [
+        {
+          "heading": "Doğru cevabın gerekçesi",
+          "points": [
+            "E. I-II-III doğru"
+          ]
+        },
         {
           "heading": "Temel bilgiler",
           "points": [
@@ -1062,12 +1475,23 @@
             "Translasyon baskılanması ve mRNA destabilizasyonu görülebilir."
           ]
         }
-      ]
+      ],
+      "practice": {
+        "question": "MikroRNA aracılı gen susturulmasında görev yapan protein kompleksi hangisidir?",
+        "answer": "RISC; Argonaute proteinleri içerir."
+      },
+      "format_version": 2
     },
     "card-2023-2-temel-54": {
       "title": "Sifiliz tedavi izlemi",
       "subject": "Mikrobiyoloji",
       "sections": [
+        {
+          "heading": "Doğru cevabın gerekçesi",
+          "points": [
+            "C. RPR nontreponemal"
+          ]
+        },
         {
           "heading": "Temel bilgiler",
           "points": [
@@ -1090,12 +1514,23 @@
             "Dört kat titre değişimi iki dilüsyon farkıdır."
           ]
         }
-      ]
+      ],
+      "practice": {
+        "question": "Sifiliz tedavisinden sonra RPR titresinde iki dilüsyon düşüş ne kadarlık azalmaya karşılık gelir?",
+        "answer": "Dört kat azalma (ör. 1:32'den 1:8'e)."
+      },
+      "format_version": 2
     },
     "card-2023-2-temel-58": {
       "title": "Ekinokandin direnci",
       "subject": "Mikrobiyoloji",
       "sections": [
+        {
+          "heading": "Doğru cevabın gerekçesi",
+          "points": [
+            "D. FKS1 mutasyonu ekinokandin direnci"
+          ]
+        },
         {
           "heading": "Temel bilgiler",
           "points": [
@@ -1118,12 +1553,23 @@
             "FKS hotspot mutasyonları hedef duyarlılığını azaltır."
           ]
         }
-      ]
+      ],
+      "practice": {
+        "question": "Ekinokandinler mantarda hangi hücre duvarı polimerinin sentezini inhibe eder?",
+        "answer": "β-(1,3)-D-glukan."
+      },
+      "format_version": 2
     },
     "card-2023-2-temel-65": {
       "title": "Hücre proliferasyonu",
       "subject": "Patoloji",
       "sections": [
+        {
+          "heading": "Doğru cevabın gerekçesi",
+          "points": [
+            "A. Keratinosit labil"
+          ]
+        },
         {
           "heading": "Temel bilgiler",
           "points": [
@@ -1146,12 +1592,23 @@
             "Nöron ve kardiyomiyositlerin proliferasyon kapasitesi sınırlıdır."
           ]
         }
-      ]
+      ],
+      "practice": {
+        "question": "Karaciğer hepatositleri sürekli bölünen labil hücreler mi, yoksa uyarıyla bölünebilen stabil hücreler mi kabul edilir?",
+        "answer": "Stabil hücreler."
+      },
+      "format_version": 2
     },
     "card-2023-2-temel-68": {
       "title": "Kardiyak hipertrofi",
       "subject": "Patoloji",
       "sections": [
+        {
+          "heading": "Doğru cevabın gerekçesi",
+          "points": [
+            "D. Hipertrofi hücre boyutu artışı"
+          ]
+        },
         {
           "heading": "Temel bilgiler",
           "points": [
@@ -1174,12 +1631,23 @@
             "Hipertansiyon konsantrik sol ventrikül hipertrofisine yol açabilir."
           ]
         }
-      ]
+      ],
+      "practice": {
+        "question": "Kronik basınç yüklenmesinde ventrikül duvarında görülen adaptasyon tipi nedir?",
+        "answer": "Konsantrik hipertrofi; sarkomerler paralel eklenir."
+      },
+      "format_version": 2
     },
     "card-2023-2-temel-90": {
       "title": "JAK inhibitörleri",
       "subject": "Farmakoloji",
       "sections": [
+        {
+          "heading": "Doğru cevabın gerekçesi",
+          "points": [
+            "C. Tofasitinib JAK inhibitörü"
+          ]
+        },
         {
           "heading": "Temel bilgiler",
           "points": [
@@ -1202,12 +1670,23 @@
             "JAK inhibitörlerinde enfeksiyon ve diğer ciddi riskler değerlendirilir."
           ]
         }
-      ]
+      ],
+      "practice": {
+        "question": "JAK inhibitörleri sitokin sinyalinde hangi transkripsiyon faktörlerinin aktivasyonunu azaltır?",
+        "answer": "STAT proteinlerinin."
+      },
+      "format_version": 2
     },
     "card-2023-2-temel-93": {
       "title": "Maravirok",
       "subject": "Farmakoloji",
       "sections": [
+        {
+          "heading": "Doğru cevabın gerekçesi",
+          "points": [
+            "A. Maravirok CCR5"
+          ]
+        },
         {
           "heading": "Temel bilgiler",
           "points": [
@@ -1230,7 +1709,12 @@
             "Maravirok öncesi viral tropizm değerlendirilir."
           ]
         }
-      ]
+      ],
+      "practice": {
+        "question": "HIV girişini CCR5 koreseptörünü bloke ederek engelleyen ilaç kullanılmadan önce hangi viral özellik değerlendirilir?",
+        "answer": "Koreseptör tropizmi; CCR5-tropik virüste etkilidir."
+      },
+      "format_version": 2
     }
   },
   "links": {
